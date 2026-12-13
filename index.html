@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-  <meta name="theme-color" content="#085041">
+  <meta name="theme-color" content="#7541C8">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -29,193 +29,6 @@
       padding: 0;
       box-sizing: border-box;
       -webkit-tap-highlight-color: transparent
-    }
-
-    /* ===== THEMES ===== */
-    :root,
-    [data-theme="green"] {
-      --p: #0F6E56;
-      --pm: #1D9E75;
-      --pd: #085041;
-      --pl: #E1F5EE;
-      --h1: #085041;
-      --h2: #1D9E75;
-      --h3: #0F6E56;
-      --bg: #F7F9F8;
-      --card: #fff;
-      --text: #111;
-      --sub: #6B7280;
-      --bdr: #E5EBE8;
-      --inp: #FAFAFA;
-      --red: #ef4444;
-      --blue: #3B82F6;
-      --amber: #d97706;
-      --amber-l: #FAEEDA;
-      --me-bg: #0F6E56;
-      --other-bg: #e5e7eb;
-      --other-text: #111;
-    }
-
-    [data-theme="dark"] {
-      --p: #1D9E75;
-      --pm: #1D9E75;
-      --pd: #085041;
-      --pl: #0f2e23;
-      --h1: #0a1a14;
-      --h2: #0f2e23;
-      --h3: #0a1a14;
-      --bg: #0d1117;
-      --card: #161b22;
-      --text: #e6edf3;
-      --sub: #8b949e;
-      --bdr: #30363d;
-      --inp: #0d1117;
-      --red: #f85149;
-      --blue: #58a6ff;
-      --amber: #EF9F27;
-      --amber-l: #2a1f07;
-      --me-bg: #1D9E75;
-      --other-bg: #21262d;
-      --other-text: #e6edf3;
-    }
-
-    [data-theme="pink"] {
-      --p: #c0447a;
-      --pm: #e05f96;
-      --pd: #9a3261;
-      --pl: #fce8f1;
-      --h1: #9a3261;
-      --h2: #e05f96;
-      --h3: #c0447a;
-      --bg: #fdf4f8;
-      --card: #fff;
-      --text: #2d1a22;
-      --sub: #8b5a72;
-      --bdr: #f3cfe1;
-      --inp: #fef9fb;
-      --red: #ef4444;
-      --blue: #8b5cf6;
-      --amber: #d97706;
-      --amber-l: #fff8e1;
-      --me-bg: #c0447a;
-      --other-bg: #f5e6f0;
-      --other-text: #2d1a22;
-    }
-
-    [data-theme="ocean"] {
-      --p: #1a6bbd;
-      --pm: #2d84d4;
-      --pd: #124e8a;
-      --pl: #deeeff;
-      --h1: #0e3d6e;
-      --h2: #1a6bbd;
-      --h3: #124e8a;
-      --bg: #f0f6fc;
-      --card: #fff;
-      --text: #0d1117;
-      --sub: #57606a;
-      --bdr: #d0d7de;
-      --inp: #f6f8fa;
-      --red: #cf222e;
-      --blue: #0969da;
-      --amber: #e07b00;
-      --amber-l: #fff3dc;
-      --me-bg: #1a6bbd;
-      --other-bg: #eaf1fb;
-      --other-text: #0d1117;
-    }
-
-    [data-theme="brutalist"] {
-      --p: #1A1A1A;
-      --pm: #2B2B2B;
-      --pd: #000000;
-      --pl: #E5E2D8;
-      --h1: #000000;
-      --h2: #2B2B2B;
-      --h3: #1A1A1A;
-      --bg: #ECE9E1;
-      --card: #FFFDF7;
-      --text: #111111;
-      --sub: #54504A;
-      --bdr: #111111;
-      --inp: #FFFFFF;
-      --red: #B3261E;
-      --blue: #2451B3;
-      --amber: #A9790A;
-      --amber-l: #EFE6C8;
-      --me-bg: #111111;
-      --other-bg: #FFFDF7;
-      --other-text: #111111;
-    }
-
-    [data-theme="neobrutalist"] {
-      --p: #E2684D;
-      --pm: #EC8768;
-      --pd: #B84F3A;
-      --pl: #FBEAE1;
-      --h1: #B84F3A;
-      --h2: #E2684D;
-      --h3: #EC8768;
-      --bg: #FFF8E7;
-      --card: #FFFFFF;
-      --text: #111111;
-      --sub: #6B5D4F;
-      --bdr: #111111;
-      --inp: #FFFDF5;
-      --red: #D6584A;
-      --blue: #1E4FA3;
-      --amber: #C8932B;
-      --amber-l: #FBF0D2;
-      --me-bg: #111111;
-      --other-bg: #FFFFFF;
-      --other-text: #111111;
-    }
-
-    /* Hard-edged look for Brutalist / Neo-Brutalist: flat corners, thick borders, offset hard shadows, no soft blur */
-    [data-theme="brutalist"] *,
-    [data-theme="neobrutalist"] * {
-      border-radius: 0 !important;
-    }
-
-    [data-theme="brutalist"] .card,
-    [data-theme="brutalist"] .dash-card,
-    [data-theme="brutalist"] .rec,
-    [data-theme="brutalist"] .btn,
-    [data-theme="brutalist"] .modal-box,
-    [data-theme="brutalist"] .auth-card,
-    [data-theme="brutalist"] input,
-    [data-theme="brutalist"] textarea,
-    [data-theme="brutalist"] select,
-    [data-theme="neobrutalist"] .card,
-    [data-theme="neobrutalist"] .dash-card,
-    [data-theme="neobrutalist"] .rec,
-    [data-theme="neobrutalist"] .btn,
-    [data-theme="neobrutalist"] .modal-box,
-    [data-theme="neobrutalist"] .auth-card,
-    [data-theme="neobrutalist"] input,
-    [data-theme="neobrutalist"] textarea,
-    [data-theme="neobrutalist"] select {
-      border: 2px solid var(--text) !important;
-      box-shadow: 4px 4px 0 var(--text) !important;
-    }
-
-    [data-theme="brutalist"] .dash-card,
-    [data-theme="neobrutalist"] .dash-card {
-      border: 2px solid rgba(255, 255, 255, .6) !important;
-      box-shadow: 3px 3px 0 rgba(0, 0, 0, .35) !important;
-    }
-
-    [data-theme="brutalist"] body,
-    [data-theme="neobrutalist"] body {
-      font-weight: 600;
-    }
-
-    [data-theme="brutalist"] .msg-wrap.me .msg-bubble,
-    [data-theme="brutalist"] .msg-wrap.other .msg-bubble,
-    [data-theme="neobrutalist"] .msg-wrap.me .msg-bubble,
-    [data-theme="neobrutalist"] .msg-wrap.other .msg-bubble {
-      border: 2px solid var(--text) !important;
-      box-shadow: 3px 3px 0 var(--text) !important;
     }
 
     body {
@@ -1244,14 +1057,126 @@
       margin-top: 6px;
       font-weight: 600
     }
+/* ===== THEMES (hanya 2) ===== */
+:root,[data-theme="playful"]{--p:#7541C8;--pm:#A33DB0;--pd:#5B2FA3;--pl:#F3E9FB;--h1:#7541C8;--h2:#A33DB0;--h3:#F47C58;--bg:#F8F0FC;--card:rgba(255,255,255,.88);--text:#293247;--sub:#77758B;--bdr:#E9DCF5;--inp:#FBF7FE;--red:#E5484D;--blue:#4F7CF0;--amber:#E0861B;--amber-l:#FFF1DE;--ok:#2FA77A;--ok-l:#E3F6EE;--me-bg:linear-gradient(135deg,#7541C8,#D64D9A);--other-bg:#fff;--other-text:#293247;--r:22px;--r-sm:14px;--shadow:0 8px 30px rgba(110,63,170,.08);--gbtn:linear-gradient(135deg,#7541C8,#D64D9A 60%,#F47C58);--ghdr:linear-gradient(120deg,#7541C8,#A33DB0 55%,#F47C58);--bgfx:radial-gradient(circle at 12% 8%,rgba(214,77,154,.14),transparent 40%),radial-gradient(circle at 90% 30%,rgba(117,65,200,.12),transparent 42%),radial-gradient(circle at 30% 95%,rgba(244,124,88,.16),transparent 45%),linear-gradient(160deg,#F8F0FC,#FDEBF4 55%,#FFF4EC);--dd1:#7541C8;--dd2:#D64D9A;--dd3:#F47C58;--ddo:.26}
+[data-theme="corporate"]{--p:#2563EB;--pm:#1D4ED8;--pd:#0F1E3D;--pl:#E8F0FE;--h1:#0F1E3D;--h2:#16294F;--h3:#1C3363;--bg:#F4F6FA;--card:#fff;--text:#111827;--sub:#5B6577;--bdr:#D7DCE6;--inp:#F7F9FC;--red:#E11D48;--blue:#0EA5B7;--amber:#F59E0B;--amber-l:#FEF3C7;--ok:#16A34A;--ok-l:#DCFCE7;--me-bg:#2563EB;--other-bg:#fff;--other-text:#111827;--r:13px;--r-sm:10px;--shadow:0 1px 3px rgba(15,30,61,.08),0 4px 14px rgba(15,30,61,.04);--gbtn:#2563EB;--ghdr:linear-gradient(120deg,#0F1E3D,#16294F 60%,#1C3363);--bgfx:linear-gradient(#F4F6FA,#F4F6FA);--dd1:#2563EB;--dd2:#0EA5B7;--dd3:#1C3363;--ddo:.2}
+html{background:var(--bg)}
+body{background:var(--bgfx) fixed;transition:background .3s}
+.screen{background:transparent;position:relative;z-index:1;max-width:720px}
+@media(min-width:900px){.screen{max-width:820px}}
+/* doodles */
+.doodles{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.dd{position:absolute;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;opacity:var(--ddo)}
+.dd.c1{stroke:var(--dd1)}.dd.c2{stroke:var(--dd2)}.dd.c3{stroke:var(--dd3)}
+[data-theme="corporate"] .dd.pl{display:none}[data-theme="playful"] .dd.co{display:none}
+@media(prefers-reduced-motion:no-preference){.dd.fl{animation:flt 9s ease-in-out infinite alternate}}
+@keyframes flt{to{transform:translateY(-10px) rotate(var(--rt,0deg))}}
+.ico{width:1em;height:1em;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0;vertical-align:middle}
+.ibox{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--pl),var(--amber-l));color:var(--p);display:flex;align-items:center;justify-content:center;font-size:19px;flex-shrink:0}
+[data-theme="corporate"] .ibox{background:var(--pl)}
+/* glass + cards */
+.card,.rec,.auth-card{border-radius:var(--r);box-shadow:var(--shadow);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.card{padding:16px}
+.modal-box{border-radius:var(--r) var(--r) 0 0;background:var(--card);background-color:#fff}
+.header{background:var(--ghdr);position:relative;border-radius:0 0 var(--r) var(--r);box-shadow:0 8px 24px rgba(40,20,90,.18)}
+[data-theme="corporate"] .header::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,#2563EB,#0EA5B7)}
+.hdr-top{align-items:center}.hdr-user{display:flex;align-items:center;gap:6px;backdrop-filter:blur(8px)}
+.hdr-title{display:flex;align-items:center;gap:9px}.hdr-title img,.auth-logo img,.loading-logo img{border-radius:22%;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.dash-card{border-radius:var(--r-sm);backdrop-filter:blur(8px)}
+.btn{border-radius:var(--r-sm);transition:transform .2s,box-shadow .2s,opacity .2s;display:flex;align-items:center;justify-content:center;gap:7px}
+.btn:hover{transform:translateY(-1px)}
+.btn-p{background:var(--gbtn);box-shadow:0 6px 18px color-mix(in srgb,var(--p) 30%,transparent)}
+.btn-blue{background:var(--blue)}.btn-outline{background:#fff;color:var(--p);border-color:var(--bdr)}
+.auth-tab.active{background:var(--gbtn)}
+.inp,select,input,textarea{border-radius:var(--r-sm)}
+input[type=checkbox]{width:auto;margin:0 6px 0 0}
+.card,.rec{transition:transform .2s,box-shadow .2s}.rec:hover{transform:translateY(-2px)}
+/* pill tabs */
+.tabs{background:var(--card);border-radius:calc(var(--r) + 4px);padding:5px;gap:4px;overflow-x:auto;scrollbar-width:none;box-shadow:var(--shadow);margin:12px 12px 0}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:1 0 auto;display:flex;align-items:center;justify-content:center;gap:6px;padding:10px 13px;border-radius:calc(var(--r) - 2px);font-size:12px;font-weight:700;border:0;background:transparent;color:var(--sub);font-family:inherit;cursor:pointer;transition:all .25s}
+.tab .ico{font-size:17px}.tab:hover{background:var(--pl);color:var(--p)}
+.tab.active{background:var(--gbtn);color:#fff;box-shadow:0 5px 14px color-mix(in srgb,var(--p) 35%,transparent)}
+.tab .badge{top:3px;right:3px}
+@media(max-width:520px){.tab{flex-direction:column;gap:3px;padding:8px 10px;font-size:10px}.tab .ico{font-size:19px}}
+.content{padding-bottom:24px}
+/* page head + stats */
+.phead{display:flex;align-items:center;gap:12px;margin:2px 2px 14px}
+.phead h3{font-size:19px;font-weight:800;color:var(--p)}.phead p{font-size:12px;color:var(--sub);margin-top:1px}
+.phead .grow{flex:1}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.stat{background:var(--card);border:1px solid var(--bdr);border-radius:var(--r-sm);padding:11px;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:20px;font-weight:800;color:var(--p)}.stat span{font-size:11px;color:var(--sub)}
+.pill{display:inline-flex;align-items:center;gap:4px;font-size:10.5px;font-weight:700;padding:3px 9px;border-radius:20px;background:var(--pl);color:var(--p)}
+.pill.ok{background:var(--ok-l);color:var(--ok)}.pill.warn{background:var(--amber-l);color:var(--amber)}.pill.gray{background:var(--bg);color:var(--sub)}
+.seg{display:flex;background:var(--bg);border-radius:var(--r-sm);padding:3px;margin-bottom:12px;gap:3px}
+.seg button{flex:1;border:0;background:transparent;font-family:inherit;font-weight:700;font-size:12px;padding:8px;border-radius:calc(var(--r-sm) - 3px);color:var(--sub);cursor:pointer;transition:all .2s}
+.seg button.on{background:#fff;color:var(--p);box-shadow:var(--shadow)}
+.rec-actions .act-btn,.act-btn{border-radius:var(--r-sm);display:flex;align-items:center;justify-content:center;gap:5px}
+.act-btn.solid{background:var(--gbtn)}.sort-btn.active{background:var(--gbtn)}
+.theme-grid{grid-template-columns:1fr 1fr}
+.theme-dot{aspect-ratio:auto;height:96px;border-radius:var(--r-sm);align-items:flex-start;justify-content:flex-end;padding:10px;position:relative;overflow:hidden}
+.theme-dot-label{text-align:left;font-size:12px}
+/* chat */
+.chat-top{position:absolute;top:0;left:0;right:0;z-index:12;background:var(--card);border-bottom:1px solid var(--bdr);padding:8px 12px;display:flex;align-items:center;gap:8px;backdrop-filter:blur(10px)}
+.on-dot{width:9px;height:9px;border-radius:50%;background:#aaa;display:inline-block;margin-right:4px}.on-dot.on{background:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.2)}
+.chat-top .who{flex:1;min-width:0;font-size:11px;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ib{width:34px;height:34px;border:1px solid var(--bdr);border-radius:11px;background:#fff;color:var(--p);display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:17px;flex-shrink:0}
+.chat-msgs{top:50px;bottom:var(--cb,60px)}
+.chat-bar{height:auto;min-height:56px;flex-direction:column;align-items:stretch;gap:5px;padding:8px 10px}
+.chat-row{display:flex;gap:6px;align-items:flex-end}
+.chat-inp{height:auto;min-height:36px;max-height:96px;padding:8px 12px;resize:none;border-radius:18px;line-height:1.35}
+.send-btn{background:var(--gbtn);border-radius:12px;width:38px;height:38px}
+.fmt{display:flex;gap:4px;overflow-x:auto}.fmt button{border:0;background:var(--pl);color:var(--p);width:30px;height:28px;border-radius:9px;display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0;font-size:15px}
+.emoji-toggle{border-radius:12px;color:var(--p);width:38px;height:38px}
+.msg-bubble{border-radius:18px;box-shadow:0 2px 8px rgba(40,20,90,.06);cursor:pointer;padding:9px 12px}
+.msg-wrap.other .msg-bubble{border:1px solid var(--bdr)}
+.msg-bubble ul,.msg-bubble ol{margin:2px 0 2px 18px}.msg-bubble a{color:inherit;text-decoration:underline}
+.msg-meta{display:flex;justify-content:flex-end;align-items:center;gap:4px;font-size:9px;opacity:.8;margin-top:3px}
+.msg-meta .ico{font-size:13px}.msg-meta .rd{color:#7DD3FC}[data-theme="corporate"] .msg-wrap.other .msg-meta .rd,[data-theme="playful"] .msg-wrap.other .msg-meta .rd{color:var(--p)}
+.quote{border-left:3px solid currentColor;background:rgba(127,127,127,.14);border-radius:8px;padding:4px 8px;margin-bottom:5px;font-size:11px;opacity:.9}
+.reacts{display:flex;gap:4px;flex-wrap:wrap;margin-top:4px}.reacts span{background:rgba(255,255,255,.9);color:#333;border:1px solid var(--bdr);border-radius:12px;padding:1px 7px;font-size:11px}
+.pinbar{position:absolute;top:50px;left:0;right:0;z-index:11;background:var(--pl);color:var(--p);font-size:11px;padding:6px 12px;display:flex;gap:6px;align-items:center;cursor:pointer}
+.typing{font-size:11px;color:var(--sub);padding:2px 14px;font-style:italic}
+.sheet-act{display:flex;align-items:center;gap:12px;padding:12px 6px;border-bottom:1px solid var(--bdr);font-size:14px;font-weight:600;cursor:pointer;color:var(--text);background:none;border-left:0;border-right:0;border-top:0;width:100%;font-family:inherit;text-align:left}
+.sheet-act .ico{font-size:19px;color:var(--p)}.sheet-act.red,.sheet-act.red .ico{color:var(--red)}
+.qr{display:flex;justify-content:space-around;margin-bottom:10px}.qr span{font-size:26px;cursor:pointer;padding:4px 6px;border-radius:12px}.qr span:hover{background:var(--pl)}
+.poll-opt{position:relative;border:1px solid var(--bdr);border-radius:11px;padding:7px 10px;margin-top:5px;font-size:12px;overflow:hidden;background:#fff;color:var(--text)}
+.poll-opt i{position:absolute;inset:0 auto 0 0;background:var(--pl);z-index:0}.poll-opt span{position:relative;z-index:1;display:flex;justify-content:space-between;gap:8px}
+.poll-opt.mine{border-color:var(--p)}
+.linkcard{display:flex;gap:8px;align-items:center;background:rgba(127,127,127,.14);border-radius:10px;padding:6px 8px;margin-top:5px;font-size:11px;color:inherit;text-decoration:none!important}
+.linkcard b{display:block;font-size:11.5px}
+/* routines */
+.rt{background:var(--card);border:1px solid var(--bdr);border-radius:var(--r);padding:13px;margin-bottom:10px;box-shadow:var(--shadow);transition:transform .2s}.rt:hover{transform:translateY(-2px)}
+.rt-top{display:flex;gap:11px;align-items:center}.rt-top .grow{flex:1;min-width:0}.rt-name{font-weight:800;font-size:14px}.rt-sub{font-size:11px;color:var(--sub);margin-top:2px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.rt.done .ibox{background:var(--ok-l);color:var(--ok)}
+.chk{width:40px;height:40px;border-radius:50%;border:2px solid var(--bdr);background:#fff;color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:20px;transition:all .2s;flex-shrink:0}
+.chk:hover{border-color:var(--p)}.chk.on{background:var(--ok);border-color:var(--ok)}.chk.skip{background:var(--amber);border-color:var(--amber)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:9px}
+.mchip{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:600;padding:3px 9px 3px 4px;border-radius:20px;background:var(--bg);color:var(--sub);border:1px solid var(--bdr)}
+.mchip.d{background:var(--ok-l);color:var(--ok);border-color:transparent}.mchip.s{background:var(--amber-l);color:var(--amber);border-color:transparent}
+.av{width:20px;height:20px;border-radius:50%;background:var(--gbtn);color:#fff;font-size:10px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.dstrip{display:flex;gap:6px;overflow-x:auto;margin-bottom:12px;scrollbar-width:none}.dstrip::-webkit-scrollbar{display:none}
+.dchip{flex:0 0 auto;width:48px;text-align:center;padding:7px 0;border-radius:var(--r-sm);background:var(--card);border:1px solid var(--bdr);cursor:pointer;font-size:10px;color:var(--sub)}
+.dchip b{display:block;font-size:16px;color:var(--text)}.dchip.on{background:var(--gbtn);color:#fff;border-color:transparent}.dchip.on b{color:#fff}
+.dayp{display:flex;gap:5px;flex-wrap:wrap}.dayp label{margin:0;text-transform:none;display:flex}.dayp input{display:none}.dayp span{padding:7px 10px;border-radius:10px;border:1px solid var(--bdr);font-size:12px;font-weight:700;cursor:pointer;color:var(--sub)}.dayp input:checked+span{background:var(--gbtn);color:#fff;border-color:transparent}
+.bars{display:flex;align-items:flex-end;gap:6px;height:90px;margin-top:8px}.bars div{flex:1;text-align:center;font-size:9px;color:var(--sub);display:flex;flex-direction:column;justify-content:flex-end;height:100%}.bars i{display:block;border-radius:6px 6px 2px 2px;background:var(--gbtn);min-height:3px}
+.meter{height:7px;background:var(--bdr);border-radius:7px;overflow:hidden;margin-top:5px}.meter i{display:block;height:100%;background:var(--gbtn);border-radius:7px}
+.note-soft{font-size:11.5px;color:var(--sub);background:var(--pl);border-radius:var(--r-sm);padding:9px 11px;line-height:1.5;margin-bottom:12px}
+.heat{display:flex;gap:3px;flex-wrap:wrap;margin-top:8px}.heat i{width:14px;height:14px;border-radius:4px;background:var(--bdr)}.heat i.d{background:var(--ok)}.heat i.m{background:color-mix(in srgb,var(--amber) 55%,#fff)}.heat i.s{background:color-mix(in srgb,var(--blue) 40%,#fff)}
+.toast{border-radius:14px;box-shadow:var(--shadow)}
+.hdr-dash{max-height:96px}.hdr-top{margin-bottom:6px}.hdr-title{margin-bottom:8px}
+.auth-card{background:var(--card)}
+
   </style>
 </head>
 
 <body>
+<div class="doodles" id="doodles"></div>
 
   <!-- LOADING -->
   <div class="loading" id="loading">
-    <div class="loading-logo">📿</div>
+    <div class="loading-logo"><img src="./icon-192.png" width="84" height="84" alt="Hutang Puasa"></div>
     <div style="font-weight:800;font-size:18px;color:var(--text)">Hutang Puasa</div>
     <div style="font-size:12px;color:var(--sub);margin-top:4px">Family App</div>
     <div class="loading-dot"><span></span><span></span><span></span></div>
@@ -1260,7 +1185,7 @@
   <!-- AUTH SCREEN -->
   <div class="screen" id="screen-auth">
     <div class="auth-wrap">
-      <div class="auth-logo">📿</div>
+      <div class="auth-logo"><img src="./icon-192.png" width="76" height="76" alt="Hutang Puasa"></div>
       <div class="auth-title">Hutang Puasa Family</div>
       <div class="auth-sub">Catat & kontrol qadha puasa keluarga bersama</div>
       <div class="auth-card">
@@ -1277,30 +1202,30 @@
   <div class="screen" id="screen-setup">
     <div style="flex:1;overflow-y:auto;padding:24px">
       <div style="text-align:center;margin-bottom:24px">
-        <div style="font-size:48px">🏠</div>
+        <div><img src="./icon-192.png" width="64" height="64" alt="Hutang Puasa"></div>
         <div style="font-size:18px;font-weight:800;margin-top:8px">Selamat Datang!</div>
         <div style="font-size:12px;color:var(--sub);margin-top:4px">Buat keluarga baru atau bergabung dengan kode
           undangan</div>
       </div>
       <div class="card">
-        <h4>🌟 Buat Keluarga Baru</h4>
+        <h4>Buat Keluarga Baru</h4>
         <div style="font-size:12px;color:var(--sub);margin-bottom:12px">Anda akan menjadi Kepala Keluarga (Superadmin)
         </div>
         <label class="field-label">Nama Keluarga</label>
         <input class="inp" id="family-name" placeholder="Contoh: Keluarga Bapak Ahmad">
         <label class="field-label">Nama Anda</label>
         <input class="inp" id="owner-name" placeholder="Contoh: Bapak Ahmad">
-        <button class="btn btn-p" onclick="createFamily()">🏠 Buat Keluarga</button>
+        <button class="btn btn-p" onclick="createFamily()">Buat Keluarga</button>
       </div>
       <div class="divider">atau</div>
       <div class="card">
-        <h4>🔗 Gabung dengan Kode Undangan</h4>
+        <h4>Gabung dengan Kode Undangan</h4>
         <label class="field-label">Kode Undangan (6 digit)</label>
         <input class="inp" id="invite-code-input" placeholder="Masukkan kode undangan..." maxlength="6"
           style="text-transform:uppercase;letter-spacing:4px;text-align:center;font-size:18px;font-weight:700">
         <label class="field-label">Nama Anda</label>
         <input class="inp" id="join-name" placeholder="Contoh: Ibu Ahmad">
-        <button class="btn btn-blue" onclick="joinFamily()">🔗 Bergabung</button>
+        <button class="btn btn-blue" onclick="joinFamily()">Bergabung</button>
       </div>
       <button class="btn btn-outline" onclick="signOut()" style="margin-top:8px">Keluar</button>
     </div>
@@ -1311,27 +1236,13 @@
     <div class="header">
       <div class="hdr-top">
         <span class="hdr-bismillah">بِسْمِ اللَّهِ</span>
-        <button class="hdr-user" id="hdr-user-btn" onclick="openUserMenu()">👤 ...</button>
+        <button class="hdr-user" id="hdr-user-btn" onclick="openUserMenu()">...</button>
       </div>
-      <div class="hdr-title" id="hdr-family-name">🕌 Hutang Puasa Family</div>
+      <div class="hdr-title" id="hdr-family-name"><img src="./icon-192.png" width="28" height="28" alt="Hutang Puasa"><span>Hutang Puasa Family</span></div>
       <div class="hdr-dash" id="hdr-dash"></div>
     </div>
-    <div class="tabs">
-      <div class="tab active" id="tab-catat" onclick="setTab('catat')">✏️ Catat</div>
-      <div class="tab" id="tab-riwayat" onclick="setTab('riwayat')">📋 Riwayat</div>
-      <div class="tab" id="tab-chat" onclick="setTab('chat')">💬 Chat<span class="badge" id="chat-badge"
-          style="display:none">0</span></div>
-      <div class="tab" id="tab-settings" onclick="setTab('settings')">⚙️</div>
-    </div>
+    <div class="tabs" id="tabs"></div>
     <div class="content" id="main-content"></div>
-    <div class="bottom-nav">
-      <div class="nav-i active" id="nav-home" onclick="setTab('catat');setNav('home')"><span
-          class="nav-icon">🏠</span>Home</div>
-      <div class="nav-i" id="nav-members" onclick="openMembersModal()"><span class="nav-icon">👥</span>Anggota</div>
-      <div class="nav-i" id="nav-export" onclick="confirmExportExcel()"><span class="nav-icon">📊</span>Export</div>
-      <div class="nav-i" id="nav-cfg" onclick="setTab('settings');setNav('cfg')"><span class="nav-icon">⚙️</span>Setting
-      </div>
-    </div>
   </div>
 
   <!-- MODAL -->
@@ -1343,7 +1254,7 @@
   <div class="toast" id="toast"></div>
 
   <!-- PWA INSTALL BUTTON -->
-  <button id="install-app-btn" onclick="installApp()" style="display:none;position:fixed;left:50%;bottom:84px;transform:translateX(-50%);z-index:2500;background:var(--p);color:#fff;border:none;border-radius:24px;padding:10px 18px;font-family:inherit;font-size:12px;font-weight:700;box-shadow:0 4px 14px rgba(0,0,0,.25);cursor:pointer">⬇️ Install App</button>
+  <button id="install-app-btn" onclick="installApp()" style="display:none;position:fixed;left:50%;bottom:84px;transform:translateX(-50%);z-index:2500;background:var(--p);color:#fff;border:none;border-radius:24px;padding:10px 18px;font-family:inherit;font-size:12px;font-weight:700;box-shadow:0 4px 14px rgba(0,0,0,.25);cursor:pointer">Install App</button>
 
   <script>
     // ======================================================
@@ -1422,7 +1333,7 @@
     let filterUser = 'all';
     let filterStatus = 'all';
     let sortMode = 'hutang_terbaru';
-    let currentTheme = 'green';
+    let currentTheme = 'playful';
 
     // chat
     let _chatRef = null;
@@ -1437,6 +1348,505 @@
     let allFeedbackList = {};
     const APP_SUPERADMIN_EMAIL = 'ryan.trisyardi@gmail.com';
     const SAWERIA_URL = 'https://saweria.co/ryantrisyardi';
+
+    // ======================================================
+    // ICONS (SVG line, gaya Lucide) + DOODLES
+    // ======================================================
+    const IC = {
+      pen: '<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>',
+      list: '<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>',
+      checks: '<path d="m3 6 2 2 4-4M3 14l2 2 4-4M13 6h8M13 14h8M13 20h8"/>',
+      chart: '<path d="M3 3v18h18"/><path d="m7 15 4-5 3 3 5-7"/>',
+      chat: '<path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-5.6A8 8 0 1 1 21 12z"/>',
+      cog: '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/>',
+      plus: '<path d="M12 5v14M5 12h14"/>', check: '<path d="m5 12 5 5 9-10"/>', x: '<path d="M6 6l12 12M18 6 6 18"/>',
+      checkchk: '<path d="m2 12 5 5 9-10M12 17l1 1 9-10"/>',
+      trash: '<path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/>',
+      reply: '<path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 6 6v3"/>',
+      copy: '<rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/>',
+      pin: '<path d="M12 17v5M8 3h8l-1 7 3 3v2H6v-2l3-3z"/>',
+      smile: '<circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/>',
+      search: '<circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/>',
+      info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>',
+      vote: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+      bold: '<path d="M7 4h6a4 4 0 0 1 0 8H7zM7 12h7a4 4 0 0 1 0 8H7z"/>',
+      italic: '<path d="M19 4h-9M14 20H5M15 4 9 20"/>',
+      under: '<path d="M6 4v7a6 6 0 0 0 12 0V4M4 21h16"/>',
+      ul: '<path d="M9 6h12M9 12h12M9 18h12M4 6h.01M4 12h.01M4 18h.01"/>',
+      ol: '<path d="M10 6h11M10 12h11M10 18h11M4 6h1v4M4 10h2M4 18h2l-2-3h2"/>',
+      link: '<path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/>',
+      send: '<path d="m22 2-11 11M22 2l-7 20-4-9-9-4z"/>',
+      clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+      lock: '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>',
+      globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',
+      crown: '<path d="m3 8 4 4 5-7 5 7 4-4-2 11H5z"/>',
+      user: '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',
+      users: '<circle cx="9" cy="8" r="3.5"/><path d="M2 20a7 7 0 0 1 14 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 4 6"/>',
+      moon: '<path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/>',
+      hist: '<path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5M12 8v4l3 2"/>',
+      archive: '<rect x="3" y="4" width="18" height="5" rx="1"/><path d="M5 9v10h14V9M10 13h4"/>',
+      undo: '<path d="M9 14 4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/>',
+      dl: '<path d="M12 3v12m-5-5 5 5 5-5M4 21h16"/>', ulp: '<path d="M12 15V3m-5 5 5-5 5 5M4 21h16"/>',
+      out: '<path d="M9 21H5V3h4M16 17l5-5-5-5M21 12H9"/>',
+      key: '<circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M16 7l3 3"/>',
+      palette: '<path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 1.5-2s0-2 1.5-2h2a4 4 0 0 0 4-4 9 9 0 0 0-9-10z"/><path d="M7.5 11h.01M10 7h.01M15 7h.01"/>',
+      flame: '<path d="M12 22c4 0 7-3 7-7 0-4-3-6-4-10-3 2-5 5-5 8-2-1-2-3-2-4-2 2-3 4-3 6 0 4 3 7 7 7z"/>',
+      target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
+      skip: '<path d="m5 4 10 8-10 8zM19 5v14"/>', more: '<circle cx="12" cy="5" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="12" cy="19" r="1"/>',
+      heart: '<path d="M20.8 5.6a5 5 0 0 0-7.8 0L12 6.7l-1-1.1a5 5 0 0 0-7.8 6.4L12 21l8.8-9a5 5 0 0 0 0-6.4z"/>',
+      book: '<path d="M4 4h12a4 4 0 0 1 4 4v12H8a4 4 0 0 1-4-4z"/><path d="M8 20a4 4 0 0 1-4-4"/>',
+      bed: '<path d="M3 18V6M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/>',
+      coffee: '<path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10h2a2 2 0 0 1 0 4h-2M7 2v3M11 2v3"/>',
+      sheet: '<path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 12h6M9 16h6"/>', edit: '<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>',
+      down: '<path d="m6 9 6 6 6-6"/>', shield: '<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/>', cal: '<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/>'
+    };
+    function ic(n, s) { return `<svg class="ico" viewBox="0 0 24 24"${s ? ` style="font-size:${s}px"` : ''}>${IC[n] || ''}</svg>`; }
+    const CATS = { ibadah: ['Ibadah', 'moon'], belajar: ['Belajar', 'book'], olahraga: ['Olahraga', 'flame'], tidur: ['Tidur', 'bed'], kesehatan: ['Kesehatan', 'heart'], lainnya: ['Lainnya', 'target'] };
+
+    // Doodle sprite: tipis, outline, dipakai di kedua tema (set berbeda per tema)
+    const DD = {
+      plane: '<path d="M8 30 56 8 44 56 30 38z"/><path d="M30 38 56 8M30 38v12l7-8"/>',
+      doc: '<path d="M16 6h22l12 12v40H16z"/><path d="M38 6v12h12M24 30h20M24 40h20M24 50h12"/>',
+      list: '<rect x="10" y="8" width="44" height="48" rx="6"/><path d="m18 22 4 4 7-8M36 22h12M18 38l4 4 7-8M36 38h12"/>',
+      note: '<path d="M12 8h36a4 4 0 0 1 4 4v44H16a4 4 0 0 1-4-4z"/><path d="M12 52a4 4 0 0 1 4-4h36M24 20h18M24 28h12"/>',
+      db: '<ellipse cx="32" cy="14" rx="20" ry="8"/><path d="M12 14v36c0 4.4 9 8 20 8s20-3.6 20-8V14M12 32c0 4.4 9 8 20 8s20-3.6 20-8"/>',
+      mail: '<rect x="6" y="14" width="52" height="36" rx="5"/><path d="m8 18 24 18 24-18"/>',
+      hex: '<path d="M32 6 54 19v26L32 58 10 45V19z"/><path d="M32 6v52M10 19l44 26"/>',
+      curve: '<path d="M6 44C18 6 30 60 42 28S54 14 58 20"/>',
+      spark: '<path d="M32 6c2 14 6 18 20 20-14 2-18 6-20 20-2-14-6-18-20-20 14-2 18-6 20-20z"/>',
+      ring: '<circle cx="32" cy="32" r="22"/><circle cx="32" cy="32" r="10"/>',
+      moon: '<path d="M46 40A22 22 0 1 1 26 10a17 17 0 0 0 20 30z"/><path d="m48 12 1.5 4 4 1.5-4 1.5L48 23l-1.5-4-4-1.5 4-1.5z"/>',
+      bars: '<path d="M8 56h48M14 56V34M26 56V20M38 56V28M50 56V12"/>',
+      coin: '<circle cx="32" cy="32" r="24"/><path d="M32 18v28M40 24c-2-3-14-4-14 2s16 4 14 10-12 5-15 1"/>',
+      cal: '<rect x="8" y="12" width="48" height="44" rx="6"/><path d="M8 26h48M20 6v12M44 6v12M20 38h6M30 38h6M40 38h4"/>',
+      tgt: '<circle cx="32" cy="32" r="24"/><circle cx="32" cy="32" r="14"/><circle cx="32" cy="32" r="4"/>',
+      beads: '<circle cx="14" cy="36" r="5"/><circle cx="24" cy="46" r="5"/><circle cx="38" cy="48" r="5"/><circle cx="50" cy="40" r="5"/><circle cx="54" cy="26" r="5"/><path d="M32 6v14"/>',
+      trend: '<path d="M6 50 22 32l10 10 26-28M46 14h12v12"/>'
+    };
+    // nama,kiri%,atas%,ukuran,rotasi,tema(pl/co),warna,float
+    const DD_POS = 'plane,3,12,58,-14,pl,1,1;mail,88,6,56,10,pl,2;spark,15,3,34,0,pl,3,1;note,92,32,60,12,pl,1;list,2,40,60,-8,pl,2;db,90,58,54,-6,pl,3;curve,6,64,70,8,pl,1;spark,80,18,26,0,pl,2,1;doc,12,86,56,10,pl,3;plane,84,84,50,28,pl,1,1;ring,45,2,40,0,pl,2;hex,96,46,44,0,pl,1;moon,4,26,50,-10,pl,2;beads,70,92,52,0,pl,3;spark,50,96,30,0,pl,1,1;mail,30,94,44,-12,pl,2;curve,70,2,66,-20,pl,3;ring,1,80,36,0,pl,3;note,50,50,0,0,pl,1;bars,3,10,54,0,co,1;coin,90,8,52,0,co,2;cal,93,34,56,8,co,1;tgt,2,38,56,0,co,2;db,90,60,52,-6,co,3;trend,4,62,66,0,co,1;doc,12,86,54,8,co,2;moon,84,86,50,-12,co,3;list,15,3,46,-8,co,1;ring,50,2,36,0,co,2;hex,96,48,40,0,co,3;beads,68,93,50,0,co,1;curve,34,94,64,0,co,2;coin,1,82,34,0,co,1;spark,78,16,22,0,co,2;bars,45,97,40,0,co,3';
+    function buildDoodles() {
+      const el = document.getElementById('doodles'); if (!el) return;
+      el.innerHTML = DD_POS.split(';').map(s => {
+        const [n, x, y, z, r, t, c, f] = s.split(','); if (!+z) return '';
+        return `<svg class="dd ${t} c${c}${f ? ' fl' : ''}" viewBox="0 0 64 64" style="left:${x}%;top:${y}%;width:${z}px;height:${z}px;transform:rotate(${r}deg);--rt:${r}deg">${DD[n]}</svg>`;
+      }).join('');
+    }
+    buildDoodles();
+
+    const TABS = [['catat', 'pen', 'Catat'], ['riwayat', 'hist', 'Riwayat'], ['routine', 'checks', 'Rutinitas'], ['analisa', 'chart', 'Analisa'], ['chat', 'chat', 'Chat'], ['settings', 'cog', 'Setelan']];
+    function renderTabs() {
+      const t = document.getElementById('tabs'); if (!t) return;
+      t.innerHTML = TABS.map(([k, i, l]) => `<button class="tab${currentTab === k ? ' active' : ''}" id="tab-${k}" onclick="setTab('${k}')">${ic(i)}<span>${l}</span>${k === 'chat' ? '<span class="badge" id="chat-badge" style="display:none">0</span>' : ''}</button>`).join('');
+      updateChatBadge();
+    }
+    function pageHead(i, t, s, right) { return `<div class="phead"><div class="ibox">${ic(i)}</div><div class="grow"><h3>${t}</h3><p>${s}</p></div>${right || ''}</div>`; }
+    function esc(t) { return (t || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+    function lt(d) { const x = d || new Date(); return x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0') + '-' + String(x.getDate()).padStart(2, '0'); }
+    function addDays(s, n) { const d = new Date(s + 'T00:00:00'); d.setDate(d.getDate() + n); return lt(d); }
+    function mName(uid) { return members[uid]?.name || '?'; }
+    function avatar(uid) { return `<span class="av">${esc(mName(uid).trim().charAt(0).toUpperCase())}</span>`; }
+
+    // ======================================================
+    // CHAT
+    // ======================================================
+    const CH = { msgs: [], reply: null, edit: null, q: '', search: false, pend: new Set(), typing: {}, pres: {}, hidden: {}, known: null, tt: null, lastTyp: 0 };
+    const CP = () => 'families/' + familyId + '/chats';
+    const EDIT_MS = 3600000;
+    const REACTS = ['👍', '❤️', '😂', '😮', '🙏', '🎉'];
+
+    function inl(s) {
+      s = esc(s);
+      s = s.replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/__(.+?)__/g, '<u>$1</u>').replace(/(^|[\s(])_(.+?)_(?=[\s).,!?]|$)/g, '$1<i>$2</i>');
+      s = s.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)"]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+      return s.replace(/(^|\s)(https?:\/\/[^\s<"]+)/g, '$1<a href="$2" target="_blank" rel="noopener">$2</a>');
+    }
+    function fmt(raw) {
+      let out = '', list = null; const close = () => list ? `</${list}>` : '';
+      for (const l of (raw || '').split('\n')) {
+        let m;
+        if (m = l.match(/^\s*[-•]\s+(.*)/)) { if (list !== 'ul') { out += close() + '<ul>'; list = 'ul'; } out += '<li>' + inl(m[1]) + '</li>'; }
+        else if (m = l.match(/^\s*\d+[.)]\s+(.*)/)) { if (list !== 'ol') { out += close() + '<ol>'; list = 'ol'; } out += '<li>' + inl(m[1]) + '</li>'; }
+        else { out += close(); list = null; out += inl(l) + '<br>'; }
+      }
+      return (out + close()).replace(/<br>$/, '');
+    }
+    function firstUrl(t) { const m = (t || '').match(/https?:\/\/[^\s<"]+/); return m ? m[0] : null; }
+    function linkCard(t) {
+      const u = firstUrl(t); if (!u) return '';
+      let h = u; try { h = new URL(u).hostname.replace(/^www\./, ''); } catch (e) { }
+      return `<a class="linkcard" href="${esc(u)}" target="_blank" rel="noopener">${ic('globe', 20)}<span><b>${esc(h)}</b>${esc(u.length > 46 ? u.slice(0, 46) + '…' : u)}</span></a>`;
+    }
+    function msgStatus(m) {
+      if (CH.pend.has(m.id)) return 'sending';
+      const o = Object.keys(members).filter(u => u !== me.uid), rc = m.rcpt || {};
+      if (!o.length) return 'sent';
+      if (o.every(u => rc[u]?.r)) return 'read';
+      if (o.every(u => rc[u]?.d)) return 'delivered';
+      return 'sent';
+    }
+    function tick(s) {
+      return s === 'sending' ? `<span title="Sending">${ic('clock')}</span>` : s === 'sent' ? `<span title="Sent">${ic('check')}</span>` : s === 'delivered' ? `<span title="Delivered">${ic('checkchk')}</span>` : `<span class="rd" title="Read">${ic('checkchk')}</span>`;
+    }
+    function startChat() {
+      detachChat();
+      CH.known = null;
+      _chatRef = db.ref(CP()).limitToLast(150);
+      _chatHandler = _chatRef.on('value', snap => {
+        const arr = []; snap.forEach(c => { arr.push({ id: c.key, ...c.val() }); });
+        arr.sort((a, b) => a.time - b.time); CH.msgs = arr;
+        const upd = {};
+        arr.forEach(m => { if (m.senderId !== me.uid && !m.rcpt?.[me.uid]?.d) upd[`${m.id}/rcpt/${me.uid}/d`] = Date.now(); });
+        if (Object.keys(upd).length) db.ref(CP()).update(upd).catch(() => { });
+        const ids = new Set(arr.map(m => m.id));
+        if (CH.known) arr.forEach(m => { if (!CH.known.has(m.id) && m.senderId !== me.uid && document.hidden && window.Notification && Notification.permission === 'granted') new Notification(mName(m.senderId), { body: m.unsent ? '' : (m.text || 'Pesan baru') }); });
+        CH.known = ids;
+        unread = currentTab === 'chat' ? 0 : arr.filter(m => m.senderId !== me.uid && m.time > lastSeenChat && !m.unsent).length;
+        updateChatBadge();
+        if (currentTab === 'chat') renderMsgs();
+      });
+      db.ref('families/' + familyId + '/chatTyping').on('value', s => { CH.typing = s.val() || {}; showTyping(); });
+      db.ref('families/' + familyId + '/presence').on('value', s => { CH.pres = s.val() || {}; paintWho(); });
+      db.ref('families/' + familyId + '/chatHidden/' + me.uid).on('value', s => { CH.hidden = s.val() || {}; if (currentTab === 'chat') renderMsgs(); });
+      const pr = db.ref('families/' + familyId + '/presence/' + me.uid);
+      db.ref('.info/connected').on('value', s => { if (s.val()) { pr.onDisconnect().set({ online: false, t: firebase.database.ServerValue.TIMESTAMP }); pr.set({ online: true, t: firebase.database.ServerValue.TIMESTAMP }); } });
+    }
+    function startBgChat() { startChat(); }
+    function detachChat() {
+      if (_chatRef && _chatHandler) { _chatRef.off('value', _chatHandler); }
+      _chatRef = null; _chatHandler = null;
+      if (familyId) { ['chatTyping', 'presence'].forEach(k => db.ref('families/' + familyId + '/' + k).off()); if (me) db.ref('families/' + familyId + '/chatHidden/' + me.uid).off(); db.ref('.info/connected').off(); }
+    }
+    function markChatRead() { unread = 0; lastSeenChat = Date.now(); localStorage.setItem('lsc', lastSeenChat); updateChatBadge(); }
+    function updateChatBadge() { const b = document.getElementById('chat-badge'); if (!b) return; b.style.display = unread > 0 && currentTab !== 'chat' ? 'flex' : 'none'; b.textContent = unread > 99 ? '99+' : unread; }
+
+    function renderChat(c) {
+      if (!familyId) { c.innerHTML = '<div class="card">Chat tidak tersedia</div>'; return; }
+      markChatRead();
+      const tb = [['bold', '**', '**'], ['italic', '_', '_'], ['under', '__', '__'], ['ul', '- ', ''], ['ol', '1. ', ''], ['link', '[', '](https://)']];
+      c.innerHTML = `<div class="chat-wrap">
+      <div class="chat-top"><div class="who" id="chat-who"></div>
+        <button class="ib" onclick="CH.search=!CH.search;CH.q='';renderChat(document.getElementById('main-content'))" title="Cari pesan">${ic('search')}</button>
+        <button class="ib" onclick="openPoll()" title="Buat polling">${ic('vote')}</button></div>
+      ${CH.search ? `<div style="position:absolute;top:50px;left:0;right:0;z-index:13;background:var(--card);padding:6px 12px"><input id="chat-q" class="inp" style="margin:0;padding:8px 12px" placeholder="Cari kata kunci..." value="${esc(CH.q)}" oninput="CH.q=this.value;renderMsgs()"></div>` : ''}
+      <div class="chat-msgs" id="chat-msgs"></div>
+      <div class="emoji-panel" id="emoji-panel" style="bottom:var(--cb,60px)"></div>
+      <div class="chat-bar" id="chat-bar">
+        <div id="chat-ctx"></div><div class="typing" id="typing" style="display:none"></div>
+        <div class="fmt">${tb.map(([i, a, b]) => `<button onclick="applyFmt('${a}','${b}')" title="${i}">${ic(i)}</button>`).join('')}</div>
+        <div class="chat-row"><button class="emoji-toggle" onclick="toggleEmoji()">${ic('smile', 20)}</button>
+        <textarea class="chat-inp" id="chat-inp" rows="1" placeholder="Pesan untuk keluarga..." oninput="chatInput(this)" onkeydown="if(event.key==='Enter'&&!event.shiftKey&&window.innerWidth>700){event.preventDefault();sendChat()}"></textarea>
+        <button class="send-btn" onclick="sendChat()">${ic('send', 18)}</button></div>
+      </div></div>`;
+      initEmojiPicker(); paintWho(); paintCtx(); renderMsgs(true); sizeBar();
+      const i = document.getElementById('chat-inp');
+      i.addEventListener('focus', () => setTimeout(() => { setAppHeight(); const b = document.getElementById('chat-msgs'); if (b) b.scrollTop = b.scrollHeight; }, 300));
+    }
+    function sizeBar() { const b = document.getElementById('chat-bar'), m = document.getElementById('chat-msgs'); if (b && m) { const h = b.offsetHeight; m.style.bottom = h + 'px'; const e = document.getElementById('emoji-panel'); if (e) e.style.bottom = h + 'px'; } }
+    function chatInput(el) {
+      el.style.height = 'auto'; el.style.height = Math.min(el.scrollHeight, 96) + 'px'; sizeBar();
+      const now = Date.now();
+      if (now - CH.lastTyp > 2000) {
+        CH.lastTyp = now; const r = db.ref('families/' + familyId + '/chatTyping/' + me.uid);
+        r.onDisconnect().remove(); r.set(now).catch(() => { });
+      }
+      clearTimeout(CH.tt); CH.tt = setTimeout(() => { CH.lastTyp = 0; db.ref('families/' + familyId + '/chatTyping/' + me.uid).remove().catch(() => { }); }, 3000);
+    }
+    function showTyping() {
+      const el = document.getElementById('typing'); if (!el) return;
+      const n = Object.entries(CH.typing).filter(([u, t]) => u !== me.uid && Date.now() - t < 6000).map(([u]) => mName(u));
+      el.style.display = n.length ? 'block' : 'none'; el.textContent = n.length ? n.join(', ') + ' sedang mengetik…' : ''; sizeBar();
+    }
+    function paintWho() {
+      const el = document.getElementById('chat-who'); if (!el) return;
+      el.innerHTML = Object.keys(members).filter(u => u !== me.uid).map(u => { const p = CH.pres[u]; return `<span style="margin-right:10px"><i class="on-dot${p?.online ? ' on' : ''}"></i>${esc(mName(u))} ${p?.online ? 'online' : (p?.t ? 'terakhir ' + new Date(p.t).toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' }) : 'offline')}</span>`; }).join('') || 'Belum ada anggota lain';
+    }
+    function paintCtx() {
+      const el = document.getElementById('chat-ctx'); if (!el) return;
+      const c = CH.edit ? { t: 'Mengedit pesan', s: CH.edit.text, i: 'pen' } : CH.reply ? { t: 'Membalas ' + mName(CH.reply.senderId), s: CH.reply.text, i: 'reply' } : null;
+      el.innerHTML = c ? `<div class="quote" style="color:var(--p);display:flex;gap:8px;align-items:center">${ic(c.i)}<span style="flex:1;min-width:0"><b>${c.t}</b><br><span style="color:var(--sub)">${esc((c.s || '').slice(0, 60))}</span></span><span onclick="CH.reply=null;CH.edit=null;paintCtx();sizeBar()" style="cursor:pointer">${ic('x')}</span></div>` : '';
+      sizeBar();
+    }
+    function applyFmt(a, b) {
+      const t = document.getElementById('chat-inp'); if (!t) return;
+      const s = t.selectionStart, e = t.selectionEnd, sel = t.value.slice(s, e) || 'teks';
+      t.value = t.value.slice(0, s) + a + sel + b + t.value.slice(e); t.focus(); chatInput(t);
+    }
+    function renderMsgs(forceBottom) {
+      const box = document.getElementById('chat-msgs'); if (!box) return;
+      const near = forceBottom || box.scrollHeight - box.scrollTop - box.clientHeight < 120;
+      let list = CH.msgs.filter(m => !CH.hidden[m.id]);
+      const q = CH.q.trim().toLowerCase(); if (q) list = list.filter(m => !m.unsent && (m.text || '').toLowerCase().includes(q));
+      const pins = CH.msgs.filter(m => m.pinned && !m.unsent);
+      let h = '';
+      if (pins.length) { const p = pins[pins.length - 1]; h += `<div class="pinbar" onclick="document.getElementById('m-${p.id}')?.scrollIntoView({behavior:'smooth',block:'center'})">${ic('pin')}<span style="flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis">${pins.length > 1 ? pins.length + ' pesan disematkan · ' : ''}${esc((p.text || '').slice(0, 70))}</span></div><div style="height:24px"></div>`; }
+      if (q) h += `<div class="note-soft">${list.length} hasil untuk "${esc(q)}"</div>`;
+      if (!list.length && !q) h += '<div style="text-align:center;padding:40px;color:var(--sub);font-size:12px">Belum ada pesan. Mulai menyapa!</div>';
+      let prev = '';
+      list.forEach(m => {
+        const d = new Date(m.time), day = d.toLocaleDateString('id-ID', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+        if (day !== prev) { h += `<div class="day-sep">${day}</div>`; prev = day; }
+        const isMe = m.senderId === me.uid, ts = d.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Jakarta' });
+        let body;
+        if (m.unsent) body = `<i style="opacity:.7">Pesan ini telah ditarik</i>`;
+        else {
+          const rp = m.replyTo ? `<div class="quote"><b>${esc(mName(m.replyTo.senderId))}</b><br>${esc((m.replyTo.text || '').slice(0, 80))}</div>` : '';
+          let pl = '';
+          if (m.type === 'poll' && m.poll) {
+            const v = m.v || {}, vals = Object.values(v), tot = vals.length;
+            pl = m.poll.opts.map((o, i) => { const n = vals.filter(x => x === i).length, pc = tot ? Math.round(n / tot * 100) : 0; return `<div class="poll-opt${v[me.uid] === i ? ' mine' : ''}" onclick="event.stopPropagation();votePoll('${m.id}',${i})"><i style="width:${pc}%"></i><span><span>${esc(o)}</span><b>${n}</b></span></div>`; }).join('') + `<div style="font-size:10px;opacity:.7;margin-top:4px">${tot} suara${m.poll.closed ? ' · ditutup' : ''}</div>`;
+          }
+          body = rp + (m.type === 'poll' ? `<b>${ic('vote')} ${esc(m.text)}</b>${pl}` : fmt(m.text) + linkCard(m.text));
+        }
+        const rc = {}; Object.values(m.react || {}).forEach(e => rc[e] = (rc[e] || 0) + 1);
+        const reacts = Object.keys(rc).length ? `<div class="reacts">${Object.entries(rc).map(([e, n]) => `<span>${e} ${n}</span>`).join('')}</div>` : '';
+        h += `<div class="msg-wrap ${isMe ? 'me' : 'other'}" id="m-${m.id}"><div class="msg-bubble" onclick="bubbleTap(event,'${m.id}')">
+          ${!isMe ? `<div class="msg-sender">${esc(mName(m.senderId))}</div>` : ''}${body}${reacts}
+          <div class="msg-meta">${m.pinned ? ic('pin') : ''}${m.edited && !m.unsent ? 'Edited · ' : ''}${ts}${isMe && !m.unsent ? tick(msgStatus(m)) : ''}</div></div></div>`;
+      });
+      h += '<div id="typing-slot"></div>';
+      box.innerHTML = h;
+      if (near) requestAnimationFrame(() => { box.scrollTop = box.scrollHeight; });
+      if (currentTab === 'chat' && !document.hidden) {
+        const upd = {}; CH.msgs.forEach(m => { if (m.senderId !== me.uid && !m.rcpt?.[me.uid]?.r) upd[`${m.id}/rcpt/${me.uid}/r`] = Date.now(); });
+        if (Object.keys(upd).length) db.ref(CP()).update(upd).catch(() => { });
+        markChatRead();
+      }
+    }
+    function bubbleTap(e, id) { if (e.target.closest('a')) return; openMsgMenu(id); }
+    function getMsg(id) { return CH.msgs.find(m => m.id === id); }
+    function openMsgMenu(id) {
+      const m = getMsg(id); if (!m) return;
+      const mine = m.senderId === me.uid, can1h = mine && Date.now() - m.time < EDIT_MS && !m.unsent && m.type !== 'poll';
+      const a = (i, t, f, cls) => `<button class="sheet-act ${cls || ''}" onclick="closeModal();${f}">${ic(i)}${t}</button>`;
+      let h = '';
+      if (!m.unsent) h += `<div class="qr">${REACTS.map(e => `<span onclick="closeModal();reactMsg('${id}','${e}')">${e}</span>`).join('')}</div>`;
+      if (!m.unsent) h += a('reply', 'Balas', `replyTo('${id}')`) + a('copy', 'Salin', `copyMsg('${id}')`) + a('pin', m.pinned ? 'Lepas sematan' : 'Sematkan', `pinMsg('${id}')`);
+      if (mine) h += a('info', 'Info pesan', `msgInfo('${id}')`);
+      if (can1h) h += a('pen', 'Edit (maks. 1 jam)', `editMsg('${id}')`);
+      if (mine && !m.unsent) h += a('undo', 'Tarik pesan (dari semua sisi)', `unsendMsg('${id}')`, 'red');
+      if (mine) h += a('trash', 'Hapus untuk saya', `hideMsg('${id}')`, 'red');
+      openModal(`<div class="modal-title">Pesan</div>${h}`);
+    }
+    function reactMsg(id, e) { const m = getMsg(id); const cur = m?.react?.[me.uid]; db.ref(CP() + '/' + id + '/react/' + me.uid).set(cur === e ? null : e).catch(() => toast('Gagal memberi reaksi')); }
+    function replyTo(id) { CH.reply = getMsg(id); CH.edit = null; paintCtx(); document.getElementById('chat-inp')?.focus(); }
+    function copyMsg(id) { const m = getMsg(id); navigator.clipboard.writeText(m.text || '').then(() => toast('Pesan disalin')).catch(() => toast('Gagal menyalin')); }
+    function pinMsg(id) { const m = getMsg(id); db.ref(CP() + '/' + id + '/pinned').set(m.pinned ? null : { by: me.uid, at: Date.now() }).catch(() => toast('Gagal menyematkan')); }
+    function editMsg(id) { const m = getMsg(id); if (Date.now() - m.time >= EDIT_MS) { toast('Batas edit 1 jam sudah lewat'); return; } CH.edit = m; CH.reply = null; const i = document.getElementById('chat-inp'); i.value = m.text; chatInput(i); paintCtx(); i.focus(); }
+    function unsendMsg(id) { openModal(`<div class="modal-title">Tarik pesan?</div><p style="text-align:center;color:var(--sub);font-size:13px">Pesan akan hilang dari kedua sisi dan diganti keterangan "ditarik".</p><button class="btn btn-red" onclick="doUnsend('${id}')">Tarik pesan</button><button class="btn btn-outline" onclick="closeModal()">Batal</button>`); }
+    async function doUnsend(id) { closeModal(); await db.ref(CP() + '/' + id).update({ unsent: true, text: '', poll: null, replyTo: null, react: null, pinned: null, v: null }).catch(() => toast('Gagal menarik pesan')); }
+    function hideMsg(id) { db.ref('families/' + familyId + '/chatHidden/' + me.uid + '/' + id).set(true).catch(() => toast('Gagal menghapus')); }
+    function msgInfo(id) {
+      const m = getMsg(id), t = x => x ? new Date(x).toLocaleString('id-ID', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : '-';
+      const rows = Object.keys(members).filter(u => u !== me.uid).map(u => { const r = m.rcpt?.[u] || {}; return `<div class="member-item"><div><b>${esc(mName(u))}</b><div style="font-size:11px;color:var(--sub)">Diterima: ${t(r.d)}</div></div><span class="pill ${r.r ? 'ok' : 'gray'}">${r.r ? 'Dibaca ' + t(r.r) : 'Belum dibaca'}</span></div>`; }).join('');
+      openModal(`<div class="modal-title">Info pesan</div><div style="font-size:12px;color:var(--sub);margin-bottom:8px">Dikirim: ${t(m.time)}</div>${rows}<button class="btn btn-outline" onclick="closeModal()">Tutup</button>`);
+    }
+    async function sendChat() {
+      const inp = document.getElementById('chat-inp'); if (!inp) return;
+      const text = inp.value.trim(); if (!text) return;
+      if (CH.edit) {
+        const m = CH.edit; CH.edit = null;
+        if (Date.now() - m.time >= EDIT_MS) { toast('Batas edit 1 jam sudah lewat'); } else await db.ref(CP() + '/' + m.id).update({ text, edited: true, editedAt: Date.now() }).catch(() => toast('Gagal mengedit'));
+      } else {
+        const id = db.ref(CP()).push().key, msg = { senderId: me.uid, senderName: myProfile.name, text, time: Date.now(), edited: false };
+        if (CH.reply) msg.replyTo = { id: CH.reply.id, senderId: CH.reply.senderId, text: (CH.reply.text || '').slice(0, 120) };
+        CH.reply = null; CH.pend.add(id);
+        db.ref(CP() + '/' + id).set(msg).then(() => { CH.pend.delete(id); renderMsgs(); }).catch(() => { CH.pend.delete(id); toast('Gagal mengirim'); renderMsgs(); });
+      }
+      inp.value = ''; inp.style.height = 'auto'; paintCtx();
+      document.getElementById('emoji-panel').style.display = 'none';
+      db.ref('families/' + familyId + '/chatTyping/' + me.uid).remove().catch(() => { });
+    }
+    function openPoll() {
+      openModal(`<div class="modal-title">Buat polling</div><label>Pertanyaan</label><input id="pl-q" placeholder="Mau buka puasa di mana?"><label>Pilihan (satu per baris, min. 2)</label><textarea id="pl-o" style="height:96px" placeholder="Di rumah&#10;Di luar"></textarea><button class="btn btn-p" onclick="sendPoll()">Kirim polling</button><button class="btn btn-outline" onclick="closeModal()">Batal</button>`);
+    }
+    function sendPoll() {
+      const q = v('pl-q'), o = (document.getElementById('pl-o').value || '').split('\n').map(s => s.trim()).filter(Boolean).slice(0, 8);
+      if (!q || o.length < 2) { toast('Isi pertanyaan dan minimal 2 pilihan'); return; }
+      closeModal(); const id = db.ref(CP()).push().key;
+      db.ref(CP() + '/' + id).set({ senderId: me.uid, senderName: myProfile.name, text: q, time: Date.now(), type: 'poll', poll: { opts: o } }).catch(() => toast('Gagal membuat polling'));
+    }
+    function votePoll(id, i) { const m = getMsg(id); if (m.poll.closed) { toast('Polling sudah ditutup'); return; } db.ref(CP() + '/' + id + '/v/' + me.uid).set(m.v?.[me.uid] === i ? null : i).catch(() => toast('Gagal memilih')); }
+    function initEmojiPicker() {
+      const p = document.getElementById('emoji-panel'); if (!p) return;
+      const em = ['😊', '😂', '🥰', '😍', '🤩', '😅', '😭', '🥺', '😎', '🤔', '😴', '🥱', '🤣', '😇', '😆', '😋', '🤭', '😤', '🥳', '🎉', '👍', '👎', '🙏', '❤️', '💪', '✨', '🌟', '🌙', '☀️', '🍰', '🥘', '🕌', '📿', '✅', '❌', '😮'];
+      p.innerHTML = `<div style="display:grid;grid-template-columns:repeat(8,1fr);gap:4px;padding:8px">${em.map(e => `<span onclick="insertEmoji('${e}')" style="font-size:22px;text-align:center;cursor:pointer;padding:4px">${e}</span>`).join('')}</div>`;
+    }
+    function toggleEmoji() { const p = document.getElementById('emoji-panel'); if (p) p.style.display = p.style.display === 'block' ? 'none' : 'block'; }
+    function insertEmoji(e) { const i = document.getElementById('chat-inp'); if (i) { i.value += e; i.focus(); } document.getElementById('emoji-panel').style.display = 'none'; }
+
+    // ======================================================
+    // RUTINITAS
+    // ======================================================
+    const RT = { pub: {}, priv: {}, logs: {}, plogs: {}, sub: 'today', date: lt(), aWho: null, aRange: 30, refs: [] };
+    const DAYN = ['Min', 'Sen', 'Sel', 'Rab', 'Kam', 'Jum', 'Sab'];
+    const RP = () => 'families/' + familyId;
+    function startRoutines() {
+      stopRoutines(); RT.aWho = RT.aWho || me.uid;
+      const on = (path, key, q) => { const r = q ? q(db.ref(path)) : db.ref(path); r.on('value', s => { RT[key] = s.val() || {}; if (currentTab === 'routine' || currentTab === 'analisa' || currentTab === 'catat') renderContent(); }); RT.refs.push(r); };
+      on(RP() + '/routines', 'pub'); on(RP() + '/private/' + me.uid + '/routines', 'priv');
+      on(RP() + '/routineLogs', 'logs', r => r.orderByKey().limitToLast(120)); on(RP() + '/private/' + me.uid + '/logs', 'plogs', r => r.orderByKey().limitToLast(120));
+    }
+    function stopRoutines() { RT.refs.forEach(r => r.off()); RT.refs = []; }
+    function allR() { return [...Object.entries(RT.pub).map(([id, r]) => ({ id, ...r, priv: false })), ...Object.entries(RT.priv).map(([id, r]) => ({ id, ...r, priv: true }))]; }
+    function effRev(r, d) { const ks = Object.keys(r.revs || {}).sort(); let k = ks[0]; ks.forEach(x => { if (x <= d) k = x; }); return r.revs?.[k]; }
+    function isDue(r, uid, d) {
+      if (r.status === 'proposed' || r.status === 'rejected') return false;
+      const ks = Object.keys(r.revs || {}).sort(); if (!ks.length || d < ks[0]) return false;
+      if (r.status === 'archived' && r.archivedDate && d >= r.archivedDate) return false;
+      const rv = effRev(r, d); if (!rv || !(rv.days || []).includes(new Date(d + 'T00:00:00').getDay())) return false;
+      return rv.who === 'all' || (rv.who || []).includes(uid);
+    }
+    function getLog(r, uid, d) { return r.priv ? RT.plogs[d]?.[r.id] : RT.logs[d]?.[r.id]?.[uid]; }
+    function stOf(r, uid, d) { const l = getLog(r, uid, d); return l ? l.status : (d < lt() ? 'missed' : 'pending'); }
+    function visibleTo(uid) { return allR().filter(r => uid === me.uid ? true : !r.priv); }
+    function canManage(r) { return r.priv ? true : (isSuperAdmin || r.createdBy === me.uid); }
+
+    function renderRoutine() {
+      const sub = RT.sub;
+      const head = pageHead('checks', 'Rutinitas keluarga', 'Pengingat & jadwal yang disepakati bersama', `<button class="ib" onclick="openRoutineForm()" title="Tambah aktivitas">${ic('plus')}</button>`);
+      const seg = `<div class="seg">${[['today', 'Hari ini'], ['sched', 'Jadwal'], ['prop', 'Usulan']].map(([k, l]) => `<button class="${sub === k ? 'on' : ''}" onclick="RT.sub='${k}';renderContent()">${l}</button>`).join('')}</div>`;
+      return head + seg + (sub === 'today' ? rtToday() : sub === 'sched' ? rtSched() : rtProp());
+    }
+    function rtIcon(r) { return ic((CATS[r.cat] || CATS.lainnya)[1]); }
+    function rtMeta(r, d) { const rv = effRev(r, d || lt()) || {}; return `${rv.time ? `<span>${ic('clock')} ${rv.time}</span>` : ''}${rv.target ? `<span>${ic('target')} ${rv.target} ${esc(rv.unit || '')}</span>` : ''}<span class="pill ${r.priv ? 'gray' : ''}">${ic(r.priv ? 'lock' : 'globe')} ${r.priv ? 'Pribadi' : 'Publik'}</span>`; }
+    function rtToday() {
+      const today = lt(), d = RT.date;
+      const strip = Array.from({ length: 7 }, (_, i) => addDays(today, i - 6)).map(x => { const dt = new Date(x + 'T00:00:00'); return `<div class="dchip${x === d ? ' on' : ''}" onclick="RT.date='${x}';renderContent()">${DAYN[dt.getDay()]}<b>${dt.getDate()}</b></div>`; }).join('');
+      const canMark = d <= today && d >= addDays(today, -2);
+      const items = allR().filter(r => isDue(r, me.uid, d) || (!r.priv && r.status === 'active' && Object.values(effRev(r, d)?.who || []).length && isDue(r, me.uid, d)));
+      const pubOthers = r => Object.keys(members).filter(u => u !== me.uid && isDue(r, u, d));
+      const cards = items.map(r => {
+        const l = getLog(r, me.uid, d), st = l ? l.status : 'none';
+        const chips = r.priv ? '' : pubOthers(r).map(u => { const s = stOf(r, u, d), cl = s === 'done' ? 'd' : s === 'skipped' ? 's' : '', lb = s === 'done' ? 'sudah' : s === 'skipped' ? 'dilewati' : s === 'missed' ? 'terlewat' : 'belum'; return `<span class="mchip ${cl}" ${isSuperAdmin && d <= today ? `onclick="openCorrect('${r.id}','${u}','${d}')" style="cursor:pointer"` : ''}>${avatar(u)}${esc(mName(u))} · ${lb}</span>`; }).join('');
+        return `<div class="rt ${st === 'done' ? 'done' : ''}"><div class="rt-top"><div class="ibox">${rtIcon(r)}</div><div class="grow"><div class="rt-name">${esc(r.title)}</div><div class="rt-sub">${rtMeta(r, d)}</div></div>
+          ${canMark ? `<div class="chk ${st === 'done' ? 'on' : st === 'skipped' ? 'skip' : ''}" onclick="openMark('${r.id}','${d}')">${ic(st === 'skipped' ? 'skip' : 'check')}</div>` : `<span class="pill ${st === 'done' ? 'ok' : 'gray'}">${st === 'done' ? 'Selesai' : st === 'skipped' ? 'Dilewati' : 'Terlewat'}</span>`}</div>
+          ${l?.note || l?.value ? `<div class="rec-note">${l.value ? `${l.value} ${esc(rvUnit(r, d))}` : ''}${l.value && l.note ? ' · ' : ''}${esc(l.note || '')}</div>` : ''}
+          ${l?.corr ? `<div class="rec-note">${ic('shield')} Dikoreksi ${esc(mName(l.corr.by))}: ${esc(l.corr.reason)}</div>` : ''}
+          ${chips ? `<div class="chips">${chips}</div>` : ''}</div>`;
+      }).join('');
+      return `<div class="dstrip">${strip}</div>${cards || `<div class="empty"><div class="ibox" style="margin:0 auto 10px">${ic('checks')}</div>Belum ada aktivitas pada hari ini.<br>Tambahkan lewat tombol + di kanan atas.</div>`}`;
+    }
+    function rvUnit(r, d) { return effRev(r, d)?.unit || ''; }
+    function openMark(rid, d) {
+      const r = allR().find(x => x.id === rid), l = getLog(r, me.uid, d), rv = effRev(r, d) || {};
+      openModal(`<div class="modal-title">${esc(r.title)}</div><div style="text-align:center;font-size:12px;color:var(--sub);margin-bottom:8px">${fmtDate(d)}</div>
+      ${rv.target ? `<label>Realisasi (${esc(rv.unit || '')}) — target ${rv.target}</label><input type="number" id="mk-v" value="${l?.value || rv.target}" min="0">` : ''}
+      <label>Catatan (opsional)</label><textarea id="mk-n" placeholder="Misal: baca 2 bab">${esc(l?.note || '')}</textarea>
+      <button class="btn btn-p" onclick="doMark('${rid}','${d}','done')">${ic('check')} Selesai</button>
+      <button class="btn btn-outline" onclick="doMark('${rid}','${d}','skipped')">${ic('skip')} Lewati hari ini</button>
+      ${l ? `<button class="btn btn-outline" onclick="doMark('${rid}','${d}','clear')">${ic('undo')} Batalkan catatan</button>` : ''}`);
+    }
+    async function doMark(rid, d, status) {
+      const r = allR().find(x => x.id === rid), path = r.priv ? `${RP()}/private/${me.uid}/logs/${d}/${rid}` : `${RP()}/routineLogs/${d}/${rid}/${me.uid}`;
+      closeModal();
+      if (status === 'clear') { await db.ref(path).remove().catch(() => toast('Gagal')); return; }
+      const rv = effRev(r, d) || {}, val = document.getElementById('mk-v'), note = document.getElementById('mk-n');
+      const old = getLog(r, me.uid, d);
+      await db.ref(path).set({ status, note: note ? note.value.trim() : '', value: val && status === 'done' ? (+val.value || 0) : 0, at: Date.now(), by: me.uid, snap: { title: r.title, target: rv.target || 0, unit: rv.unit || '' }, ...(old?.corr ? { corr: old.corr } : {}) }).catch(() => toast('Gagal menyimpan'));
+      if (status === 'done') toast('Tercatat. Terima kasih sudah konsisten!');
+    }
+    function openCorrect(rid, uid, d) {
+      const r = allR().find(x => x.id === rid), s = stOf(r, uid, d);
+      openModal(`<div class="modal-title">Koreksi untuk ${esc(mName(uid))}</div><div class="note-soft">Koreksi dicatat dengan alasan dan terlihat oleh ${esc(mName(uid))}. Anggota tetap menjadi pihak yang menandai penyelesaiannya sendiri.</div>
+      <label>${esc(r.title)} · ${fmtDate(d)} · sekarang: ${s}</label><select id="co-s"><option value="done">Selesai</option><option value="skipped">Dilewati</option></select>
+      <label>Alasan koreksi (wajib)</label><textarea id="co-r" placeholder="Contoh: sudah dikonfirmasi langsung oleh yang bersangkutan"></textarea>
+      <button class="btn btn-p" onclick="doCorrect('${rid}','${uid}','${d}')">Simpan koreksi</button><button class="btn btn-outline" onclick="closeModal()">Batal</button>`);
+    }
+    async function doCorrect(rid, uid, d) {
+      const reason = v('co-r'); if (!reason) { toast('Alasan wajib diisi'); return; }
+      const r = allR().find(x => x.id === rid), old = getLog(r, uid, d) || {}, rv = effRev(r, d) || {};
+      closeModal();
+      await db.ref(`${RP()}/routineLogs/${d}/${rid}/${uid}`).set({ ...old, status: v('co-s') || 'done', at: old.at || Date.now(), by: old.by || uid, snap: old.snap || { title: r.title, target: rv.target || 0, unit: rv.unit || '' }, corr: { by: me.uid, at: Date.now(), reason, from: old.status || 'none' } }).catch(() => toast('Gagal'));
+    }
+    function rtSched() {
+      const mine = allR().filter(r => r.status === 'active' && (r.priv || r.status === 'active'));
+      const arch = allR().filter(r => r.status === 'archived');
+      const row = r => { const rv = effRev(r, lt()) || {}; return `<div class="rt"><div class="rt-top"><div class="ibox">${rtIcon(r)}</div><div class="grow"><div class="rt-name">${esc(r.title)}</div><div class="rt-sub">${rtMeta(r)}<span>${(rv.days || []).map(x => DAYN[x]).join(', ')}</span></div><div class="rt-sub">${rv.who === 'all' ? 'Untuk semua anggota' : (rv.who || []).map(mName).join(', ')}</div></div></div>
+        ${canManage(r) ? `<div class="rec-actions" style="grid-template-columns:1fr 1fr"><button class="act-btn" onclick="openRoutineForm('${r.id}')">${ic('pen')} Ubah</button><button class="act-btn" onclick="archiveRt('${r.id}',${r.status === 'archived'})">${ic('archive')} ${r.status === 'archived' ? 'Aktifkan' : 'Arsipkan'}</button></div>` : ''}</div>`; };
+      return `<div class="note-soft">Perubahan jadwal hanya berlaku mulai hari ini; riwayat sebelumnya tidak berubah. Aktivitas yang sudah punya riwayat hanya bisa diarsipkan.</div>${mine.map(row).join('') || '<div class="empty">Belum ada aktivitas.</div>'}${arch.length ? `<h4 style="margin:14px 2px 8px">Arsip</h4>${arch.map(row).join('')}` : ''}`;
+    }
+    function rtProp() {
+      const props = Object.entries(RT.pub).filter(([, r]) => r.status === 'proposed');
+      return `<div class="card"><h4>Usulkan aktivitas bersama</h4><div style="font-size:12px;color:var(--sub);margin-bottom:10px">${isSuperAdmin ? 'Sebagai Kepala Keluarga, Anda bisa langsung membuat aktivitas bersama lewat tombol +.' : 'Aktivitas bersama diputuskan Kepala Keluarga. Kirim usulan Anda di sini.'}</div>${isSuperAdmin ? '' : `<button class="btn btn-p" onclick="openRoutineForm(null,true)">${ic('plus')} Buat usulan</button>`}</div>
+      ${props.map(([id, r]) => `<div class="rt"><div class="rt-top"><div class="ibox">${rtIcon({ ...r })}</div><div class="grow"><div class="rt-name">${esc(r.title)}</div><div class="rt-sub">Diusulkan ${esc(mName(r.createdBy))}</div></div></div>${isSuperAdmin ? `<div class="rec-actions" style="grid-template-columns:1fr 1fr"><button class="act-btn solid" onclick="decideRt('${id}',true)">${ic('check')} Setujui</button><button class="act-btn" style="color:var(--red)" onclick="decideRt('${id}',false)">${ic('x')} Tolak</button></div>` : '<span class="pill warn">Menunggu keputusan</span>'}</div>`).join('') || '<div class="empty">Belum ada usulan.</div>'}`;
+    }
+    function decideRt(id, ok) { db.ref(`${RP()}/routines/${id}/status`).set(ok ? 'active' : 'rejected').then(() => toast(ok ? 'Usulan disetujui' : 'Usulan ditolak')).catch(() => toast('Gagal')); }
+    function openRoutineForm(rid, propose) {
+      const ex = rid ? allR().find(x => x.id === rid) : null, rv = ex ? (effRev(ex, lt()) || {}) : { days: [0, 1, 2, 3, 4, 5, 6], who: 'all' };
+      const preset = [['Ngaji / tadarus', 'ibadah', 15], ['Baca buku', 'belajar', 30], ['Olahraga', 'olahraga', 30], ['Tidur cepat', 'tidur', 0]];
+      openModal(`<div class="modal-title">${ex ? 'Ubah aktivitas' : propose ? 'Usulkan aktivitas bersama' : 'Aktivitas baru'}</div>
+      ${ex ? '' : `<div class="chips" style="margin:0 0 8px">${preset.map(([t, c, m]) => `<span class="mchip" style="cursor:pointer" onclick="document.getElementById('rf-t').value='${t}';document.getElementById('rf-c').value='${c}';document.getElementById('rf-g').value='${m || ''}'">${t}</span>`).join('')}</div>`}
+      <label>Nama aktivitas</label><input id="rf-t" value="${esc(ex?.title || '')}" placeholder="Contoh: Baca buku 30 menit">
+      <label>Kategori</label><select id="rf-c">${Object.entries(CATS).map(([k, c]) => `<option value="${k}" ${ex?.cat === k ? 'selected' : ''}>${c[0]}</option>`).join('')}</select>
+      <label>Hari</label><div class="dayp">${DAYN.map((n, i) => `<label><input type="checkbox" class="rf-d" value="${i}" ${(rv.days || []).includes(i) ? 'checked' : ''}><span>${n}</span></label>`).join('')}</div>
+      <label>Jam pengingat</label><input type="time" id="rf-h" value="${rv.time || ''}">
+      <div style="display:flex;gap:8px"><div style="flex:1"><label>Target</label><input type="number" id="rf-g" value="${rv.target || ''}" min="0" placeholder="30"></div><div style="flex:1"><label>Satuan</label><input id="rf-u" value="${esc(rv.unit || 'menit')}"></div></div>
+      ${ex || propose ? '' : `<label>Tipe</label><select id="rf-v" onchange="document.getElementById('rf-w').style.display=this.value==='priv'?'none':'block'">${isSuperAdmin ? '<option value="shared">Publik — aktivitas bersama keluarga</option>' : ''}<option value="pub">Publik — hanya saya, terlihat semua</option><option value="priv">Pribadi — hanya saya yang melihat</option></select>`}
+      ${isSuperAdmin && !ex ? `<div id="rf-w"><label>Untuk siapa</label>${Object.entries(members).map(([u, m]) => `<label style="text-transform:none;display:flex;align-items:center;margin-top:6px"><input type="checkbox" class="rf-m" value="${u}" checked>${esc(m.name)}</label>`).join('')}</div>` : ''}
+      <button class="btn btn-p" onclick="saveRoutine('${rid || ''}',${!!propose})">Simpan</button><button class="btn btn-outline" onclick="closeModal()">Batal</button>`);
+    }
+    async function saveRoutine(rid, propose) {
+      const title = v('rf-t'), days = [...document.querySelectorAll('.rf-d:checked')].map(x => +x.value);
+      if (!title || !days.length) { toast('Isi nama dan pilih minimal satu hari'); return; }
+      const today = lt(), ex = rid ? allR().find(x => x.id === rid) : null;
+      let vis = ex ? (ex.priv ? 'priv' : (ex.createdBy === me.uid && !isSuperAdmin ? 'pub' : 'shared')) : (propose ? 'prop' : v('rf-v') || 'pub');
+      let who = [me.uid]; const sel = [...document.querySelectorAll('.rf-m:checked')].map(x => x.value);
+      if (vis === 'shared' || vis === 'prop') who = (vis === 'prop' || sel.length === Object.keys(members).length) ? 'all' : (sel.length ? sel : [me.uid]);
+      if (ex && !ex.priv && effRev(ex, today)?.who) who = effRev(ex, today).who;
+      const rev = { days, time: v('rf-h') || '', target: +v('rf-g') || 0, unit: v('rf-u') || '', who };
+      closeModal();
+      try {
+        if (ex) {
+          const base = ex.priv ? `${RP()}/private/${me.uid}/routines/${rid}` : `${RP()}/routines/${rid}`;
+          await db.ref(base).update({ title, cat: v('rf-c') }); await db.ref(base + '/revs/' + today).set(rev);
+        } else {
+          const base = vis === 'priv' ? `${RP()}/private/${me.uid}/routines` : `${RP()}/routines`, id = db.ref(base).push().key;
+          await db.ref(base + '/' + id).set({ title, cat: v('rf-c'), status: vis === 'prop' ? 'proposed' : 'active', createdBy: me.uid, createdAt: Date.now(), revs: { [today]: rev } });
+        }
+        toast(propose ? 'Usulan terkirim' : 'Aktivitas disimpan');
+      } catch (e) { toast('Gagal menyimpan'); }
+    }
+    function hasHistory(r) { return Object.values(r.priv ? RT.plogs : RT.logs).some(day => day && day[r.id]) || (Date.now() - (r.createdAt || 0) > 90 * 864e5); }
+    async function archiveRt(id, restore) {
+      const r = allR().find(x => x.id === id), base = r.priv ? `${RP()}/private/${me.uid}/routines/${id}` : `${RP()}/routines/${id}`;
+      await db.ref(base).update(restore ? { status: 'active', archivedDate: null } : { status: 'archived', archivedDate: lt() }).catch(() => toast('Gagal'));
+      toast(restore ? 'Diaktifkan kembali' : 'Diarsipkan — riwayat tetap tersimpan');
+    }
+
+    // ======================================================
+    // ANALISA
+    // ======================================================
+    function calc(uid, rs, from, to) {
+      let done = 0, missed = 0, skipped = 0, tgt = 0, act = 0;
+      for (let d = from; d <= to; d = addDays(d, 1)) rs.forEach(r => {
+        if (!isDue(r, uid, d)) return; const s = stOf(r, uid, d), l = getLog(r, uid, d), rv = effRev(r, d) || {};
+        if (s === 'done') { done++; if (rv.target) { tgt += rv.target; act += l?.value || 0; } } else if (s === 'missed') { missed++; if (rv.target) tgt += rv.target; } else if (s === 'skipped') skipped++;
+      });
+      const n = done + missed; return { done, missed, skipped, pct: n ? Math.round(done / n * 100) : null, tgt, act };
+    }
+    function renderAnalisa() {
+      const today = lt(), rng = RT.aRange, from = addDays(today, -rng + 1), uid = RT.aWho in members ? RT.aWho : me.uid, rs = visibleTo(uid).filter(r => r.status !== 'proposed' && r.status !== 'rejected');
+      const chips = Object.keys(members).map(u => `<button class="sort-btn${u === uid ? ' active' : ''}" onclick="RT.aWho='${u}';renderContent()">${esc(mName(u))}${u === me.uid ? ' (Saya)' : ''}</button>`).join('');
+      const rg = [7, 30, 90].map(n => `<button class="${rng === n ? 'on' : ''}" onclick="RT.aRange=${n};renderContent()">${n} hari</button>`).join('');
+      const t = calc(uid, rs, today, today), w = calc(uid, rs, addDays(today, -6), today), m = calc(uid, rs, addDays(today, -29), today);
+      const P = x => x.pct === null ? '–' : x.pct + '%';
+      const weeks = Array.from({ length: 8 }, (_, i) => { const e = addDays(today, -7 * (7 - i)), c = calc(uid, rs, addDays(e, -6), e); return c.pct; });
+      const bars = weeks.map((p, i) => `<div><i style="height:${p === null ? 3 : Math.max(p * .8, 3)}px"></i>${p === null ? '–' : p + '%'}<br>M${i + 1}</div>`).join('');
+      const per = rs.map(r => ({ r, c: calc(uid, [r], from, today) })).filter(x => x.c.done + x.c.missed + x.c.skipped > 0);
+      const best = per.filter(x => x.c.pct !== null).sort((a, b) => b.c.pct - a.c.pct)[0], low = per.filter(x => x.c.missed > 0).sort((a, b) => b.c.missed - a.c.missed)[0];
+      const rows = per.map(({ r, c }) => { const heat = Array.from({ length: Math.min(rng, 30) }, (_, i) => { const d = addDays(today, -Math.min(rng, 30) + 1 + i); if (!isDue(r, uid, d)) return '<i style="opacity:.25"></i>'; const s = stOf(r, uid, d); return `<i class="${s === 'done' ? 'd' : s === 'missed' ? 'm' : s === 'skipped' ? 's' : ''}" title="${d}"></i>`; }).join('');
+        return `<div class="rt"><div class="rt-top"><div class="ibox">${rtIcon(r)}</div><div class="grow"><div class="rt-name">${esc(r.title)}</div><div class="rt-sub">${c.done} selesai · ${c.missed} terlewat · ${c.skipped} dilewati</div></div><b style="color:var(--p);font-size:18px">${P(c)}</b></div><div class="meter"><i style="width:${c.pct || 0}%"></i></div>${c.tgt ? `<div class="rt-sub" style="margin-top:6px">${ic('target')} Target ${c.tgt} → realisasi ${c.act} ${esc(effRev(r, today)?.unit || '')}</div>` : ''}<div class="heat">${heat}</div></div>`; }).join('');
+      const shared = allR().filter(r => !r.priv && r.status === 'active' && effRev(r, today)?.who === 'all');
+      const together = shared.length ? `<div class="card"><h4>Aktivitas bersama (${rng} hari)</h4>${shared.map(r => `<div style="margin-bottom:10px"><div style="font-weight:700;font-size:13px">${esc(r.title)}</div><div class="chips" style="margin-top:5px">${Object.keys(members).map(u => { const c = calc(u, [r], from, today); return `<span class="mchip">${avatar(u)}${esc(mName(u))} · ${c.pct === null ? '–' : c.pct + '%'}</span>`; }).join('')}</div></div>`).join('')}<div style="font-size:11px;color:var(--sub)">Urutan mengikuti daftar anggota, bukan peringkat.</div></div>` : '';
+      return pageHead('chart', 'Analisa rutinitas', 'Untuk evaluasi dan perbaikan bersama, bukan perbandingan') +
+        `<div class="note-soft">Angka di sini membantu keluarga menyesuaikan jadwal. Tidak ada peringkat antar anggota. Aktivitas pribadi hanya muncul di analisa pemiliknya.</div>
+      <div class="sort-wrap" style="margin:0 0 10px">${chips}</div><div class="seg">${rg}</div>
+      <div class="stats"><div class="stat"><b>${P(t)}</b><span>Hari ini</span></div><div class="stat"><b>${P(w)}</b><span>7 hari</span></div><div class="stat"><b>${P(m)}</b><span>30 hari</span></div></div>
+      <div class="card"><h4>${ic('trend' in IC ? 'trend' : 'chart')} Tren konsistensi (8 minggu)</h4><div class="bars">${bars}</div></div>
+      ${per.length ? `<div class="card"><div style="font-size:12.5px;line-height:1.7">${best ? `${ic('flame')} Paling konsisten: <b>${esc(best.r.title)}</b> (${best.c.pct}%)<br>` : ''}${low ? `${ic('info')} Sering terlewat: <b>${esc(low.r.title)}</b> (${low.c.missed}×) — mungkin jam atau targetnya perlu disesuaikan.` : 'Belum ada aktivitas yang terlewat. Pertahankan.'}</div></div>` : ''}
+      ${rows || '<div class="empty">Belum ada data pada periode ini.</div>'}${together}`;
+    }
 
     // ======================================================
     // INIT — AUTH STATE
@@ -1456,7 +1866,7 @@
       }
       myProfile = snap.val();
       familyId = myProfile.familyId;
-      currentTheme = localStorage.getItem('theme_' + user.uid) || 'green';
+      currentTheme = localStorage.getItem('theme_' + user.uid) || 'playful';
       applyTheme(currentTheme);
       await loadFamily();
       showScreen('app');
@@ -1469,6 +1879,7 @@
       document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
       document.getElementById('screen-' + id).classList.add('active');
       document.getElementById('loading').style.display = 'none';
+      if (id === 'app') renderTabs();
     }
 
     // ======================================================
@@ -1490,7 +1901,7 @@
       <span class="field-label">Password</span>
       <input class="inp" id="a-pass" type="password" placeholder="Minimal 6 karakter">
       <button class="btn btn-p" onclick="doLogin()">Masuk</button>
-      <button class="btn btn-outline" onclick="doGoogle()" style="margin-top:8px">🔵 Masuk dengan Google</button>`;
+      <button class="btn btn-outline" onclick="doGoogle()" style="margin-top:8px">Masuk dengan Google</button>`;
       } else {
         f.innerHTML = `
       <span class="field-label">Email</span>
@@ -1508,7 +1919,7 @@
       if (!email || !pass) { toast('Isi email dan password!'); return; }
       try {
         await auth.signInWithEmailAndPassword(email, pass);
-      } catch (e) { toast('❌ ' + friendlyError(e.code)); }
+      } catch (e) { toast('' + friendlyError(e.code)); }
     }
 
     async function doRegister() {
@@ -1518,14 +1929,14 @@
       if (pass.length < 6) { toast('Password min. 6 karakter!'); return; }
       try {
         await auth.createUserWithEmailAndPassword(email, pass);
-      } catch (e) { toast('❌ ' + friendlyError(e.code)); }
+      } catch (e) { toast('' + friendlyError(e.code)); }
     }
 
     async function doGoogle() {
       try {
         const provider = new firebase.auth.GoogleAuthProvider();
         await auth.signInWithPopup(provider);
-      } catch (e) { toast('❌ ' + friendlyError(e.code)); }
+      } catch (e) { toast('' + friendlyError(e.code)); }
     }
 
     function signOut() {
@@ -1558,15 +1969,15 @@
         await db.ref('users/' + uid).set({ name: oname, familyId: fid, role: 'superadmin' });
         myProfile = { name: oname, familyId: fid, role: 'superadmin' };
         familyId = fid;
-        currentTheme = localStorage.getItem('theme_' + uid) || 'green';
+        currentTheme = localStorage.getItem('theme_' + uid) || 'playful';
         applyTheme(currentTheme);
-        toast('✅ Keluarga berhasil dibuat!');
+        toast('Keluarga berhasil dibuat!');
         await loadFamily();
         showScreen('app');
       } catch (err) {
         console.error(err);
-        toast('❌ Gagal: ' + (err.message || String(err)));
-        if (btn) { btn.disabled = false; btn.textContent = '🏠 Buat Keluarga'; }
+        toast('Gagal: ' + (err.message || String(err)));
+        if (btn) { btn.disabled = false; btn.textContent = 'Buat Keluarga'; }
       }
     }
 
@@ -1579,10 +1990,10 @@
       if (btn) { btn.disabled = true; btn.textContent = 'Bergabung...'; }
       try {
         const snap = await db.ref('invites/' + code).get();
-        if (!snap.exists()) { toast('❌ Kode tidak valid!'); if (btn) { btn.disabled = false; btn.textContent = '🔗 Bergabung'; } return; }
+        if (!snap.exists()) { toast('Kode tidak valid!'); if (btn) { btn.disabled = false; btn.textContent = 'Bergabung'; } return; }
         const inv = snap.val();
-        if (inv.used) { toast('❌ Kode sudah dipakai!'); if (btn) { btn.disabled = false; btn.textContent = '🔗 Bergabung'; } return; }
-        if (Date.now() > inv.expiresAt) { toast('❌ Kode kedaluwarsa!'); if (btn) { btn.disabled = false; btn.textContent = '🔗 Bergabung'; } return; }
+        if (inv.used) { toast('Kode sudah dipakai!'); if (btn) { btn.disabled = false; btn.textContent = 'Bergabung'; } return; }
+        if (Date.now() > inv.expiresAt) { toast('Kode kedaluwarsa!'); if (btn) { btn.disabled = false; btn.textContent = 'Bergabung'; } return; }
         const uid = me.uid, fid = inv.familyId;
         await db.ref('families/' + fid + '/members/' + uid).set({ name: jname, role: 'member', joinedAt: Date.now(), email: me.email || '' });
         await db.ref('users/' + uid).set({ name: jname, familyId: fid, role: 'member' });
@@ -1590,15 +2001,15 @@
         await db.ref('families/' + fid + '/activeInvite/used').set(true);
         myProfile = { name: jname, familyId: fid, role: 'member' };
         familyId = fid;
-        currentTheme = localStorage.getItem('theme_' + uid) || 'green';
+        currentTheme = localStorage.getItem('theme_' + uid) || 'playful';
         applyTheme(currentTheme);
-        toast('✅ Berhasil bergabung!');
+        toast('Berhasil bergabung!');
         await loadFamily();
         showScreen('app');
       } catch (err) {
         console.error(err);
-        toast('❌ Gagal bergabung: ' + (err.message || String(err)));
-        if (btn) { btn.disabled = false; btn.textContent = '🔗 Bergabung'; }
+        toast('Gagal bergabung: ' + (err.message || String(err)));
+        if (btn) { btn.disabled = false; btn.textContent = 'Bergabung'; }
       }
     }
 
@@ -1607,15 +2018,15 @@
     // LOAD FAMILY & LISTENERS
     // ======================================================
     async function loadFamily() {
-      const fsnap = await db.ref('families/' + familyId).get();
-      if (!fsnap.exists()) return;
-      familyData = fsnap.val();
-      members = familyData.members || {};
+      const [nS, sS, mS] = await Promise.all(['name', 'superadmin', 'members'].map(k => db.ref('families/' + familyId + '/' + k).get()));
+      if (!nS.exists()) return;
+      familyData = { name: nS.val(), superadmin: sS.val(), members: mS.val() || {} };
+      members = familyData.members;
       isSuperAdmin = familyData.superadmin === me.uid;
 
       // header
-      document.getElementById('hdr-family-name').textContent = '🕌 ' + familyData.name;
-      document.getElementById('hdr-user-btn').textContent = '👤 ' + myProfile.name;
+      document.getElementById('hdr-family-name').innerHTML = '<img src="./icon-192.png" width="28" height="28" alt=""><span>' + esc(familyData.name) + '</span>';
+      document.getElementById('hdr-user-btn').innerHTML = ic('user') + ' ' + esc(myProfile.name);
 
       // backfill email untuk data lama (sebelum field email ditambahkan)
       if (me.uid in members && !members[me.uid].email && me.email) {
@@ -1639,6 +2050,7 @@
 
       // background chat listener
       startBgChat();
+      startRoutines();
 
       // realtime feedback (kritik & saran)
       startFeedbackListeners();
@@ -1650,6 +2062,7 @@
       if (_recordsRef) _recordsRef.off();
       if (_membersRef) _membersRef.off();
       detachChat();
+      stopRoutines();
       detachFeedback();
     }
 
@@ -1699,6 +2112,8 @@
       if (currentTab === 'catat') c.innerHTML = renderCatat();
       else if (currentTab === 'riwayat') c.innerHTML = renderRiwayat();
       else if (currentTab === 'chat') { renderChat(c); return; }
+      else if (currentTab === 'routine') c.innerHTML = renderRoutine();
+      else if (currentTab === 'analisa') c.innerHTML = renderAnalisa();
       else if (currentTab === 'settings') c.innerHTML = renderSettings();
     }
 
@@ -1734,9 +2149,7 @@
       const yearOpts = Array.from({ length: 6 }, (_, i) => `<option>${new Date().getFullYear() - i}</option>`).join('');
       const today = new Date().toISOString().slice(0, 10);
 
-      return `
-    <div class="card">
-      <h4>✏️ Catat Hutang Puasa</h4>
+      return `${pageHead('pen','Catat hutang puasa','Qadha yang perlu diganti')}<div class="card"><h4>Catat Hutang Puasa</h4>
       ${isSuperAdmin ? `<label>Milik Siapa?</label><select id="f-owner">${memberOpts}</select>` : `<input type="hidden" id="f-owner" value="${me.uid}">`}
       <label>Tanggal Hutang</label>
       <input type="date" id="f-date" value="${today}" max="${today}">
@@ -1744,12 +2157,12 @@
       <select id="f-year">${yearOpts}</select>
       <label>Catatan (opsional)</label>
       <textarea id="f-note" placeholder="Alasan berhalangan..."></textarea>
-      <button class="btn btn-p" style="margin-top:12px" onclick="addRecord()">💾 Simpan</button>
+      <button class="btn btn-p" style="margin-top:12px" onclick="addRecord()">Simpan</button>
     </div>
     <div class="card" style="background:var(--amber-l);border-color:var(--amber)">
-      <div style="font-weight:700;font-size:12px;color:var(--amber);margin-bottom:6px">📥 Catat Banyak Sekaligus</div>
+      <div style="font-weight:700;font-size:12px;color:var(--amber);margin-bottom:6px">Catat Banyak Sekaligus</div>
       <div style="font-size:11px;color:var(--sub);margin-bottom:10px">Catat puluhan hutang tanpa satu-satu</div>
-      <button class="btn btn-amber" onclick="openBulk()">📋 Catat Massal</button>
+      <button class="btn btn-amber" onclick="openBulk()">Catat Massal</button>
     </div>`;
     }
 
@@ -1778,7 +2191,7 @@
       }
 
       const memberOpts = Object.entries(members).map(([uid, m]) => `<option value="${uid}" ${filterUser === uid ? 'selected' : ''}>${m.name}</option>`).join('');
-      const sortBtns = [['hutang_terbaru', '⚠️ Hutang Terbaru'], ['hutang_terlama', '⚠️ Hutang Terlama'], ['lunas_terbaru', '✅ Lunas Terbaru'], ['lunas_terlama', '✅ Lunas Terlama'], ['date_desc', '📅 Semua↓'], ['date_asc', '📅 Semua↑']]
+      const sortBtns = [['hutang_terbaru', 'Hutang Terbaru'], ['hutang_terlama', 'Hutang Terlama'], ['lunas_terbaru', 'Lunas Terbaru'], ['lunas_terlama', 'Lunas Terlama'], ['date_desc', 'Semua↓'], ['date_asc', 'Semua↑']]
         .map(([k, l]) => `<button class="sort-btn${sortMode === k ? ' active' : ''}" onclick="setSort('${k}')">${l}</button>`).join('');
 
       const canEditOthers = isSuperAdmin;
@@ -1789,32 +2202,30 @@
         if (canAct) {
           if (r.status === 'hutang') {
             actBtns = `<div class="rec-actions">
-          <button class="act-btn solid" onclick="openFinish('${r.uid}','${r.rid}')">✅ Selesaikan</button>
-          <button class="act-btn" style="color:var(--blue)" onclick="openEdit('${r.uid}','${r.rid}')">✏️ Edit</button>
-          <button class="act-btn" style="color:var(--red)" onclick="openDelete('${r.uid}','${r.rid}')">🗑 Hapus</button>
+          <button class="act-btn solid" onclick="openFinish('${r.uid}','${r.rid}')">Selesaikan</button>
+          <button class="act-btn" style="color:var(--blue)" onclick="openEdit('${r.uid}','${r.rid}')">Edit</button>
+          <button class="act-btn" style="color:var(--red)" onclick="openDelete('${r.uid}','${r.rid}')">Hapus</button>
         </div>`;
           } else {
             actBtns = `<div class="rec-actions single">
-          <button class="act-btn" style="color:var(--blue)" onclick="openEdit('${r.uid}','${r.rid}')">✏️ Edit</button>
+          <button class="act-btn" style="color:var(--blue)" onclick="openEdit('${r.uid}','${r.rid}')">Edit</button>
         </div>`;
           }
         }
         return `<div class="rec ${r.status}">
       <div class="rec-top">
-        <div class="rec-status ${r.status}">${r.status === 'done' ? '✅ LUNAS' : '⚠️ HUTANG'}</div>
+        <div class="rec-status ${r.status}">${r.status === 'done' ? 'LUNAS' : 'HUTANG'}</div>
         <span class="rec-pill">${r.ownerName}</span>
       </div>
       <div class="rec-date">Tgl Hutang: ${fmtDate(r.date)}</div>
       <div class="rec-info">Ramadan ${r.year || '-'}</div>
-      ${r.status === 'done' ? `<div class="rec-info" style="color:var(--p);font-weight:700">✅ Lunas: ${fmtDate(r.finishDate)}</div>` : ''}
+      ${r.status === 'done' ? `<div class="rec-info" style="color:var(--p);font-weight:700">Lunas: ${fmtDate(r.finishDate)}</div>` : ''}
       ${r.note ? `<div class="rec-note">"${r.note}"</div>` : ''}
       ${actBtns}
     </div>`;
       }).join('');
 
-      return `
-    <div class="card">
-      <div class="filter-row">
+      return `${(() => { let t = 0, d = 0; Object.values(records).forEach(rs => Object.values(rs || {}).forEach(r => { t++; if (r.status === 'done') d++; })); return pageHead('hist', 'Riwayat qadha', 'Seluruh catatan keluarga') + `<div class="stats"><div class="stat"><b>${t}</b><span>Total</span></div><div class="stat"><b>${t - d}</b><span>Sisa hutang</span></div><div class="stat"><b>${d}</b><span>Lunas</span></div></div>`; })()}<div class="card"><div class="filter-row">
         <select onchange="filterUser=this.value;renderContent()">
           <option value="all" ${filterUser === 'all' ? 'selected' : ''}>Semua</option>${memberOpts}
         </select>
@@ -1826,201 +2237,14 @@
       </div>
       <div class="sort-wrap">${sortBtns}</div>
     </div>
-    ${items || '<div class="empty"><div class="empty-icon">📭</div><div>Tidak ada data</div></div>'}`;
-    }
-
-    // ---- CHAT ----
-    function renderChat(c) {
-      if (!familyId) { c.innerHTML = '<div class="card">Chat tidak tersedia</div>'; return; }
-      markChatRead();
-      c.innerHTML = `
-    <div class="chat-wrap">
-      <div class="chat-msgs" id="chat-msgs">
-        <div style="text-align:center;padding:30px;color:var(--sub);font-size:12px">⏳ Memuat chat...</div>
-      </div>
-      <div class="emoji-panel" id="emoji-panel"></div>
-      <div class="chat-bar">
-        <button class="emoji-toggle" onclick="toggleEmoji()">😊</button>
-        <input class="chat-inp" id="chat-inp" placeholder="Pesan untuk keluarga..." onkeypress="if(event.key==='Enter'&&!event.shiftKey){event.preventDefault();sendChat()}">
-        <button class="send-btn" onclick="sendChat()">➤</button>
-      </div>
-    </div>`;
-      initEmojiPicker();
-      initChatListener();
-
-      const inpEl = document.getElementById('chat-inp');
-      if (inpEl) {
-        inpEl.addEventListener('focus', () => {
-          setTimeout(() => {
-            setAppHeight();
-            const box = document.getElementById('chat-msgs');
-            if (box) box.scrollTop = box.scrollHeight;
-          }, 300);
-        });
-      }
-    }
-
-    function initEmojiPicker() {
-      const panel = document.getElementById('emoji-panel');
-      if (!panel) return;
-      const emojis = ['😊', '😂', '🥰', '😍', '🤩', '😅', '😭', '🥺', '😎', '🤔', '😴', '🥱', '🤣', '😇', '😆', '😋', '🤭', '🤫', '😤', '😡', '🥳', '🎉', '👍', '👎', '🙏', '❤️', '💪', '✨', '🌟', '⭐', '🌙', '☀️', '🌈', '🍰', '🥘', '🕌', '🕋', '📿', '✅', '❌'];
-      panel.innerHTML = `<div style="display:grid;grid-template-columns:repeat(8,1fr);gap:4px;padding:8px">${emojis.map(e => `<span onclick="insertEmoji('${e}')" style="font-size:22px;text-align:center;cursor:pointer;padding:4px;border-radius:6px">${e}</span>`).join('')}</div>`;
-    }
-
-    function toggleEmoji() {
-      const p = document.getElementById('emoji-panel');
-      if (!p) return;
-      p.style.display = p.style.display === 'none' || !p.style.display ? 'block' : 'none';
-    }
-
-    function insertEmoji(e) {
-      const inp = document.getElementById('chat-inp');
-      if (inp) { inp.value += e; inp.focus(); }
-      const panel = document.getElementById('emoji-panel');
-      if (panel) panel.style.display = 'none';
-    }
-
-    function initChatListener() {
-      detachChat();
-      _chatRef = db.ref('families/' + familyId + '/chats').limitToLast(150);
-      _chatHandler = _chatRef.on('value', snap => {
-        const box = document.getElementById('chat-msgs');
-        if (!box) { detachChat(); return; }
-        if (!snap.exists()) {
-          box.innerHTML = '<div style="text-align:center;padding:40px;color:var(--sub);font-size:12px">Belum ada pesan. Mulai menyapa! 👋</div>';
-          return;
-        }
-
-        let msgs = [];
-        snap.forEach(c => { msgs.push({ id: c.key, ...c.val() }); });
-        // Pastikan diurutkan berdasarkan waktu agar pesannya terstruktur dengan benar
-        msgs.sort((a, b) => a.time - b.time);
-
-        let html = '';
-        let prevDay = '';
-        msgs.forEach(m => {
-          const d = new Date(m.time);
-          const day = d.toLocaleDateString('id-ID', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
-          if (day !== prevDay) {
-            html += `<div class="day-sep">${day}</div>`;
-            prevDay = day;
-          }
-          const isMe = m.senderId === me.uid;
-          const timeStr = d.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Jakarta' });
-          const sender = members[m.senderId]?.name || m.senderName || '?';
-          const canManage = isMe && (Date.now() - m.time < 6 * 3600 * 1000);
-          const manageBtn = canManage ? `<div class="msg-actions">
-        <button class="msg-act-btn" onclick="editMsg('${m.id}','${escHtml(m.text)}')">✏️</button>
-        <button class="msg-act-btn" onclick="deleteMsg('${m.id}')">🗑</button>
-      </div>` : '';
-          html += `<div class="msg-wrap ${isMe ? 'me' : 'other'}">
-        <div class="msg-bubble">
-          ${!isMe ? `<div class="msg-sender">${sender}</div>` : ''}
-          <div>${escHtml(m.text)}</div>
-          ${m.edited ? `<div class="msg-edited">diedit</div>` : ''}
-          <div class="msg-time">${timeStr} WIB</div>
-          ${manageBtn}
-        </div>
-      </div>`;
-        });
-        box.innerHTML = html;
-        requestAnimationFrame(() => { box.scrollTop = box.scrollHeight; });
-        if (currentTab === 'chat') markChatRead();
-      });
-    }
-
-    function detachChat() {
-      if (_chatRef && _chatHandler) { _chatRef.off('value', _chatHandler); _chatRef = null; _chatHandler = null; }
-    }
-
-    function startBgChat() {
-      db.ref('families/' + familyId + '/chats').limitToLast(1).on('child_added', snap => {
-        if (currentTab === 'chat') return;
-        const m = snap.val();
-        if (m && m.senderId !== me.uid && m.time > lastSeenChat) {
-          unread++;
-          updateChatBadge();
-          if (Notification.permission === 'granted' && document.hidden)
-            new Notification('💬 ' + (members[m.senderId]?.name || '?'), { body: m.text });
-        }
-      });
-    }
-
-    async function sendChat() {
-      const inp = document.getElementById('chat-inp');
-      if (!inp) return;
-      const text = inp.value.trim();
-      if (!text) return;
-      inp.value = '';
-      const panel = document.getElementById('emoji-panel');
-      if (panel) panel.style.display = 'none';
-      await db.ref('families/' + familyId + '/chats').push({
-        senderId: me.uid,
-        senderName: myProfile.name,
-        text,
-        time: Date.now(),
-        edited: false
-      });
-    }
-
-    function editMsg(id, oldText) {
-      openModal(`<div class="modal-title">Edit Pesan</div>
-    <textarea id="edit-msg-txt" style="width:100%;margin-top:8px;height:80px;padding:10px;border:1.5px solid var(--bdr);border-radius:10px;font-family:inherit;font-size:13px;background:var(--inp);color:var(--text)">${oldText}</textarea>
-    <button class="btn btn-p" onclick="saveEditMsg('${id}')">Simpan</button>
-    <button class="btn btn-outline" onclick="closeModal()">Batal</button>`);
-    }
-
-    async function saveEditMsg(id) {
-      const txt = document.getElementById('edit-msg-txt').value.trim();
-      if (!txt) { toast('Pesan tidak boleh kosong'); return; }
-      await db.ref('families/' + familyId + '/chats/' + id).update({ text: txt, edited: true });
-      closeModal();
-    }
-
-    function deleteMsg(id) {
-      openModal(`<div class="modal-title">Hapus pesan ini?</div>
-    <button class="btn btn-red" onclick="confirmDeleteMsg('${id}')">🗑 Hapus</button>
-    <button class="btn btn-outline" onclick="closeModal()">Batal</button>`);
-    }
-
-    async function confirmDeleteMsg(id) {
-      await db.ref('families/' + familyId + '/chats/' + id).remove();
-      closeModal();
-    }
-
-    function markChatRead() {
-      unread = 0; lastSeenChat = Date.now();
-      localStorage.setItem('lsc', lastSeenChat);
-      updateChatBadge();
-    }
-
-    function updateChatBadge() {
-      const b = document.getElementById('chat-badge');
-      if (!b) return;
-      b.style.display = unread > 0 && currentTab !== 'chat' ? 'flex' : 'none';
-      b.textContent = unread > 99 ? '99+' : unread;
+    ${items || '<div class="empty"><div class="empty-icon"></div><div>Tidak ada data</div></div>'}`;
     }
 
     // ---- LOG (superadmin only) ----
     // ---- SETTINGS ----
     function renderSettings() {
-      const themes = {
-        green: { l: 'Alam (Hijau)', c: 'linear-gradient(135deg,#085041,#1D9E75)' },
-        dark: { l: 'Malam (Gelap)', c: 'linear-gradient(135deg,#0a1a14,#1D9E75)' },
-        pink: { l: 'Sakura (Pink)', c: 'linear-gradient(135deg,#9a3261,#e05f96)' },
-        ocean: { l: 'Laut (Biru)', c: 'linear-gradient(135deg,#0e3d6e,#2d84d4)' },
-        brutalist: { l: 'Monokrom (Brutalist)', c: 'linear-gradient(135deg,#000000,#2b2b2b)' },
-        neobrutalist: { l: 'Senja (Terakota)', c: 'linear-gradient(135deg,#111111,#E2684D)' }
-      };
-      const themeIcons = {
-        green: `<svg viewBox="0 0 24 24" width="24" height="24" fill="none"><path d="M12 21c-4-1.5-7-5-7-9.5C5 6 8 3 12 3s7 3 7 8.5c0 4.5-3 8-7 9.5z" fill="#fff" opacity=".95"/><path d="M12 21V9" stroke="#1D9E75" stroke-width="1.6" stroke-linecap="round"/><path d="M12 13c-2-2-4-2.3-5.5-1.3" stroke="#1D9E75" stroke-width="1.4" stroke-linecap="round"/><path d="M12 16c2-1.7 3.6-1.6 5-.6" stroke="#1D9E75" stroke-width="1.4" stroke-linecap="round"/></svg>`,
-        dark: `<svg viewBox="0 0 24 24" width="24" height="24" fill="none"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 1 0 10.5 10.5z" fill="#fff"/><circle cx="16.5" cy="6.5" r="0.9" fill="#fff" opacity=".8"/><circle cx="19" cy="9.5" r="0.6" fill="#fff" opacity=".7"/></svg>`,
-        pink: `<svg viewBox="0 0 24 24" width="24" height="24" fill="none"><g fill="#fff"><circle cx="12" cy="7" r="3"/><circle cx="17" cy="12" r="3"/><circle cx="12" cy="17" r="3"/><circle cx="7" cy="12" r="3"/></g><circle cx="12" cy="12" r="2.2" fill="#e05f96"/></svg>`,
-        ocean: `<svg viewBox="0 0 24 24" width="24" height="24" fill="none"><path d="M3 10c1.5-1.3 3-1.3 4.5 0s3 1.3 4.5 0 3-1.3 4.5 0 3 1.3 4.5 0" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/><path d="M3 15c1.5-1.3 3-1.3 4.5 0s3 1.3 4.5 0 3-1.3 4.5 0 3 1.3 4.5 0" stroke="#fff" stroke-width="1.7" stroke-linecap="round" opacity=".7"/><path d="M3 19.5c1.5-1.3 3-1.3 4.5 0s3 1.3 4.5 0 3-1.3 4.5 0 3 1.3 4.5 0" stroke="#fff" stroke-width="1.7" stroke-linecap="round" opacity=".4"/></svg>`,
-        brutalist: `<svg viewBox="0 0 24 24" width="24" height="24" fill="none"><rect x="4" y="4" width="7" height="7" fill="#fff"/><rect x="13" y="4" width="7" height="7" fill="#fff" opacity=".55"/><rect x="4" y="13" width="7" height="7" fill="#fff" opacity=".55"/><rect x="13" y="13" width="7" height="7" fill="#fff"/></svg>`,
-        neobrutalist: `<svg viewBox="0 0 24 24" width="24" height="24" fill="none"><circle cx="12" cy="12" r="5.5" fill="#fff"/><g stroke="#fff" stroke-width="1.6" stroke-linecap="round"><path d="M12 2.5v3"/><path d="M12 18.5v3"/><path d="M2.5 12h3"/><path d="M18.5 12h3"/><path d="M5 5l2.1 2.1"/><path d="M16.9 16.9L19 19"/><path d="M19 5l-2.1 2.1"/><path d="M7.1 16.9L5 19"/></g></svg>`
-      };
-      const themeGrid = Object.entries(themes).map(([k, t]) => `<div class="theme-dot ${currentTheme === k ? 'sel' : ''}" style="background:${t.c}" onclick="pickTheme('${k}')" title="${t.l}">${themeIcons[k]}<span class="theme-dot-label">${t.l}</span></div>`).join('');
+      const themes = { playful: { l: 'Modern Playful', d: 'Ungu, magenta & koral lembut', c: 'linear-gradient(135deg,#7541C8,#A33DB0 55%,#F47C58)', i: 'palette' }, corporate: { l: 'Classic Corporate Blue', d: 'Navy & biru profesional', c: 'linear-gradient(135deg,#0F1E3D,#2563EB)', i: 'chart' } };
+      const themeGrid = Object.entries(themes).map(([k, t]) => `<div class="theme-dot ${currentTheme === k ? 'sel' : ''}" style="background:${t.c};color:#fff" onclick="pickTheme('${k}')">${ic(t.i, 26)}<span class="theme-dot-label">${t.l}<br><small style="font-weight:500">${t.d}</small></span></div>`).join('');
 
       const memberList = Object.entries(members).map(([uid, m]) => `
     <div class="member-item">
@@ -2029,57 +2253,57 @@
         <div style="font-size:11px;color:var(--sub)">${uid === me.uid ? 'Anda' : ''}</div>
       </div>
       <div style="display:flex;align-items:center;gap:8px">
-        <span class="member-role ${m.role === 'superadmin' ? 'role-super' : 'role-member'}">${m.role === 'superadmin' ? '👑 Kepala' : '👤 Anggota'}</span>
+        <span class="member-role ${m.role === 'superadmin' ? 'role-super' : 'role-member'}">${m.role === 'superadmin' ? 'Kepala' : 'Anggota'}</span>
         ${isSuperAdmin && uid !== me.uid ? `<span onclick="kickMember('${uid}')" style="color:var(--red);cursor:pointer;font-size:12px">Keluarkan</span>` : ''}
       </div>
     </div>`).join('');
 
-      return `
-    <div class="card">
-      <h4>🎨 Tema Tampilan</h4>
+      return `${pageHead('cog','Setelan','Tema, anggota, akun & data')}<div class="card"><h4>Tema Tampilan</h4>
       <div class="theme-grid">${themeGrid}</div>
     </div>
     <div class="card">
-      <h4>👥 Anggota Keluarga</h4>
+      <h4>Anggota Keluarga</h4>
       ${memberList}
-      <button class="btn btn-p" style="margin-top:12px" onclick="openInvite()">🔗 Buat Kode Undangan</button>
+      <button class="btn btn-p" style="margin-top:12px" onclick="openInvite()">Buat Kode Undangan</button>
     </div>
     <div class="card">
-      <h4>📥 Import Data dari Excel</h4>
+      <h4>Import Data dari Excel</h4>
       <div style="font-size:11px;color:var(--sub);margin-bottom:10px">Punya file export lama (.xlsx)? Upload di sini untuk memasukkan datanya ke aplikasi ini. Kolom "Nama" akan dicocokkan otomatis dengan nama anggota keluarga yang ada — data yang sudah pernah masuk tidak akan digandakan.</div>
       <input type="file" id="import-file-inp" accept=".xlsx,.xls" style="display:none" onchange="handleImportFile(event)">
-      <button class="btn btn-blue" onclick="document.getElementById('import-file-inp').click()">📥 Pilih File Excel</button>
+      <button class="btn btn-blue" onclick="document.getElementById('import-file-inp').click()">Pilih File Excel</button>
+      <button class="btn btn-outline" style="margin-top:8px" onclick="confirmExportExcel()">${ic('dl')} Unduh Excel</button>
+      <button class="btn btn-outline" style="margin-top:8px" onclick="openMembersModal()">${ic('users')} Progress anggota</button>
     </div>
     <div class="card">
-      <h4>👤 Akun Saya</h4>
+      <h4>Akun Saya</h4>
       <div style="font-size:12px;color:var(--sub);margin-bottom:8px">Email: ${me.email}</div>
-      <div style="font-size:12px;color:var(--sub);margin-bottom:12px">Nama: ${myProfile.name} · ${isSuperAdmin ? '👑 Kepala Keluarga' : '👤 Anggota'}</div>
-      <button class="btn btn-outline" onclick="editMyName()">✏️ Ubah Nama</button>
+      <div style="font-size:12px;color:var(--sub);margin-bottom:12px">Nama: ${myProfile.name} · ${isSuperAdmin ? 'Kepala Keluarga' : 'Anggota'}</div>
+      <button class="btn btn-outline" onclick="editMyName()">Ubah Nama</button>
       ${isSuperAdmin ? `
-      <button class="btn btn-red" style="margin-top:8px" onclick="confirmDeleteFamily()">🗑 Hapus Keluarga</button>
+      <button class="btn btn-red" style="margin-top:8px" onclick="confirmDeleteFamily()">Hapus Keluarga</button>
       ` : `
-      <button class="btn btn-red" style="margin-top:8px" onclick="leaveFamily()">🚪 Keluar dari Keluarga</button>
+      <button class="btn btn-red" style="margin-top:8px" onclick="leaveFamily()">Keluar dari Keluarga</button>
       `}
-      <button class="btn btn-outline" style="margin-top:8px" onclick="signOut()">🔒 Keluar Akun</button>
+      <button class="btn btn-outline" style="margin-top:8px" onclick="signOut()">Keluar Akun</button>
     </div>
     <div class="card">
-      <h4>☕ Dukung Pengembang</h4>
-      <div style="font-size:12px;color:var(--sub);margin-bottom:12px">Aplikasi ini gratis & dikembangkan sendiri. Kalau merasa terbantu, yuk traktir kopi buat pengembangnya lewat Saweria 🙏</div>
-      <button class="btn btn-p" onclick="window.open('${SAWERIA_URL}','_blank')">☕ Saweria untuk Pengembang</button>
+      <h4>Dukung Pengembang</h4>
+      <div style="font-size:12px;color:var(--sub);margin-bottom:12px">Aplikasi ini gratis & dikembangkan sendiri. Kalau merasa terbantu, yuk traktir kopi buat pengembangnya lewat Saweria </div>
+      <button class="btn btn-p" onclick="window.open('${SAWERIA_URL}','_blank')">Saweria untuk Pengembang</button>
     </div>
     <div class="card">
-      <h4>💬 Kritik &amp; Saran</h4>
+      <h4>Kritik &amp; Saran</h4>
       <div style="font-size:12px;color:var(--sub);margin-bottom:10px">Punya masukan, bug yang ditemukan, atau ide fitur? Kirim di sini. Kritik/saran kamu hanya bisa dilihat oleh kamu sendiri dan admin aplikasi.</div>
       <textarea id="feedback-text" placeholder="Tulis kritik atau saran kamu di sini..." style="width:100%;padding:10px;border:1.5px solid var(--bdr);border-radius:9px;font-family:inherit;font-size:13px;background:var(--inp);color:var(--text);height:80px;resize:none;margin-bottom:8px"></textarea>
-      <button class="btn btn-p" onclick="submitFeedback()">📨 Kirim</button>
+      <button class="btn btn-p" onclick="submitFeedback()">Kirim</button>
       <div style="margin-top:14px">
-        <div style="font-weight:700;font-size:12px;color:var(--sub);margin-bottom:8px">📜 Riwayat Kritik/Saran Saya</div>
+        <div style="font-weight:700;font-size:12px;color:var(--sub);margin-bottom:8px">Riwayat Kritik/Saran Saya</div>
         <div id="my-feedback-history">${renderMyFeedbackHistory()}</div>
       </div>
     </div>
     ${me.email === APP_SUPERADMIN_EMAIL ? `
     <div class="card">
-      <h4>🛡️ Semua Kritik &amp; Saran (Superadmin)</h4>
+      <h4>Semua Kritik &amp; Saran (Superadmin)</h4>
       <div style="font-size:12px;color:var(--sub);margin-bottom:10px">Hanya kamu yang bisa melihat daftar ini, berisi kritik/saran dari seluruh pengguna aplikasi.</div>
       <div id="all-feedback-list">${renderAllFeedbackList()}</div>
     </div>` : ''}`;
@@ -2095,19 +2319,19 @@
       const note = v('f-note');
       if (!date) { toast('Pilih tanggal!'); return; }
       // member only can add to self
-      if (!isSuperAdmin && ownerUid !== me.uid) { toast('❌ Tidak diizinkan!'); return; }
+      if (!isSuperAdmin && ownerUid !== me.uid) { toast('Tidak diizinkan!'); return; }
       const rid = db.ref('families/' + familyId + '/records/' + ownerUid).push().key;
       await db.ref('families/' + familyId + '/records/' + ownerUid + '/' + rid).set({
         date, year, note, status: 'hutang', finishDate: null, createdAt: Date.now()
       });
-      toast('✅ Hutang berhasil dicatat!');
+      toast('Hutang berhasil dicatat!');
       setTab('riwayat');
     }
 
     function openFinish(uid, rid) {
-      if (!isSuperAdmin && uid !== me.uid) { toast('❌ Tidak diizinkan!'); return; }
+      if (!isSuperAdmin && uid !== me.uid) { toast('Tidak diizinkan!'); return; }
       const today = new Date().toISOString().slice(0, 10);
-      openModal(`<div class="modal-title">✅ Tandai Lunas</div>
+      openModal(`<div class="modal-title">Tandai Lunas</div>
     <label style="display:block;margin-bottom:6px;font-size:11px;font-weight:700;color:var(--sub)">Tanggal Pelunasan</label>
     <input type="date" id="finish-date" value="${today}" style="width:100%;padding:10px;border:1.5px solid var(--bdr);border-radius:9px;font-family:inherit;font-size:13px;background:var(--inp);color:var(--text)">
     <button class="btn btn-p" onclick="doFinish('${uid}','${rid}')">Konfirmasi</button>
@@ -2118,16 +2342,16 @@
       const fd = document.getElementById('finish-date').value;
       await db.ref('families/' + familyId + '/records/' + uid + '/' + rid).update({ status: 'done', finishDate: fd });
       closeModal();
-      toast('🎉 Alhamdulillah, lunas!');
+      toast('Alhamdulillah, lunas!');
     }
 
     function openEdit(uid, rid) {
-      if (!isSuperAdmin && uid !== me.uid) { toast('❌ Tidak diizinkan!'); return; }
+      if (!isSuperAdmin && uid !== me.uid) { toast('Tidak diizinkan!'); return; }
       const r = records[uid]?.[rid];
       if (!r) return;
       const name = members[uid]?.name || '';
       if (r.status === 'done') {
-        openModal(`<div class="modal-title">✏️ Edit Data ${name}</div>
+        openModal(`<div class="modal-title">Edit Data ${name}</div>
       <label style="display:block;margin:8px 0 4px;font-size:11px;font-weight:700;color:var(--sub)">Status</label>
       <select id="e-status" style="width:100%;padding:10px;border:1.5px solid var(--bdr);border-radius:9px;font-family:inherit;font-size:13px;background:var(--inp);color:var(--text)">
         <option value="done">Tetap Lunas</option>
@@ -2137,15 +2361,15 @@
       <input type="date" id="e-finish-date" value="${r.finishDate || ''}" style="width:100%;padding:10px;border:1.5px solid var(--bdr);border-radius:9px;font-family:inherit;font-size:13px;background:var(--inp);color:var(--text)">
       <label style="display:block;margin:8px 0 4px;font-size:11px;font-weight:700;color:var(--sub)">Catatan</label>
       <textarea id="e-note" style="width:100%;padding:10px;border:1.5px solid var(--bdr);border-radius:9px;font-family:inherit;font-size:13px;background:var(--inp);color:var(--text);height:70px;resize:none">${r.note || ''}</textarea>
-      <button class="btn btn-p" onclick="doEditDone('${uid}','${rid}')">💾 Simpan</button>
+      <button class="btn btn-p" onclick="doEditDone('${uid}','${rid}')">Simpan</button>
       <button class="btn btn-outline" onclick="closeModal()">Batal</button>`);
       } else {
-        openModal(`<div class="modal-title">✏️ Edit Data ${name}</div>
+        openModal(`<div class="modal-title">Edit Data ${name}</div>
       <label style="display:block;margin:8px 0 4px;font-size:11px;font-weight:700;color:var(--sub)">Tanggal Hutang</label>
       <input type="date" id="e-date" value="${r.date}" style="width:100%;padding:10px;border:1.5px solid var(--bdr);border-radius:9px;font-family:inherit;font-size:13px;background:var(--inp);color:var(--text)">
       <label style="display:block;margin:8px 0 4px;font-size:11px;font-weight:700;color:var(--sub)">Catatan</label>
       <textarea id="e-note" style="width:100%;padding:10px;border:1.5px solid var(--bdr);border-radius:9px;font-family:inherit;font-size:13px;background:var(--inp);color:var(--text);height:70px;resize:none">${r.note || ''}</textarea>
-      <button class="btn btn-p" onclick="doEdit('${uid}','${rid}')">💾 Simpan</button>
+      <button class="btn btn-p" onclick="doEdit('${uid}','${rid}')">Simpan</button>
       <button class="btn btn-outline" onclick="closeModal()">Batal</button>`);
       }
     }
@@ -2155,7 +2379,7 @@
       const note = document.getElementById('e-note').value;
       await db.ref('families/' + familyId + '/records/' + uid + '/' + rid).update({ date, note });
       closeModal();
-      toast('✅ Data diperbarui!');
+      toast('Data diperbarui!');
     }
 
     async function doEditDone(uid, rid) {
@@ -2167,23 +2391,23 @@
         : { status: 'done', finishDate, note };
       await db.ref('families/' + familyId + '/records/' + uid + '/' + rid).update(update);
       closeModal();
-      toast('✅ Data diperbarui!');
+      toast('Data diperbarui!');
     }
 
     function openDelete(uid, rid) {
-      if (!isSuperAdmin && uid !== me.uid) { toast('❌ Tidak diizinkan!'); return; }
+      if (!isSuperAdmin && uid !== me.uid) { toast('Tidak diizinkan!'); return; }
       const r = records[uid]?.[rid];
-      if (r?.status === 'done') { toast('❌ Data yang sudah lunas tidak bisa dihapus. Ubah ke "Kembalikan ke Hutang" lewat Edit jika perlu.'); return; }
+      if (r?.status === 'done') { toast('Data yang sudah lunas tidak bisa dihapus. Ubah ke "Kembalikan ke Hutang" lewat Edit jika perlu.'); return; }
       openModal(`<div class="modal-title">Hapus data ini?</div>
     <p style="font-size:13px;color:var(--sub);text-align:center;margin-bottom:12px">Aksi ini tidak bisa dibatalkan.</p>
-    <button class="btn btn-red" onclick="doDelete('${uid}','${rid}')">🗑 Hapus</button>
+    <button class="btn btn-red" onclick="doDelete('${uid}','${rid}')">Hapus</button>
     <button class="btn btn-outline" onclick="closeModal()">Batal</button>`);
     }
 
     async function doDelete(uid, rid) {
       await db.ref('families/' + familyId + '/records/' + uid + '/' + rid).remove();
       closeModal();
-      toast('🗑 Data dihapus');
+      toast('Data dihapus');
     }
 
     // ======================================================
@@ -2194,7 +2418,7 @@
         ? Object.entries(members).map(([uid, m]) => `<option value="${uid}" ${uid === me.uid ? 'selected' : ''}>${m.name}</option>`).join('')
         : `<option value="${me.uid}">${myProfile.name}</option>`;
       const today = new Date().toISOString().slice(0, 10);
-      openModal(`<div class="modal-title">📋 Catat Massal</div>
+      openModal(`<div class="modal-title">Catat Massal</div>
     ${isSuperAdmin ? `<label style="display:block;margin-bottom:4px;font-size:11px;font-weight:700;color:var(--sub)">Milik Siapa?</label><select id="b-owner" style="width:100%;padding:9px;border:1.5px solid var(--bdr);border-radius:9px;font-family:inherit;font-size:13px;background:var(--inp);color:var(--text);margin-bottom:8px">${memberOpts}</select>` : `<input type="hidden" id="b-owner" value="${me.uid}">`}
     <label style="display:block;margin-bottom:4px;font-size:11px;font-weight:700;color:var(--sub)">Jumlah Hari Hutang</label>
     <input type="number" id="b-count" placeholder="Contoh: 30" min="1" max="365" style="width:100%;padding:9px;border:1.5px solid var(--bdr);border-radius:9px;font-family:inherit;font-size:13px;background:var(--inp);color:var(--text);margin-bottom:8px">
@@ -2204,7 +2428,7 @@
     <input type="number" id="b-year" value="${new Date().getFullYear()}" style="width:100%;padding:9px;border:1.5px solid var(--bdr);border-radius:9px;font-family:inherit;font-size:13px;background:var(--inp);color:var(--text);margin-bottom:8px">
     <label style="display:block;margin-bottom:4px;font-size:11px;font-weight:700;color:var(--sub)">Catatan</label>
     <textarea id="b-note" placeholder="Catatan..." style="width:100%;padding:9px;border:1.5px solid var(--bdr);border-radius:9px;font-family:inherit;font-size:13px;background:var(--inp);color:var(--text);height:60px;resize:none;margin-bottom:8px"></textarea>
-    <button class="btn btn-amber" onclick="doBulk()">📥 Simpan Sekaligus</button>
+    <button class="btn btn-amber" onclick="doBulk()">Simpan Sekaligus</button>
     <button class="btn btn-outline" onclick="closeModal()">Batal</button>`);
     }
 
@@ -2216,7 +2440,7 @@
       const note = document.getElementById('b-note').value;
       if (!count || count < 1) { toast('Isi jumlah hari!'); return; }
       if (!start) { toast('Pilih tanggal mulai!'); return; }
-      if (!isSuperAdmin && ownerUid !== me.uid) { toast('❌ Tidak diizinkan!'); return; }
+      if (!isSuperAdmin && ownerUid !== me.uid) { toast('Tidak diizinkan!'); return; }
       const baseDate = new Date(start + 'T00:00:00');
       const updates = {};
       for (let i = 0; i < count; i++) {
@@ -2228,7 +2452,7 @@
       }
       await db.ref().update(updates);
       closeModal();
-      toast(`✅ ${count} hutang berhasil dicatat!`);
+      toast(`${count} hutang berhasil dicatat!`);
       setTab('riwayat');
     }
 
@@ -2250,21 +2474,21 @@
         showInviteModal(code, expires);
       } catch (err) {
         console.error(err);
-        toast('❌ Gagal membuat kode undangan: ' + (err.message || err));
+        toast('Gagal membuat kode undangan: ' + (err.message || err));
       }
     }
 
     function showInviteModal(code, expiresAt) {
       const sisaJam = Math.max(0, Math.round((expiresAt - Date.now()) / 3600000));
-      openModal(`<div class="modal-title">🔗 Kode Undangan</div>
+      openModal(`<div class="modal-title">Kode Undangan</div>
     <div style="font-size:12px;color:var(--sub);text-align:center;margin-bottom:8px">Bagikan kode ini ke anggota keluarga. Berlaku 48 jam sejak dibuat — sisa waktu ~${sisaJam} jam.</div>
     <div class="invite-code" id="inv-code">${code}</div>
-    <button class="btn btn-p" onclick="copyCode('${code}')">📋 Salin Kode</button>
+    <button class="btn btn-p" onclick="copyCode('${code}')">Salin Kode</button>
     <button class="btn btn-outline" onclick="closeModal()">Tutup</button>`);
     }
 
     function copyCode(code) {
-      navigator.clipboard.writeText(code).then(() => toast('✅ Kode disalin!')).catch(() => toast('Kode: ' + code));
+      navigator.clipboard.writeText(code).then(() => toast('Kode disalin!')).catch(() => toast('Kode: ' + code));
     }
 
     // ======================================================
@@ -2277,7 +2501,7 @@
         <div style="font-weight:700;font-size:13px">${m.name} ${uid === me.uid ? '(Anda)' : ''}</div>
         <div style="font-size:11px;color:var(--sub)">${uid === familyData?.superadmin ? 'Kepala Keluarga' : 'Anggota'}</div>
       </div>
-      <span class="member-role ${m.role === 'superadmin' ? 'role-super' : 'role-member'}">${m.role === 'superadmin' ? '👑' : '👤'}</span>
+      <span class="member-role ${m.role === 'superadmin' ? 'role-super' : 'role-member'}">${m.role === 'superadmin' ? '' : ''}</span>
     </div>`).join('');
 
       // progress per member
@@ -2294,10 +2518,10 @@
     </div>`;
       }).join('');
 
-      openModal(`<div class="modal-title">👥 Anggota Keluarga</div>
+      openModal(`<div class="modal-title">Anggota Keluarga</div>
     ${rows}
-    <div style="margin-top:16px"><h4 style="font-size:13px;margin-bottom:10px">📊 Progress Semua Anggota</h4>${progRows}</div>
-    <button class="btn btn-p" style="margin-top:8px" onclick="closeModal();openInvite()">🔗 Undang Anggota</button>
+    <div style="margin-top:16px"><h4 style="font-size:13px;margin-bottom:10px">Progress Semua Anggota</h4>${progRows}</div>
+    <button class="btn btn-p" style="margin-top:8px" onclick="closeModal();openInvite()">Undang Anggota</button>
     <button class="btn btn-outline" onclick="closeModal()">Tutup</button>`);
     }
 
@@ -2315,13 +2539,13 @@
       await db.ref('families/' + familyId + '/members/' + uid).remove();
       await db.ref('users/' + uid + '/familyId').remove();
       closeModal();
-      toast('✅ Anggota dikeluarkan');
+      toast('Anggota dikeluarkan');
     }
 
     async function leaveFamily() {
       openModal(`<div class="modal-title">Keluar dari Keluarga?</div>
     <p style="text-align:center;color:var(--sub);margin-bottom:12px;font-size:13px">Data hutang Anda tetap tersimpan.</p>
-    <button class="btn btn-red" onclick="doLeave()">🚪 Ya, Keluar</button>
+    <button class="btn btn-red" onclick="doLeave()">Ya, Keluar</button>
     <button class="btn btn-outline" onclick="closeModal()">Batal</button>`);
     }
 
@@ -2334,7 +2558,7 @@
     }
 
     function confirmDeleteFamily() {
-      openModal(`<div class="modal-title" style="color:var(--red)">⚠️ Hapus Keluarga?</div>
+      openModal(`<div class="modal-title" style="color:var(--red)">Hapus Keluarga?</div>
     <p style="text-align:center;color:var(--sub);margin-bottom:12px;font-size:12px">Semua data, chat, dan catatan akan terhapus permanen. Ketik "<b>HAPUS</b>" untuk konfirmasi.</p>
     <input id="del-confirm" class="inp" placeholder="Ketik HAPUS">
     <button class="btn btn-red" onclick="doDeleteFamily()">Hapus Semua Data</button>
@@ -2343,16 +2567,16 @@
 
     async function doDeleteFamily() {
       if (document.getElementById('del-confirm').value !== 'HAPUS') { toast('Ketik HAPUS untuk konfirmasi!'); return; }
+      // hapus penunjuk familyId anggota lebih dulu (butuh node keluarga masih ada untuk cek admin), baru hapus keluarga
+      await Promise.all(Object.keys(members).map(uid => db.ref('users/' + uid + '/familyId').remove().catch(() => { })));
       await db.ref('families/' + familyId).remove();
-      // clear all members' familyId
-      Object.keys(members).forEach(uid => db.ref('users/' + uid + '/familyId').remove());
       closeModal();
-      toast('🗑 Keluarga dihapus');
+      toast('Keluarga dihapus');
       setTimeout(() => signOut(), 1000);
     }
 
     async function editMyName() {
-      openModal(`<div class="modal-title">✏️ Ubah Nama</div>
+      openModal(`<div class="modal-title">Ubah Nama</div>
     <input id="new-name" class="inp" value="${myProfile.name}" placeholder="Nama baru...">
     <button class="btn btn-p" onclick="saveMyName()">Simpan</button>
     <button class="btn btn-outline" onclick="closeModal()">Batal</button>`);
@@ -2364,9 +2588,9 @@
       await db.ref('users/' + me.uid + '/name').set(name);
       await db.ref('families/' + familyId + '/members/' + me.uid + '/name').set(name);
       myProfile.name = name;
-      document.getElementById('hdr-user-btn').textContent = '👤 ' + name;
+      document.getElementById('hdr-user-btn').innerHTML = ic('user') + ' ' + esc(name);
       closeModal();
-      toast('✅ Nama diperbarui!');
+      toast('Nama diperbarui!');
     }
 
     // ======================================================
@@ -2375,9 +2599,9 @@
     function confirmExportExcel() {
       let total = 0;
       Object.values(records).forEach(recs => total += Object.keys(recs || {}).length);
-      openModal(`<div class="modal-title">📊 Download Data Excel?</div>
+      openModal(`<div class="modal-title">Download Data Excel?</div>
     <p style="font-size:13px;color:var(--sub);text-align:center;margin-bottom:12px">File akan berisi ${total} data hutang puasa dari semua anggota keluarga (${Object.keys(members).length} orang), termasuk semua catatan. File akan diunduh ke perangkat Anda.</p>
-    <button class="btn btn-p" onclick="exportExcel()">📥 Ya, Download</button>
+    <button class="btn btn-p" onclick="exportExcel()">Ya, Download</button>
     <button class="btn btn-outline" onclick="closeModal()">Batal</button>`);
     }
 
@@ -2393,7 +2617,7 @@
       const wb = XLSX.utils.book_new();
       XLSX.utils.book_append_sheet(wb, ws, 'Data');
       XLSX.writeFile(wb, `Hutang_Puasa_${familyData?.name || 'Family'}.xlsx`);
-      toast('📊 File Excel diunduh!');
+      toast('File Excel diunduh!');
     }
 
     // ======================================================
@@ -2412,11 +2636,11 @@
           const wb = XLSX.read(data, { type: 'array', cellDates: true });
           const ws = wb.Sheets[wb.SheetNames[0]];
           const rows = XLSX.utils.sheet_to_json(ws, { defval: '' });
-          if (!rows.length) { toast('❌ File kosong atau format tidak terbaca'); return; }
+          if (!rows.length) { toast('File kosong atau format tidak terbaca'); return; }
           processImportRows(rows);
         } catch (err) {
           console.error(err);
-          toast('❌ Gagal membaca file: ' + (err.message || err));
+          toast('Gagal membaca file: ' + (err.message || err));
         }
       };
       reader.readAsArrayBuffer(file);
@@ -2477,19 +2701,19 @@
       _pendingImport = toImport;
 
       const unmatchedHtml = unmatchedNames.size
-        ? `<div class="rec-note" style="margin-top:8px">⚠️ Nama tidak ditemukan di anggota keluarga: ${[...unmatchedNames].join(', ')}. Pastikan nama di Excel sama persis dengan nama anggota di aplikasi.</div>`
+        ? `<div class="rec-note" style="margin-top:8px">Nama tidak ditemukan di anggota keluarga: ${[...unmatchedNames].join(', ')}. Pastikan nama di Excel sama persis dengan nama anggota di aplikasi.</div>`
         : '';
 
-      openModal(`<div class="modal-title">📥 Konfirmasi Import</div>
+      openModal(`<div class="modal-title">Konfirmasi Import</div>
     <div style="font-size:12px;color:var(--sub);line-height:1.8">
       Total baris di file: <b>${rows.length}</b><br>
-      ✅ Akan diimpor: <b style="color:var(--p)">${toImport.length}</b><br>
-      ⏭️ Sudah ada sebelumnya (dilewati): <b>${duplicates}</b><br>
-      ${notAllowed ? `🚫 Bukan data Anda (dilewati): <b>${notAllowed}</b><br>` : ''}
-      ${invalidDate ? `⚠️ Tanggal tidak valid (dilewati): <b>${invalidDate}</b><br>` : ''}
+      Akan diimpor: <b style="color:var(--p)">${toImport.length}</b><br>
+      Sudah ada sebelumnya (dilewati): <b>${duplicates}</b><br>
+      ${notAllowed ? `Bukan data Anda (dilewati): <b>${notAllowed}</b><br>` : ''}
+      ${invalidDate ? `Tanggal tidak valid (dilewati): <b>${invalidDate}</b><br>` : ''}
     </div>
     ${unmatchedHtml}
-    <button class="btn btn-p" style="margin-top:14px" onclick="doImportRows()" ${toImport.length ? '' : 'disabled'}>📥 Import ${toImport.length} Data Sekarang</button>
+    <button class="btn btn-p" style="margin-top:14px" onclick="doImportRows()" ${toImport.length ? '' : 'disabled'}>Import ${toImport.length} Data Sekarang</button>
     <button class="btn btn-outline" onclick="closeModal()">Batal</button>`);
     }
 
@@ -2498,12 +2722,12 @@
       const items = _pendingImport;
       _pendingImport = null;
       closeModal();
-      toast('⏳ Mengimpor ' + items.length + ' data...');
+      toast('Mengimpor ' + items.length + ' data...');
       for (const item of items) {
         const rid = db.ref('families/' + familyId + '/records/' + item.uid).push().key;
         await db.ref('families/' + familyId + '/records/' + item.uid + '/' + rid).set(item.record);
       }
-      toast('✅ Import selesai! ' + items.length + ' data berhasil ditambahkan');
+      toast('Import selesai! ' + items.length + ' data berhasil ditambahkan');
       setTab('riwayat');
     }
 
@@ -2518,7 +2742,10 @@
     }
 
     function applyTheme(t) {
+      if (t !== 'playful' && t !== 'corporate') t = 'playful';
+      currentTheme = t;
       document.body.setAttribute('data-theme', t);
+      const mt = document.querySelector('meta[name="theme-color"]'); if (mt) mt.content = t === 'playful' ? '#7541C8' : '#0F1E3D';
     }
 
     function setSort(mode) { sortMode = mode; renderContent(); }
@@ -2581,7 +2808,7 @@
         createdAt: Date.now()
       });
       document.getElementById('feedback-text').value = '';
-      toast('✅ Terkirim! Terima kasih atas masukannya 🙏');
+      toast('Terkirim! Terima kasih atas masukannya ');
     }
 
     const FEEDBACK_DELETE_WINDOW_MS = 30 * 60 * 1000; // 30 menit
@@ -2593,14 +2820,14 @@
         const canDelete = (Date.now() - (f.createdAt || 0)) < FEEDBACK_DELETE_WINDOW_MS;
         const replyHtml = f.reply ? `
       <div style="margin-top:8px;padding:8px;border-left:3px solid var(--p);background:var(--card);border-radius:6px">
-        <div style="font-size:11px;color:var(--p);font-weight:700;margin-bottom:2px">↩️ Balasan Admin</div>
+        <div style="font-size:11px;color:var(--p);font-weight:700;margin-bottom:2px">↩Balasan Admin</div>
         <div style="font-size:12px;white-space:pre-wrap">${escHtml(f.reply.text)}</div>
       </div>` : '';
         return `
     <div style="padding:10px;border:1px solid var(--bdr);border-radius:9px;margin-bottom:8px;background:var(--inp)">
       <div style="display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:4px">
         <div style="font-size:11px;color:var(--sub)">${new Date(f.createdAt).toLocaleString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' })}</div>
-        ${canDelete ? `<span onclick="deleteMyFeedback('${id}')" style="color:var(--red);cursor:pointer;font-size:11px">🗑 Hapus</span>` : ''}
+        ${canDelete ? `<span onclick="deleteMyFeedback('${id}')" style="color:var(--red);cursor:pointer;font-size:11px">Hapus</span>` : ''}
       </div>
       <div style="font-size:13px;white-space:pre-wrap">${escHtml(f.text)}</div>
       ${replyHtml}
@@ -2611,9 +2838,9 @@
     async function deleteMyFeedback(fid) {
       const f = myFeedbackList[fid];
       if (!f) return;
-      if ((Date.now() - (f.createdAt || 0)) >= FEEDBACK_DELETE_WINDOW_MS) { toast('❌ Sudah lewat 30 menit, tidak bisa dihapus lagi.'); return; }
+      if ((Date.now() - (f.createdAt || 0)) >= FEEDBACK_DELETE_WINDOW_MS) { toast('Sudah lewat 30 menit, tidak bisa dihapus lagi.'); return; }
       await db.ref('feedback/' + me.uid + '/' + fid).remove();
-      toast('🗑 Kritik/saran dihapus.');
+      toast('Kritik/saran dihapus.');
     }
 
     function renderAllFeedbackList() {
@@ -2627,18 +2854,18 @@
         const replyHtml = f.reply ? `
       <div style="margin-top:8px;padding:8px;border-left:3px solid var(--p);background:var(--card);border-radius:6px">
         <div style="display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:2px">
-          <div style="font-size:11px;color:var(--p);font-weight:700">↩️ Balasan Admin</div>
-          <span onclick="deleteFeedbackReply('${f.uid}','${f.fid}')" style="color:var(--red);cursor:pointer;font-size:11px">🗑 Hapus Balasan</span>
+          <div style="font-size:11px;color:var(--p);font-weight:700">↩Balasan Admin</div>
+          <span onclick="deleteFeedbackReply('${f.uid}','${f.fid}')" style="color:var(--red);cursor:pointer;font-size:11px">Hapus Balasan</span>
         </div>
         <div style="font-size:12px;white-space:pre-wrap">${escHtml(f.reply.text)}</div>
       </div>` : `
       <div style="margin-top:8px">
         <textarea id="reply-txt-${f.uid}-${f.fid}" placeholder="Tulis balasan..." style="width:100%;padding:8px;border:1.5px solid var(--bdr);border-radius:8px;font-family:inherit;font-size:12px;background:var(--inp);color:var(--text);height:56px;resize:none;margin-bottom:6px"></textarea>
-        <button class="btn btn-p" style="padding:8px;font-size:12px" onclick="submitFeedbackReply('${f.uid}','${f.fid}')">↩️ Kirim Balasan</button>
+        <button class="btn btn-p" style="padding:8px;font-size:12px" onclick="submitFeedbackReply('${f.uid}','${f.fid}')">↩Kirim Balasan</button>
       </div>`;
         return `
     <div style="padding:10px;border:1px solid var(--bdr);border-radius:9px;margin-bottom:8px;background:var(--inp)">
-      <div style="font-weight:700;font-size:12px;margin-bottom:2px">${escHtml(f.userName || '-')} (${escHtml(f.email || '-')})${f.isKepalaKeluarga ? ' 👑' : ''}</div>
+      <div style="font-weight:700;font-size:12px;margin-bottom:2px">${escHtml(f.userName || '-')} (${escHtml(f.email || '-')})${f.isKepalaKeluarga ? ' ' : ''}</div>
       <div style="font-size:11px;color:var(--sub);margin-bottom:6px">Keluarga: ${escHtml(f.familyName || '-')} · Kepala Keluarga: ${escHtml(f.kepalaKeluarga || '-')} (${escHtml(f.kepalaKeluargaEmail || '-')}) · ${new Date(f.createdAt).toLocaleString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' })}</div>
       <div style="font-size:13px;white-space:pre-wrap">${escHtml(f.text)}</div>
       ${replyHtml}
@@ -2653,23 +2880,23 @@
       await db.ref('feedback/' + uid + '/' + fid + '/reply').set({
         text: txt, createdAt: Date.now(), byEmail: me.email
       });
-      toast('✅ Balasan terkirim.');
+      toast('Balasan terkirim.');
     }
 
     async function deleteFeedbackReply(uid, fid) {
       await db.ref('feedback/' + uid + '/' + fid + '/reply').remove();
-      toast('🗑 Balasan dihapus.');
+      toast('Balasan dihapus.');
     }
 
     // ======================================================
     // USER MENU
     // ======================================================
     function openUserMenu() {
-      openModal(`<div class="modal-title">👤 ${myProfile.name}</div>
-    <div style="font-size:12px;color:var(--sub);text-align:center;margin-bottom:12px">${me.email} · ${isSuperAdmin ? '👑 Kepala Keluarga' : '👤 Anggota'}</div>
-    <button class="btn btn-outline" onclick="closeModal();editMyName()">✏️ Ubah Nama</button>
-    <button class="btn btn-p" style="margin-top:8px" onclick="closeModal();openInvite()">🔗 Undang Anggota</button>
-    <button class="btn btn-outline" style="margin-top:8px" onclick="signOut()">🔒 Keluar Akun</button>
+      openModal(`<div class="modal-title">${myProfile.name}</div>
+    <div style="font-size:12px;color:var(--sub);text-align:center;margin-bottom:12px">${me.email} · ${isSuperAdmin ? 'Kepala Keluarga' : 'Anggota'}</div>
+    <button class="btn btn-outline" onclick="closeModal();editMyName()">Ubah Nama</button>
+    <button class="btn btn-p" style="margin-top:8px" onclick="closeModal();openInvite()">Undang Anggota</button>
+    <button class="btn btn-outline" style="margin-top:8px" onclick="signOut()">Keluar Akun</button>
     <button class="btn btn-outline" onclick="closeModal()">Tutup</button>`);
     }
 
