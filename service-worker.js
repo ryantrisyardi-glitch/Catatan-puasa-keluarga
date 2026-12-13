@@ -2,7 +2,7 @@
 // Cache app shell (HTML, manifest, icon) agar app bisa dibuka cepat / saat offline.
 // Data chat & catatan tetap real-time lewat Firebase (tidak di-cache di sini).
 
-const CACHE_NAME = 'hutang-puasa-v2';
+const CACHE_NAME = 'hutang-puasa-v3';
 const APP_SHELL = [
   './index.html',
   './manifest.json',

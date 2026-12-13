@@ -1059,7 +1059,8 @@
     }
 /* ===== THEMES (hanya 2) ===== */
 :root,[data-theme="playful"]{--p:#7541C8;--pm:#A33DB0;--pd:#5B2FA3;--pl:#F3E9FB;--h1:#7541C8;--h2:#A33DB0;--h3:#F47C58;--bg:#F8F0FC;--card:rgba(255,255,255,.88);--text:#293247;--sub:#77758B;--bdr:#E9DCF5;--inp:#FBF7FE;--red:#E5484D;--blue:#4F7CF0;--amber:#E0861B;--amber-l:#FFF1DE;--ok:#2FA77A;--ok-l:#E3F6EE;--me-bg:linear-gradient(135deg,#7541C8,#D64D9A);--other-bg:#fff;--other-text:#293247;--r:22px;--r-sm:14px;--shadow:0 8px 30px rgba(110,63,170,.08);--gbtn:linear-gradient(135deg,#7541C8,#D64D9A 60%,#F47C58);--ghdr:linear-gradient(120deg,#7541C8,#A33DB0 55%,#F47C58);--bgfx:radial-gradient(circle at 12% 8%,rgba(214,77,154,.14),transparent 40%),radial-gradient(circle at 90% 30%,rgba(117,65,200,.12),transparent 42%),radial-gradient(circle at 30% 95%,rgba(244,124,88,.16),transparent 45%),linear-gradient(160deg,#F8F0FC,#FDEBF4 55%,#FFF4EC);--dd1:#7541C8;--dd2:#D64D9A;--dd3:#F47C58;--ddo:.26}
-[data-theme="corporate"]{--p:#2563EB;--pm:#1D4ED8;--pd:#0F1E3D;--pl:#E8F0FE;--h1:#0F1E3D;--h2:#16294F;--h3:#1C3363;--bg:#F4F6FA;--card:#fff;--text:#111827;--sub:#5B6577;--bdr:#D7DCE6;--inp:#F7F9FC;--red:#E11D48;--blue:#0EA5B7;--amber:#F59E0B;--amber-l:#FEF3C7;--ok:#16A34A;--ok-l:#DCFCE7;--me-bg:#2563EB;--other-bg:#fff;--other-text:#111827;--r:13px;--r-sm:10px;--shadow:0 1px 3px rgba(15,30,61,.08),0 4px 14px rgba(15,30,61,.04);--gbtn:#2563EB;--ghdr:linear-gradient(120deg,#0F1E3D,#16294F 60%,#1C3363);--bgfx:linear-gradient(#F4F6FA,#F4F6FA);--dd1:#2563EB;--dd2:#0EA5B7;--dd3:#1C3363;--ddo:.2}
+:root{}[data-theme="blue"]{--p:#4C7DD6;--pm:#3F6CC0;--pd:#2B4A7E;--pl:#EAF1FC;--h1:#2B4A7E;--h2:#35568F;--h3:#4469A3;--bg:#F3F6FB;--card:#fff;--text:#1F2A3D;--sub:#61708A;--bdr:#DCE4F0;--inp:#F7F9FD;--red:#D9486A;--blue:#3AAFC0;--amber:#E0A030;--amber-l:#FDF3DC;--ok:#3FA56B;--ok-l:#E2F4EA;--me-bg:#4C7DD6;--other-bg:#fff;--other-text:#1F2A3D;--r:13px;--r-sm:10px;--shadow:0 1px 3px rgba(43,74,126,.08),0 6px 18px rgba(43,74,126,.05);--gbtn:linear-gradient(135deg,#4C7DD6,#5E8EE0);--ghdr:linear-gradient(120deg,#2B4A7E,#35568F 60%,#4469A3);--bgfx:linear-gradient(#F3F6FB,#F3F6FB);--dd1:#4C7DD6;--dd2:#3AAFC0;--dd3:#7C93BD;--ddo:.22}
+[data-theme="green"]{--p:#0F6E56;--pm:#1D9E75;--pd:#085041;--pl:#E1F5EE;--h1:#085041;--h2:#1D9E75;--h3:#0F6E56;--bg:#F4F8F6;--card:#fff;--text:#14231D;--sub:#5F746B;--bdr:#D9E6E0;--inp:#F9FCFA;--red:#D14343;--blue:#2E8BC0;--amber:#C98B1C;--amber-l:#FBF1D8;--ok:#1D9E75;--ok-l:#DDF3EA;--me-bg:#0F6E56;--other-bg:#fff;--other-text:#14231D;--r:14px;--r-sm:11px;--shadow:0 1px 3px rgba(8,80,65,.08),0 6px 18px rgba(8,80,65,.05);--gbtn:linear-gradient(135deg,#0F6E56,#1D9E75);--ghdr:linear-gradient(120deg,#085041,#0F6E56 55%,#1D9E75);--bgfx:radial-gradient(circle at 90% 8%,rgba(201,162,74,.12),transparent 38%),linear-gradient(#F4F8F6,#F0F6F3);--dd1:#0F6E56;--dd2:#1D9E75;--dd3:#C9A24A;--ddo:.24}
 html{background:var(--bg)}
 body{background:var(--bgfx) fixed;transition:background .3s}
 .screen{background:transparent;position:relative;z-index:1;max-width:720px}
@@ -1068,18 +1069,18 @@ body{background:var(--bgfx) fixed;transition:background .3s}
 .doodles{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
 .dd{position:absolute;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;opacity:var(--ddo)}
 .dd.c1{stroke:var(--dd1)}.dd.c2{stroke:var(--dd2)}.dd.c3{stroke:var(--dd3)}
-[data-theme="corporate"] .dd.pl{display:none}[data-theme="playful"] .dd.co{display:none}
+.dd{display:none}[data-theme="playful"] .dd.pl,[data-theme="blue"] .dd.co,[data-theme="green"] .dd.gr{display:block}
 @media(prefers-reduced-motion:no-preference){.dd.fl{animation:flt 9s ease-in-out infinite alternate}}
 @keyframes flt{to{transform:translateY(-10px) rotate(var(--rt,0deg))}}
 .ico{width:1em;height:1em;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0;vertical-align:middle}
 .ibox{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--pl),var(--amber-l));color:var(--p);display:flex;align-items:center;justify-content:center;font-size:19px;flex-shrink:0}
-[data-theme="corporate"] .ibox{background:var(--pl)}
+[data-theme="blue"] .ibox{background:var(--pl)}
 /* glass + cards */
 .card,.rec,.auth-card{border-radius:var(--r);box-shadow:var(--shadow);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
 .card{padding:16px}
 .modal-box{border-radius:var(--r) var(--r) 0 0;background:var(--card);background-color:#fff}
 .header{background:var(--ghdr);position:relative;border-radius:0 0 var(--r) var(--r);box-shadow:0 8px 24px rgba(40,20,90,.18)}
-[data-theme="corporate"] .header::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,#2563EB,#0EA5B7)}
+[data-theme="blue"] .header::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,#4C7DD6,#3AAFC0)}
 .hdr-top{align-items:center}.hdr-user{display:flex;align-items:center;gap:6px;backdrop-filter:blur(8px)}
 .hdr-title{display:flex;align-items:center;gap:9px}.hdr-title img,.auth-logo img,.loading-logo img{border-radius:22%;box-shadow:0 4px 14px rgba(0,0,0,.2)}
 .dash-card{border-radius:var(--r-sm);backdrop-filter:blur(8px)}
@@ -1133,7 +1134,7 @@ input[type=checkbox]{width:auto;margin:0 6px 0 0}
 .msg-wrap.other .msg-bubble{border:1px solid var(--bdr)}
 .msg-bubble ul,.msg-bubble ol{margin:2px 0 2px 18px}.msg-bubble a{color:inherit;text-decoration:underline}
 .msg-meta{display:flex;justify-content:flex-end;align-items:center;gap:4px;font-size:9px;opacity:.8;margin-top:3px}
-.msg-meta .ico{font-size:13px}.msg-meta .rd{color:#7DD3FC}[data-theme="corporate"] .msg-wrap.other .msg-meta .rd,[data-theme="playful"] .msg-wrap.other .msg-meta .rd{color:var(--p)}
+.msg-meta .ico{font-size:13px}.msg-meta .rd{color:#7DD3FC}[data-theme="blue"] .msg-wrap.other .msg-meta .rd,[data-theme="playful"] .msg-wrap.other .msg-meta .rd{color:var(--p)}
 .quote{border-left:3px solid currentColor;background:rgba(127,127,127,.14);border-radius:8px;padding:4px 8px;margin-bottom:5px;font-size:11px;opacity:.9}
 .reacts{display:flex;gap:4px;flex-wrap:wrap;margin-top:4px}.reacts span{background:rgba(255,255,255,.9);color:#333;border:1px solid var(--bdr);border-radius:12px;padding:1px 7px;font-size:11px}
 .pinbar{position:absolute;top:50px;left:0;right:0;z-index:11;background:var(--pl);color:var(--p);font-size:11px;padding:6px 12px;display:flex;gap:6px;align-items:center;cursor:pointer}
@@ -1167,6 +1168,45 @@ input[type=checkbox]{width:auto;margin:0 6px 0 0}
 .toast{border-radius:14px;box-shadow:var(--shadow)}
 .hdr-dash{max-height:96px}.hdr-top{margin-bottom:6px}.hdr-title{margin-bottom:8px}
 .auth-card{background:var(--card)}
+
+/* ===== v3: layout PC vs HP, tema, komponen baru ===== */
+.dhead{display:flex;align-items:center;gap:6px;margin-bottom:10px}.dlabel{flex:1;text-align:center;line-height:1.25}.dlabel b{font-size:13.5px;display:block;color:var(--text)}.dlabel span{font-size:11px;color:var(--sub)}
+.dstrip{gap:5px}.dchip{flex:1;width:auto;min-width:0;padding:7px 0}.dchip.td b::after{content:"";display:block;width:4px;height:4px;border-radius:50%;background:var(--p);margin:2px auto 0}.dchip.on.td b::after{background:#fff}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-bottom:10px}.cal.wk b{text-align:center;font-size:10.5px;color:var(--sub)}
+.cd{aspect-ratio:1;border:1px solid var(--bdr);border-radius:10px;background:#fff;font-family:inherit;font-weight:700;font-size:13px;color:var(--text);cursor:pointer}.cd.d{background:var(--ok-l);color:var(--ok)}.cd.m{background:var(--amber-l);color:var(--amber)}.cd.p{background:var(--pl);color:var(--p)}.cd.td{outline:2px solid var(--p)}.cd.on{background:var(--gbtn);color:#fff;border-color:transparent}
+.mention{font-weight:700;background:rgba(127,127,127,.18);border-radius:6px;padding:0 4px}.mention.me{background:var(--amber-l);color:var(--amber)}.msg-bubble.mn{box-shadow:0 0 0 2px var(--amber)}
+.mbox{position:absolute;bottom:100%;left:8px;right:8px;max-height:210px;overflow-y:auto;background:#fff;border:1px solid var(--bdr);border-radius:var(--r-sm);box-shadow:var(--shadow);z-index:30;margin-bottom:4px}
+.mi{display:flex;gap:10px;align-items:center;padding:8px 12px;cursor:pointer;font-size:13px;color:var(--text)}.mi small{color:var(--sub);font-size:10.5px}.mi.on,.mi:hover{background:var(--pl)}.mi .av{width:28px;height:28px;font-size:13px}
+.emoji-panel{height:290px;overflow:hidden;flex-direction:column}
+.emo-tabs{display:flex;gap:2px;overflow-x:auto;border-bottom:1px solid var(--bdr);padding:4px 6px;flex-shrink:0;scrollbar-width:none}.emo-tabs button{border:0;background:none;color:var(--sub);width:38px;height:34px;border-radius:9px;font-size:19px;flex-shrink:0;cursor:pointer;display:flex;align-items:center;justify-content:center}.emo-tabs button.on{background:var(--pl);color:var(--p)}
+.emo-name{font-size:10.5px;color:var(--sub);padding:5px 12px 0;flex-shrink:0}.emo-grid{flex:1;overflow-y:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));padding:6px;align-content:start}.emo-grid span{font-size:24px;text-align:center;cursor:pointer;padding:5px 0;border-radius:8px}.emo-grid span:hover{background:var(--pl)}
+.theme-grid{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+[data-theme="green"] .ibox{background:var(--pl)}
+[data-theme="green"] .header::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;border-radius:3px;background:linear-gradient(90deg,#C9A24A,#1D9E75)}
+/* ---------- HP (portrait / layar sempit): header ringkas + tab bar bawah ---------- */
+@media (max-width:899px),(orientation:portrait){
+  #screen-app .header{order:1}#screen-app .content{order:2}
+  #screen-app .tabs{order:3;margin:6px 10px calc(8px + env(safe-area-inset-bottom,0px))}
+  #screen-app.kb .tabs{display:none}
+  .hdr-dash{flex-direction:row;gap:8px;max-height:none;overflow-x:auto;overflow-y:hidden;padding-bottom:2px}
+  .hdr-dash .dash-card{min-width:176px;margin-bottom:0}
+}
+/* ---------- PC (landscape): sidebar kiri + area kerja lebar ---------- */
+@media (min-width:900px) and (orientation:landscape){
+  #screen-app.active{display:grid;max-width:1360px;grid-template-columns:304px minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:22px;padding:20px 22px;height:var(--app-height)}
+  #screen-app .header{grid-column:1;grid-row:1;border-radius:var(--r);margin:0;padding:18px 16px}
+  #screen-app .tabs{grid-column:1;grid-row:2;flex-direction:column;margin:16px 0 0;align-self:start;padding:8px;gap:4px}
+  #screen-app .tab{flex:0 0 auto;flex-direction:row;justify-content:flex-start;gap:12px;padding:13px 15px;font-size:13.5px}
+  #screen-app .tab .ico{font-size:19px}#screen-app .tab .badge{position:static;margin-left:auto}
+  .hdr-dash{max-height:34vh}
+  #screen-app .content{grid-column:2;grid-row:1/3;min-height:0;padding:2px 6px 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(370px,1fr));gap:14px;align-content:start;overflow-y:auto}
+  #screen-app .content.chat-mode{display:block;background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden;padding:0}
+  .content>.phead,.content>.seg,.content>.note-soft,.content>.dhead,.content>.dstrip,.content>.stats,.content>.sort-wrap,.content>.empty,.content>h4,.content>button.btn{grid-column:1/-1}
+  .content>.card,.content>.rt,.content>.rec{margin:0}
+  .modal-ov{align-items:center}.modal-box{border-radius:var(--r);max-width:540px;max-height:86vh}
+  .msg-bubble{max-width:62%}.chat-msgs{padding:14px 22px}
+  .phead h3{font-size:24px}
+}
 
   </style>
 </head>
@@ -1400,6 +1440,11 @@ input[type=checkbox]{width:auto;margin:0 6px 0 0}
       sheet: '<path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 12h6M9 16h6"/>', edit: '<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>',
       down: '<path d="m6 9 6 6 6-6"/>', shield: '<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/>', cal: '<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/>'
     };
+    Object.assign(IC, {
+      paw: '<circle cx="6" cy="10" r="2"/><circle cx="12" cy="6" r="2"/><circle cx="18" cy="10" r="2"/><path d="M12 12c-4 0-6 3-6 5s2 3 6 3 6-1 6-3-2-5-6-5z"/>',
+      hand: '<path d="M18 11V6a2 2 0 0 0-4 0v5M14 10V4a2 2 0 0 0-4 0v6M10 10.5V6a2 2 0 0 0-4 0v8M18 8a2 2 0 0 1 4 0v6a8 8 0 0 1-8 8h-2a8 8 0 0 1-6-3l-3-5a2 2 0 0 1 3-2l2 2"/>',
+      chevL: '<path d="m15 6-6 6 6 6"/>', chevR: '<path d="m9 6 6 6-6 6"/>', trend: '<path d="m3 17 6-6 4 4 8-8M15 7h6v6"/>'
+    });
     function ic(n, s) { return `<svg class="ico" viewBox="0 0 24 24"${s ? ` style="font-size:${s}px"` : ''}>${IC[n] || ''}</svg>`; }
     const CATS = { ibadah: ['Ibadah', 'moon'], belajar: ['Belajar', 'book'], olahraga: ['Olahraga', 'flame'], tidur: ['Tidur', 'bed'], kesehatan: ['Kesehatan', 'heart'], lainnya: ['Lainnya', 'target'] };
 
@@ -1424,7 +1469,7 @@ input[type=checkbox]{width:auto;margin:0 6px 0 0}
       trend: '<path d="M6 50 22 32l10 10 26-28M46 14h12v12"/>'
     };
     // nama,kiri%,atas%,ukuran,rotasi,tema(pl/co),warna,float
-    const DD_POS = 'plane,3,12,58,-14,pl,1,1;mail,88,6,56,10,pl,2;spark,15,3,34,0,pl,3,1;note,92,32,60,12,pl,1;list,2,40,60,-8,pl,2;db,90,58,54,-6,pl,3;curve,6,64,70,8,pl,1;spark,80,18,26,0,pl,2,1;doc,12,86,56,10,pl,3;plane,84,84,50,28,pl,1,1;ring,45,2,40,0,pl,2;hex,96,46,44,0,pl,1;moon,4,26,50,-10,pl,2;beads,70,92,52,0,pl,3;spark,50,96,30,0,pl,1,1;mail,30,94,44,-12,pl,2;curve,70,2,66,-20,pl,3;ring,1,80,36,0,pl,3;note,50,50,0,0,pl,1;bars,3,10,54,0,co,1;coin,90,8,52,0,co,2;cal,93,34,56,8,co,1;tgt,2,38,56,0,co,2;db,90,60,52,-6,co,3;trend,4,62,66,0,co,1;doc,12,86,54,8,co,2;moon,84,86,50,-12,co,3;list,15,3,46,-8,co,1;ring,50,2,36,0,co,2;hex,96,48,40,0,co,3;beads,68,93,50,0,co,1;curve,34,94,64,0,co,2;coin,1,82,34,0,co,1;spark,78,16,22,0,co,2;bars,45,97,40,0,co,3';
+    const DD_POS = 'plane,3,12,58,-14,pl,1,1;mail,88,6,56,10,pl,2;spark,15,3,34,0,pl,3,1;note,92,32,60,12,pl,1;list,2,40,60,-8,pl,2;db,90,58,54,-6,pl,3;curve,6,64,70,8,pl,1;spark,80,18,26,0,pl,2,1;doc,12,86,56,10,pl,3;plane,84,84,50,28,pl,1,1;ring,45,2,40,0,pl,2;hex,96,46,44,0,pl,1;moon,4,26,50,-10,pl,2;beads,70,92,52,0,pl,3;spark,50,96,30,0,pl,1,1;mail,30,94,44,-12,pl,2;curve,70,2,66,-20,pl,3;ring,1,80,36,0,pl,3;note,50,50,0,0,pl,1;bars,3,10,54,0,co,1;coin,90,8,52,0,co,2;cal,93,34,56,8,co,1;tgt,2,38,56,0,co,2;db,90,60,52,-6,co,3;trend,4,62,66,0,co,1;doc,12,86,54,8,co,2;moon,84,86,50,-12,co,3;list,15,3,46,-8,co,1;ring,50,2,36,0,co,2;hex,96,48,40,0,co,3;beads,68,93,50,0,co,1;curve,34,94,64,0,co,2;coin,1,82,34,0,co,1;spark,78,16,22,0,co,2;bars,45,97,40,0,co,3;moon,4,12,54,-10,gr,3;beads,90,8,56,0,gr,1;note,92,34,60,10,gr,2;cal,2,42,56,-6,gr,1;spark,14,4,30,0,gr,3,1;hex,96,56,44,0,gr,2;curve,5,66,66,8,gr,1;list,88,62,54,-8,gr,3;ring,48,2,40,0,gr,2;moon,84,86,52,-14,gr,1;doc,12,86,54,10,gr,2;beads,66,93,50,0,gr,3;tgt,1,26,40,0,gr,2;spark,78,18,24,0,gr,1,1;curve,36,95,64,0,gr,3;ring,2,82,34,0,gr,1;note,48,96,38,6,gr,3;trend,70,3,60,0,gr,2';
     function buildDoodles() {
       const el = document.getElementById('doodles'); if (!el) return;
       el.innerHTML = DD_POS.split(';').map(s => {
@@ -1459,7 +1504,8 @@ input[type=checkbox]{width:auto;margin:0 6px 0 0}
       s = esc(s);
       s = s.replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/__(.+?)__/g, '<u>$1</u>').replace(/(^|[\s(])_(.+?)_(?=[\s).,!?]|$)/g, '$1<i>$2</i>');
       s = s.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)"]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
-      return s.replace(/(^|\s)(https?:\/\/[^\s<"]+)/g, '$1<a href="$2" target="_blank" rel="noopener">$2</a>');
+      s = s.replace(/(^|\s)(https?:\/\/[^\s<"]+)/g, '$1<a href="$2" target="_blank" rel="noopener">$2</a>');
+      return mentionHtml(s);
     }
     function fmt(raw) {
       let out = '', list = null; const close = () => list ? `</${list}>` : '';
@@ -1499,7 +1545,7 @@ input[type=checkbox]{width:auto;margin:0 6px 0 0}
         arr.forEach(m => { if (m.senderId !== me.uid && !m.rcpt?.[me.uid]?.d) upd[`${m.id}/rcpt/${me.uid}/d`] = Date.now(); });
         if (Object.keys(upd).length) db.ref(CP()).update(upd).catch(() => { });
         const ids = new Set(arr.map(m => m.id));
-        if (CH.known) arr.forEach(m => { if (!CH.known.has(m.id) && m.senderId !== me.uid && document.hidden && window.Notification && Notification.permission === 'granted') new Notification(mName(m.senderId), { body: m.unsent ? '' : (m.text || 'Pesan baru') }); });
+        notifyNew(arr);
         CH.known = ids;
         unread = currentTab === 'chat' ? 0 : arr.filter(m => m.senderId !== me.uid && m.time > lastSeenChat && !m.unsent).length;
         updateChatBadge();
@@ -1532,26 +1578,18 @@ input[type=checkbox]{width:auto;margin:0 6px 0 0}
       <div class="chat-msgs" id="chat-msgs"></div>
       <div class="emoji-panel" id="emoji-panel" style="bottom:var(--cb,60px)"></div>
       <div class="chat-bar" id="chat-bar">
-        <div id="chat-ctx"></div><div class="typing" id="typing" style="display:none"></div>
+        <div id="mention-box" class="mbox" style="display:none"></div><div id="chat-ctx"></div><div class="typing" id="typing" style="display:none"></div>
         <div class="fmt">${tb.map(([i, a, b]) => `<button onclick="applyFmt('${a}','${b}')" title="${i}">${ic(i)}</button>`).join('')}</div>
         <div class="chat-row"><button class="emoji-toggle" onclick="toggleEmoji()">${ic('smile', 20)}</button>
-        <textarea class="chat-inp" id="chat-inp" rows="1" placeholder="Pesan untuk keluarga..." oninput="chatInput(this)" onkeydown="if(event.key==='Enter'&&!event.shiftKey&&window.innerWidth>700){event.preventDefault();sendChat()}"></textarea>
+        <textarea class="chat-inp" id="chat-inp" rows="1" placeholder="Pesan untuk keluarga..." oninput="chatInput(this)" onkeydown="chatKey(event)"></textarea>
         <button class="send-btn" onclick="sendChat()">${ic('send', 18)}</button></div>
       </div></div>`;
       initEmojiPicker(); paintWho(); paintCtx(); renderMsgs(true); sizeBar();
+      { const sc = document.getElementById('screen-app'), ci = document.getElementById('chat-inp'); ci.addEventListener('focus', () => sc.classList.add('kb')); ci.addEventListener('blur', () => setTimeout(() => sc.classList.remove('kb'), 150)); }
       const i = document.getElementById('chat-inp');
       i.addEventListener('focus', () => setTimeout(() => { setAppHeight(); const b = document.getElementById('chat-msgs'); if (b) b.scrollTop = b.scrollHeight; }, 300));
     }
     function sizeBar() { const b = document.getElementById('chat-bar'), m = document.getElementById('chat-msgs'); if (b && m) { const h = b.offsetHeight; m.style.bottom = h + 'px'; const e = document.getElementById('emoji-panel'); if (e) e.style.bottom = h + 'px'; } }
-    function chatInput(el) {
-      el.style.height = 'auto'; el.style.height = Math.min(el.scrollHeight, 96) + 'px'; sizeBar();
-      const now = Date.now();
-      if (now - CH.lastTyp > 2000) {
-        CH.lastTyp = now; const r = db.ref('families/' + familyId + '/chatTyping/' + me.uid);
-        r.onDisconnect().remove(); r.set(now).catch(() => { });
-      }
-      clearTimeout(CH.tt); CH.tt = setTimeout(() => { CH.lastTyp = 0; db.ref('families/' + familyId + '/chatTyping/' + me.uid).remove().catch(() => { }); }, 3000);
-    }
     function showTyping() {
       const el = document.getElementById('typing'); if (!el) return;
       const n = Object.entries(CH.typing).filter(([u, t]) => u !== me.uid && Date.now() - t < 6000).map(([u]) => mName(u));
@@ -1583,7 +1621,7 @@ input[type=checkbox]{width:auto;margin:0 6px 0 0}
       if (q) h += `<div class="note-soft">${list.length} hasil untuk "${esc(q)}"</div>`;
       if (!list.length && !q) h += '<div style="text-align:center;padding:40px;color:var(--sub);font-size:12px">Belum ada pesan. Mulai menyapa!</div>';
       let prev = '';
-      list.forEach(m => {
+      list.forEach(m => { try {
         const d = new Date(m.time), day = d.toLocaleDateString('id-ID', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
         if (day !== prev) { h += `<div class="day-sep">${day}</div>`; prev = day; }
         const isMe = m.senderId === me.uid, ts = d.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Jakarta' });
@@ -1591,19 +1629,15 @@ input[type=checkbox]{width:auto;margin:0 6px 0 0}
         if (m.unsent) body = `<i style="opacity:.7">Pesan ini telah ditarik</i>`;
         else {
           const rp = m.replyTo ? `<div class="quote"><b>${esc(mName(m.replyTo.senderId))}</b><br>${esc((m.replyTo.text || '').slice(0, 80))}</div>` : '';
-          let pl = '';
-          if (m.type === 'poll' && m.poll) {
-            const v = m.v || {}, vals = Object.values(v), tot = vals.length;
-            pl = m.poll.opts.map((o, i) => { const n = vals.filter(x => x === i).length, pc = tot ? Math.round(n / tot * 100) : 0; return `<div class="poll-opt${v[me.uid] === i ? ' mine' : ''}" onclick="event.stopPropagation();votePoll('${m.id}',${i})"><i style="width:${pc}%"></i><span><span>${esc(o)}</span><b>${n}</b></span></div>`; }).join('') + `<div style="font-size:10px;opacity:.7;margin-top:4px">${tot} suara${m.poll.closed ? ' · ditutup' : ''}</div>`;
-          }
+          const pl = (m.type === 'poll' && m.poll) ? pollHtml(m) : '';
           body = rp + (m.type === 'poll' ? `<b>${ic('vote')} ${esc(m.text)}</b>${pl}` : fmt(m.text) + linkCard(m.text));
         }
         const rc = {}; Object.values(m.react || {}).forEach(e => rc[e] = (rc[e] || 0) + 1);
         const reacts = Object.keys(rc).length ? `<div class="reacts">${Object.entries(rc).map(([e, n]) => `<span>${e} ${n}</span>`).join('')}</div>` : '';
-        h += `<div class="msg-wrap ${isMe ? 'me' : 'other'}" id="m-${m.id}"><div class="msg-bubble" onclick="bubbleTap(event,'${m.id}')">
+        h += `<div class="msg-wrap ${isMe ? 'me' : 'other'}" id="m-${m.id}"><div class="msg-bubble${mentionsMe(m) ? ' mn' : ''}" onclick="bubbleTap(event,'${m.id}')">
           ${!isMe ? `<div class="msg-sender">${esc(mName(m.senderId))}</div>` : ''}${body}${reacts}
           <div class="msg-meta">${m.pinned ? ic('pin') : ''}${m.edited && !m.unsent ? 'Edited · ' : ''}${ts}${isMe && !m.unsent ? tick(msgStatus(m)) : ''}</div></div></div>`;
-      });
+      } catch (e) { console.error('msg', m.id, e); h += '<div class="day-sep">pesan tidak dapat ditampilkan</div>'; } });
       h += '<div id="typing-slot"></div>';
       box.innerHTML = h;
       if (near) requestAnimationFrame(() => { box.scrollTop = box.scrollHeight; });
@@ -1623,6 +1657,7 @@ input[type=checkbox]{width:auto;margin:0 6px 0 0}
       if (!m.unsent) h += `<div class="qr">${REACTS.map(e => `<span onclick="closeModal();reactMsg('${id}','${e}')">${e}</span>`).join('')}</div>`;
       if (!m.unsent) h += a('reply', 'Balas', `replyTo('${id}')`) + a('copy', 'Salin', `copyMsg('${id}')`) + a('pin', m.pinned ? 'Lepas sematan' : 'Sematkan', `pinMsg('${id}')`);
       if (mine) h += a('info', 'Info pesan', `msgInfo('${id}')`);
+      if (mine && m.type === 'poll' && !m.poll?.closed) h += a('lock', 'Tutup polling', `closePoll('${id}')`);
       if (can1h) h += a('pen', 'Edit (maks. 1 jam)', `editMsg('${id}')`);
       if (mine && !m.unsent) h += a('undo', 'Tarik pesan (dari semua sisi)', `unsendMsg('${id}')`, 'red');
       if (mine) h += a('trash', 'Hapus untuk saya', `hideMsg('${id}')`, 'red');
@@ -1641,39 +1676,166 @@ input[type=checkbox]{width:auto;margin:0 6px 0 0}
       const rows = Object.keys(members).filter(u => u !== me.uid).map(u => { const r = m.rcpt?.[u] || {}; return `<div class="member-item"><div><b>${esc(mName(u))}</b><div style="font-size:11px;color:var(--sub)">Diterima: ${t(r.d)}</div></div><span class="pill ${r.r ? 'ok' : 'gray'}">${r.r ? 'Dibaca ' + t(r.r) : 'Belum dibaca'}</span></div>`; }).join('');
       openModal(`<div class="modal-title">Info pesan</div><div style="font-size:12px;color:var(--sub);margin-bottom:8px">Dikirim: ${t(m.time)}</div>${rows}<button class="btn btn-outline" onclick="closeModal()">Tutup</button>`);
     }
+    // ---------- MENTION ----------
+    function reEsc(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+    function mentionRe() {
+      const names = ['everyone', 'semua', ...Object.values(members).map(m => m.name)].filter(Boolean).sort((a, b) => b.length - a.length).map(n => reEsc(esc(n)));
+      return new RegExp('(^|[\\s(])@(' + names.join('|') + ')(?![\\p{L}\\p{N}_])', 'giu');
+    }
+    function mentionHtml(s) {
+      const mine = esc(myProfile?.name || '').toLowerCase();
+      return s.replace(mentionRe(), (m0, pre, nm) => { const l = nm.toLowerCase(); return `${pre}<span class="mention${l === 'everyone' || l === 'semua' || l === mine ? ' me' : ''}">@${nm}</span>`; });
+    }
+    function extractMentions(t) {
+      const list = [];
+      Object.entries(members).forEach(([u, m]) => { if (m.name && new RegExp('(^|\\s)@' + reEsc(m.name) + '(?![\\p{L}\\p{N}_])', 'iu').test(t)) list.push(u); });
+      return { list, all: /(^|\s)@(everyone|semua)(?![\p{L}\p{N}_])/iu.test(t) };
+    }
+    function mentionsMe(m) { return !!(m.mAll || (m.mentions || []).includes(me.uid)); }
+    const MN = { start: -1, items: [], idx: 0 };
+    function mentionCheck(el) {
+      const box = document.getElementById('mention-box'); if (!box) return;
+      const pos = el.selectionStart, m = el.value.slice(0, pos).match(/(^|\s)@([^\n@]{0,20})$/);
+      if (!m) { MN.items = []; box.style.display = 'none'; return; }
+      const q = m[2].toLowerCase(); MN.start = pos - m[2].length - 1;
+      let items = [{ id: 'all', name: 'everyone', sub: 'Mention semua anggota' }, ...Object.entries(members).filter(([u]) => u !== me.uid).map(([u, x]) => ({ id: u, name: x.name, sub: u === familyData?.superadmin ? 'Kepala Keluarga' : 'Anggota' }))];
+      items = items.filter(i => !q || i.name.toLowerCase().includes(q) || (i.id === 'all' && 'semua'.startsWith(q)));
+      items.sort((a, b) => (b.name.toLowerCase().startsWith(q) ? 1 : 0) - (a.name.toLowerCase().startsWith(q) ? 1 : 0));
+      MN.items = items; MN.idx = 0; paintMention();
+    }
+    function paintMention() {
+      const box = document.getElementById('mention-box'); if (!box) return;
+      if (!MN.items.length) { box.style.display = 'none'; return; }
+      box.style.display = 'block';
+      box.innerHTML = MN.items.map((i, k) => `<div class="mi${k === MN.idx ? ' on' : ''}" onpointerdown="event.preventDefault();pickMention(${k})">${i.id === 'all' ? `<span class="av">${ic('users')}</span>` : avatar(i.id)}<span><b>@${esc(i.name)}</b><br><small>${i.sub}</small></span></div>`).join('');
+    }
+    function pickMention(k) {
+      const it = MN.items[k], el = document.getElementById('chat-inp'); if (!it || !el) return;
+      const ins = '@' + it.name + ' ', pos = el.selectionStart;
+      el.value = el.value.slice(0, MN.start) + ins + el.value.slice(pos);
+      const np = MN.start + ins.length; el.focus(); el.setSelectionRange(np, np);
+      MN.items = []; document.getElementById('mention-box').style.display = 'none';
+    }
+    function chatKey(e) {
+      if (MN.items.length) {
+        if (e.key === 'ArrowDown') { e.preventDefault(); MN.idx = (MN.idx + 1) % MN.items.length; paintMention(); return; }
+        if (e.key === 'ArrowUp') { e.preventDefault(); MN.idx = (MN.idx - 1 + MN.items.length) % MN.items.length; paintMention(); return; }
+        if (e.key === 'Enter' || e.key === 'Tab') { e.preventDefault(); pickMention(MN.idx); return; }
+        if (e.key === 'Escape') { MN.items = []; paintMention(); return; }
+      }
+      if (e.key === 'Enter' && !e.shiftKey && window.innerWidth > 900) { e.preventDefault(); sendChat(); }
+    }
+    function chatInput(el) {
+      el.style.height = 'auto'; el.style.height = Math.min(el.scrollHeight, 96) + 'px'; sizeBar(); mentionCheck(el);
+      const now = Date.now();
+      if (now - CH.lastTyp > 2000) {
+        CH.lastTyp = now; const r = db.ref('families/' + familyId + '/chatTyping/' + me.uid);
+        r.onDisconnect().remove(); r.set(now).catch(() => { });
+      }
+      clearTimeout(CH.tt); CH.tt = setTimeout(() => { CH.lastTyp = 0; db.ref('families/' + familyId + '/chatTyping/' + me.uid).remove().catch(() => { }); }, 3000);
+    }
+    function notifyNew(arr) {
+      if (!CH.known) return;
+      arr.forEach(m => {
+        if (CH.known.has(m.id) || m.senderId === me.uid || m.unsent) return;
+        const mine = mentionsMe(m);
+        if (mine && currentTab !== 'chat') toast(mName(m.senderId) + ' menyebut Anda', 4000);
+        if (document.hidden && window.Notification && Notification.permission === 'granted') {
+          const t = mine ? mName(m.senderId) + ' menyebut Anda' : mName(m.senderId), o = { body: m.type === 'poll' ? 'Polling: ' + m.text : (m.text || 'Pesan baru'), tag: m.id };
+          try { if (navigator.serviceWorker) navigator.serviceWorker.ready.then(r => r.showNotification(t, o)).catch(() => { }); else new Notification(t, o); } catch (e) { }
+        }
+      });
+    }
+
+    // ---------- KIRIM ----------
     async function sendChat() {
       const inp = document.getElementById('chat-inp'); if (!inp) return;
       const text = inp.value.trim(); if (!text) return;
-      if (CH.edit) {
-        const m = CH.edit; CH.edit = null;
-        if (Date.now() - m.time >= EDIT_MS) { toast('Batas edit 1 jam sudah lewat'); } else await db.ref(CP() + '/' + m.id).update({ text, edited: true, editedAt: Date.now() }).catch(() => toast('Gagal mengedit'));
-      } else {
-        const id = db.ref(CP()).push().key, msg = { senderId: me.uid, senderName: myProfile.name, text, time: Date.now(), edited: false };
-        if (CH.reply) msg.replyTo = { id: CH.reply.id, senderId: CH.reply.senderId, text: (CH.reply.text || '').slice(0, 120) };
-        CH.reply = null; CH.pend.add(id);
-        db.ref(CP() + '/' + id).set(msg).then(() => { CH.pend.delete(id); renderMsgs(); }).catch(() => { CH.pend.delete(id); toast('Gagal mengirim'); renderMsgs(); });
-      }
-      inp.value = ''; inp.style.height = 'auto'; paintCtx();
-      document.getElementById('emoji-panel').style.display = 'none';
+      try {
+        const mn = extractMentions(text);
+        if (CH.edit) {
+          const m = CH.edit; CH.edit = null;
+          if (Date.now() - m.time >= EDIT_MS) toast('Batas edit 1 jam sudah lewat');
+          else await db.ref(CP() + '/' + m.id).update({ text, edited: true, editedAt: Date.now(), mentions: mn.list.length ? mn.list : null, mAll: mn.all || null });
+        } else {
+          const id = db.ref(CP()).push().key, msg = { senderId: me.uid, senderName: (myProfile && myProfile.name) || '', text, time: Date.now(), edited: false };
+          if (mn.list.length) msg.mentions = mn.list; if (mn.all) msg.mAll = true;
+          if (CH.reply) msg.replyTo = { id: CH.reply.id, senderId: CH.reply.senderId, text: (CH.reply.text || '').slice(0, 120) };
+          CH.reply = null; CH.pend.add(id);
+          db.ref(CP() + '/' + id).set(msg).then(() => { CH.pend.delete(id); renderMsgs(); }).catch(e => { CH.pend.delete(id); toast('Gagal mengirim: ' + (e.code || e.message)); renderMsgs(); });
+        }
+      } catch (e) { toast('Gagal mengirim: ' + (e.code || e.message)); return; }
+      inp.value = ''; inp.style.height = 'auto'; paintCtx(); MN.items = []; paintMention();
+      const ep = document.getElementById('emoji-panel'); if (ep) ep.style.display = 'none';
       db.ref('families/' + familyId + '/chatTyping/' + me.uid).remove().catch(() => { });
     }
+
+    // ---------- POLLING ----------
     function openPoll() {
-      openModal(`<div class="modal-title">Buat polling</div><label>Pertanyaan</label><input id="pl-q" placeholder="Mau buka puasa di mana?"><label>Pilihan (satu per baris, min. 2)</label><textarea id="pl-o" style="height:96px" placeholder="Di rumah&#10;Di luar"></textarea><button class="btn btn-p" onclick="sendPoll()">Kirim polling</button><button class="btn btn-outline" onclick="closeModal()">Batal</button>`);
+      openModal(`<div class="modal-title">Buat polling</div><label>Pertanyaan</label><input id="pl-q" placeholder="Mau buka puasa di mana?"><label>Pilihan (satu per baris, min. 2)</label><textarea id="pl-o" style="height:96px" placeholder="Di rumah&#10;Di luar"></textarea>
+      <label>Jenis jawaban</label><select id="pl-m"><option value="0">Satu pilihan saja</option><option value="1">Pilihan ganda (boleh lebih dari satu)</option></select>
+      <button class="btn btn-p" onclick="sendPoll()">Kirim polling</button><button class="btn btn-outline" onclick="closeModal()">Batal</button>`);
     }
     function sendPoll() {
-      const q = v('pl-q'), o = (document.getElementById('pl-o').value || '').split('\n').map(s => s.trim()).filter(Boolean).slice(0, 8);
+      const q = v('pl-q'), o = (document.getElementById('pl-o').value || '').split('\n').map(s => s.trim()).filter(Boolean).slice(0, 10), multi = v('pl-m') === '1';
       if (!q || o.length < 2) { toast('Isi pertanyaan dan minimal 2 pilihan'); return; }
       closeModal(); const id = db.ref(CP()).push().key;
-      db.ref(CP() + '/' + id).set({ senderId: me.uid, senderName: myProfile.name, text: q, time: Date.now(), type: 'poll', poll: { opts: o } }).catch(() => toast('Gagal membuat polling'));
+      db.ref(CP() + '/' + id).set({ senderId: me.uid, senderName: (myProfile && myProfile.name) || '', text: q, time: Date.now(), type: 'poll', poll: { opts: o, multi } }).catch(e => toast('Gagal membuat polling: ' + (e.code || e.message)));
     }
-    function votePoll(id, i) { const m = getMsg(id); if (m.poll.closed) { toast('Polling sudah ditutup'); return; } db.ref(CP() + '/' + id + '/v/' + me.uid).set(m.v?.[me.uid] === i ? null : i).catch(() => toast('Gagal memilih')); }
+    function pollVotes(m) {
+      const out = {};
+      Object.entries(m.v || {}).forEach(([u, x]) => { out[u] = typeof x === 'number' ? [x] : (x && typeof x === 'object' ? Object.keys(x).filter(k => x[k]).map(Number) : []); });
+      return out;
+    }
+    function pollHtml(m) {
+      const opts = Object.values(m.poll.opts || {}), pv = pollVotes(m), voters = Object.values(pv).filter(a => a.length).length;
+      const rows = opts.map((o, i) => { const n = Object.values(pv).filter(a => a.includes(i)).length, pc = voters ? Math.round(n / voters * 100) : 0, mine = (pv[me.uid] || []).includes(i); return `<div class="poll-opt${mine ? ' mine' : ''}" onclick="event.stopPropagation();votePoll('${m.id}',${i})"><i style="width:${pc}%"></i><span><span>${mine ? ic('check') + ' ' : ''}${esc(String(o))}</span><b>${n}</b></span></div>`; }).join('');
+      return rows + `<div style="font-size:10.5px;opacity:.85;margin-top:5px;display:flex;justify-content:space-between;gap:8px"><span>${m.poll.multi ? 'Boleh pilih lebih dari satu' : 'Pilih satu'}${m.poll.closed ? ' · ditutup' : ''}</span><a href="#" onclick="event.preventDefault();event.stopPropagation();pollWho('${m.id}')">${voters} pemilih</a></div>`;
+    }
+    function pollWho(id) {
+      const m = getMsg(id), pv = pollVotes(m), opts = Object.values(m.poll.opts || {});
+      openModal(`<div class="modal-title">${esc(m.text)}</div>${opts.map((o, i) => { const us = Object.keys(pv).filter(u => pv[u].includes(i)); return `<div class="member-item"><div><b>${esc(String(o))}</b><div style="font-size:11px;color:var(--sub)">${us.map(mName).map(esc).join(', ') || 'Belum ada'}</div></div><span class="pill">${us.length}</span></div>`; }).join('')}<button class="btn btn-outline" onclick="closeModal()">Tutup</button>`);
+    }
+    function votePoll(id, i) {
+      const m = getMsg(id); if (!m || !m.poll) return; if (m.poll.closed) { toast('Polling sudah ditutup'); return; }
+      const cur = pollVotes(m)[me.uid] || [], base = CP() + '/' + id + '/v/' + me.uid, err = e => toast('Gagal memilih: ' + (e.code || e.message));
+      if (m.poll.multi) db.ref(base + '/' + i).set(cur.includes(i) ? null : true).catch(err);
+      else db.ref(base).set(cur.includes(i) && cur.length === 1 ? null : { [i]: true }).catch(err);
+    }
+    function closePoll(id) { db.ref(CP() + '/' + id + '/poll/closed').set(true).catch(e => toast('Gagal: ' + (e.code || e.message))); }
+
+    // ---------- EMOJI ----------
+    const EMO = (() => {
+      const R = (a, b) => { const s = []; for (let i = a; i <= b; i++) s.push(String.fromCodePoint(i)); return s; }, S = t => t.split(' ');
+      return [
+        ['smile', 'smile', 'Ekspresi', [...R(0x1F600, 0x1F644), ...R(0x1F910, 0x1F92F), ...R(0x1F970, 0x1F97A), '😮‍💨', '🥲', '🫠']],
+        ['hand', 'hand', 'Orang & tangan', S('👋 🤚 🖐️ ✋ 🖖 👌 🤌 🤏 ✌️ 🤞 🤟 🤘 🤙 👈 👉 👆 👇 ☝️ 👍 👎 ✊ 👊 🤛 🤜 👏 🙌 👐 🤲 🤝 🙏 ✍️ 💅 🤳 💪 🦾 👀 👁️ 👅 👄 🧠 👶 🧒 👦 👧 🧑 👨 👩 🧔 👴 👵 🤰 🧕 👳 👮 👷 💂 👩‍⚕️ 👨‍🏫 👩‍🍳 🧙 🧚 🦸 🏃 🚶 🧘 🛌 🙅 🙆 🙋 🤦 🤷 💁 🙇')],
+        ['paw', 'paw', 'Hewan & alam', [...R(0x1F400, 0x1F43E), ...R(0x1F980, 0x1F9A2), ...S('🌸 🌹 🌺 🌻 🌼 🌷 🌱 🌲 🌳 🌴 🌵 🍀 🍁 🍂 🍃')]],
+        ['coffee', 'coffee', 'Makanan', [...R(0x1F345, 0x1F37F), ...R(0x1F950, 0x1F96B)]],
+        ['flame', 'flame', 'Aktivitas', S('⚽ 🏀 🏈 ⚾ 🎾 🏐 🏉 🎱 🏓 🏸 🥊 🥋 ⛳ 🎣 🎯 🎮 🎲 🧩 🎨 🎤 🎧 🎸 🎹 🥁 🎬 🏆 🥇 🥈 🥉 🏅 🎉 🎊 🎁 🎈 🎂 🏋️ 🚴 🏊 🧗 🤸')],
+        ['globe', 'globe', 'Perjalanan & cuaca', [...R(0x1F680, 0x1F6A4), ...R(0x1F3E0, 0x1F3F0), ...S('🌍 🌙 ☀️ ⭐ 🌟 ☁️ ⛅ 🌧️ ⚡ 🌈 ❄️ 🔥 💧 🌊')]],
+        ['book', 'book', 'Benda', [...R(0x1F4A1, 0x1F4FC), ...S('⌚ 📱 💻 ⌨️ 🖥️ 📷 🔋 🔑 🔒')]],
+        ['heart', 'heart', 'Simbol', [...R(0x1F493, 0x1F49F), ...S('❤️ 🧡 💛 💚 💙 💜 🖤 🤍 🤎 💔 ❣️ 💕 💞 💯 ✅ ❌ ⭕ ❗ ❓ ✨ ⚠️ ♻️ ➕ ➖ ✔️ ☑️ 🔴 🟠 🟡 🟢 🔵 🟣 ⚫ ⚪')]],
+        ['moon', 'moon', 'Islami', S('🕌 🕋 📿 🌙 ☪️ ⭐ 🤲 🕊️ 🌴 🕯️ 📖 🕰️ 🍽️ 🥛 🍵 🤝 💐 🎁 🏠 🌅 🌄 🌃 🫶')]
+      ];
+    })();
+    let EMO_CAT = 'smile';
+    function emoRecent() { try { return JSON.parse(localStorage.getItem('emo_recent') || '[]'); } catch (e) { return []; } }
     function initEmojiPicker() {
       const p = document.getElementById('emoji-panel'); if (!p) return;
-      const em = ['😊', '😂', '🥰', '😍', '🤩', '😅', '😭', '🥺', '😎', '🤔', '😴', '🥱', '🤣', '😇', '😆', '😋', '🤭', '😤', '🥳', '🎉', '👍', '👎', '🙏', '❤️', '💪', '✨', '🌟', '🌙', '☀️', '🍰', '🥘', '🕌', '📿', '✅', '❌', '😮'];
-      p.innerHTML = `<div style="display:grid;grid-template-columns:repeat(8,1fr);gap:4px;padding:8px">${em.map(e => `<span onclick="insertEmoji('${e}')" style="font-size:22px;text-align:center;cursor:pointer;padding:4px">${e}</span>`).join('')}</div>`;
+      const tabs = [['recent', 'clock', 'Terakhir dipakai'], ...EMO.map(c => [c[0], c[1], c[2]])];
+      p.innerHTML = `<div class="emo-tabs">${tabs.map(([k, i, l]) => `<button class="${k === EMO_CAT ? 'on' : ''}" title="${l}" onclick="emoCat('${k}')">${ic(i)}</button>`).join('')}</div><div class="emo-name" id="emo-name"></div><div class="emo-grid" id="emo-grid"></div>`;
+      const c = EMO_CAT === 'recent' ? ['recent', '', 'Terakhir dipakai', emoRecent()] : EMO.find(x => x[0] === EMO_CAT) || EMO[0];
+      document.getElementById('emo-name').textContent = c[2];
+      document.getElementById('emo-grid').innerHTML = c[3].length ? c[3].map(e => `<span onclick="insertEmoji('${e}')">${e}</span>`).join('') : '<div style="grid-column:1/-1;text-align:center;color:var(--sub);font-size:12px;padding:20px">Belum ada emoji yang dipakai</div>';
     }
-    function toggleEmoji() { const p = document.getElementById('emoji-panel'); if (p) p.style.display = p.style.display === 'block' ? 'none' : 'block'; }
-    function insertEmoji(e) { const i = document.getElementById('chat-inp'); if (i) { i.value += e; i.focus(); } document.getElementById('emoji-panel').style.display = 'none'; }
+    function emoCat(k) { EMO_CAT = k; initEmojiPicker(); }
+    function toggleEmoji() { const p = document.getElementById('emoji-panel'); if (!p) return; const open = p.style.display === 'flex'; p.style.display = open ? 'none' : 'flex'; if (!open) { if (EMO_CAT === 'smile' && emoRecent().length) EMO_CAT = 'recent'; initEmojiPicker(); } }
+    function insertEmoji(e) {
+      const i = document.getElementById('chat-inp'); if (!i) return;
+      const s = i.selectionStart, t = i.selectionEnd; i.value = i.value.slice(0, s) + e + i.value.slice(t); i.setSelectionRange(s + e.length, s + e.length);
+      const r = [e, ...emoRecent().filter(x => x !== e)].slice(0, 32); localStorage.setItem('emo_recent', JSON.stringify(r));
+    }
 
     // ======================================================
     // RUTINITAS
@@ -1682,9 +1844,9 @@ input[type=checkbox]{width:auto;margin:0 6px 0 0}
     const DAYN = ['Min', 'Sen', 'Sel', 'Rab', 'Kam', 'Jum', 'Sab'];
     const RP = () => 'families/' + familyId;
     function startRoutines() {
-      stopRoutines(); RT.aWho = RT.aWho || me.uid;
-      const on = (path, key, q) => { const r = q ? q(db.ref(path)) : db.ref(path); r.on('value', s => { RT[key] = s.val() || {}; if (currentTab === 'routine' || currentTab === 'analisa' || currentTab === 'catat') renderContent(); }); RT.refs.push(r); };
-      on(RP() + '/routines', 'pub'); on(RP() + '/private/' + me.uid + '/routines', 'priv');
+      stopRoutines(); RT.aWho = RT.aWho || me.uid; RT.ok = {}; RT.haid = {}; RT.cm = lt().slice(0, 7);
+      const on = (path, key, q) => { const r = q ? q(db.ref(path)) : db.ref(path); r.on('value', s => { RT[key] = s.val() || {}; RT.ok[key] = true; if (['routine', 'analisa', 'catat'].includes(currentTab)) renderContent(); syncHaid(); }, e => console.error(path, e.code)); RT.refs.push(r); };
+      on(RP() + '/routines', 'pub'); on(RP() + '/private/' + me.uid + '/routines', 'priv'); on(RP() + '/private/' + me.uid + '/haid', 'haid');
       on(RP() + '/routineLogs', 'logs', r => r.orderByKey().limitToLast(120)); on(RP() + '/private/' + me.uid + '/logs', 'plogs', r => r.orderByKey().limitToLast(120));
     }
     function stopRoutines() { RT.refs.forEach(r => r.off()); RT.refs = []; }
@@ -1697,7 +1859,6 @@ input[type=checkbox]{width:auto;margin:0 6px 0 0}
       const rv = effRev(r, d); if (!rv || !(rv.days || []).includes(new Date(d + 'T00:00:00').getDay())) return false;
       return rv.who === 'all' || (rv.who || []).includes(uid);
     }
-    function getLog(r, uid, d) { return r.priv ? RT.plogs[d]?.[r.id] : RT.logs[d]?.[r.id]?.[uid]; }
     function stOf(r, uid, d) { const l = getLog(r, uid, d); return l ? l.status : (d < lt() ? 'missed' : 'pending'); }
     function visibleTo(uid) { return allR().filter(r => uid === me.uid ? true : !r.priv); }
     function canManage(r) { return r.priv ? true : (isSuperAdmin || r.createdBy === me.uid); }
@@ -1710,23 +1871,103 @@ input[type=checkbox]{width:auto;margin:0 6px 0 0}
     }
     function rtIcon(r) { return ic((CATS[r.cat] || CATS.lainnya)[1]); }
     function rtMeta(r, d) { const rv = effRev(r, d || lt()) || {}; return `${rv.time ? `<span>${ic('clock')} ${rv.time}</span>` : ''}${rv.target ? `<span>${ic('target')} ${rv.target} ${esc(rv.unit || '')}</span>` : ''}<span class="pill ${r.priv ? 'gray' : ''}">${ic(r.priv ? 'lock' : 'globe')} ${r.priv ? 'Pribadi' : 'Publik'}</span>`; }
+    function shiftDate(n) { RT.date = addDays(RT.date, n); renderContent(); }
+    function setDate(d) { if (d) RT.date = d; closeModal(); renderContent(); }
     function rtToday() {
-      const today = lt(), d = RT.date;
-      const strip = Array.from({ length: 7 }, (_, i) => addDays(today, i - 6)).map(x => { const dt = new Date(x + 'T00:00:00'); return `<div class="dchip${x === d ? ' on' : ''}" onclick="RT.date='${x}';renderContent()">${DAYN[dt.getDay()]}<b>${dt.getDate()}</b></div>`; }).join('');
-      const canMark = d <= today && d >= addDays(today, -2);
-      const items = allR().filter(r => isDue(r, me.uid, d) || (!r.priv && r.status === 'active' && Object.values(effRev(r, d)?.who || []).length && isDue(r, me.uid, d)));
-      const pubOthers = r => Object.keys(members).filter(u => u !== me.uid && isDue(r, u, d));
+      const today = lt(), d = RT.date, dt0 = new Date(d + 'T00:00:00');
+      const head = `<div class="dhead"><button class="ib" onclick="shiftDate(-7)" title="Minggu sebelumnya">${ic('chevL')}</button><div class="dlabel"><b>${dt0.toLocaleDateString('id-ID', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}</b><span>${d === today ? 'Hari ini' : d > today ? 'Akan datang' : 'Sudah lewat'}</span></div><button class="ib" onclick="shiftDate(7)" title="Minggu berikutnya">${ic('chevR')}</button><button class="ib" onclick="openCal()" title="Kalender">${ic('cal')}</button></div>`;
+      const strip = Array.from({ length: 7 }, (_, i) => addDays(d, i - 3)).map(x => { const t = new Date(x + 'T00:00:00'); return `<div class="dchip${x === d ? ' on' : ''}${x === today ? ' td' : ''}" onclick="setDate('${x}')">${DAYN[t.getDay()]}<b>${t.getDate()}</b></div>`; }).join('');
+      const canMark = d <= today && d >= addDays(today, -6);
+      const items = allR().filter(r => isDue(r, me.uid, d));
       const cards = items.map(r => {
         const l = getLog(r, me.uid, d), st = l ? l.status : 'none';
-        const chips = r.priv ? '' : pubOthers(r).map(u => { const s = stOf(r, u, d), cl = s === 'done' ? 'd' : s === 'skipped' ? 's' : '', lb = s === 'done' ? 'sudah' : s === 'skipped' ? 'dilewati' : s === 'missed' ? 'terlewat' : 'belum'; return `<span class="mchip ${cl}" ${isSuperAdmin && d <= today ? `onclick="openCorrect('${r.id}','${u}','${d}')" style="cursor:pointer"` : ''}>${avatar(u)}${esc(mName(u))} · ${lb}</span>`; }).join('');
+        const chips = r.priv ? '' : Object.keys(members).filter(u => u !== me.uid && isDue(r, u, d)).map(u => { const s = d > today ? 'pending' : stOf(r, u, d), cl = s === 'done' ? 'd' : s === 'skipped' ? 's' : '', lb = s === 'done' ? 'sudah' : s === 'skipped' ? 'dilewati' : s === 'missed' ? 'terlewat' : 'belum'; return `<span class="mchip ${cl}" ${isSuperAdmin && d <= today ? `onclick="openCorrect('${r.id}','${u}','${d}')" style="cursor:pointer"` : ''}>${avatar(u)}${esc(mName(u))} · ${lb}</span>`; }).join('');
+        const lab = st === 'done' ? 'Selesai' : st === 'skipped' ? 'Dilewati' : d > today ? 'Terjadwal' : 'Terlewat';
         return `<div class="rt ${st === 'done' ? 'done' : ''}"><div class="rt-top"><div class="ibox">${rtIcon(r)}</div><div class="grow"><div class="rt-name">${esc(r.title)}</div><div class="rt-sub">${rtMeta(r, d)}</div></div>
-          ${canMark ? `<div class="chk ${st === 'done' ? 'on' : st === 'skipped' ? 'skip' : ''}" onclick="openMark('${r.id}','${d}')">${ic(st === 'skipped' ? 'skip' : 'check')}</div>` : `<span class="pill ${st === 'done' ? 'ok' : 'gray'}">${st === 'done' ? 'Selesai' : st === 'skipped' ? 'Dilewati' : 'Terlewat'}</span>`}</div>
-          ${l?.note || l?.value ? `<div class="rec-note">${l.value ? `${l.value} ${esc(rvUnit(r, d))}` : ''}${l.value && l.note ? ' · ' : ''}${esc(l.note || '')}</div>` : ''}
+          ${canMark ? `<div class="chk ${st === 'done' ? 'on' : st === 'skipped' ? 'skip' : ''}" onclick="openMark('${r.id}','${d}')">${ic(st === 'skipped' ? 'skip' : 'check')}</div>` : `<span class="pill ${st === 'done' ? 'ok' : 'gray'}">${lab}</span>`}</div>
+          ${l && !l.virtual && (l.note || l.value) ? `<div class="rec-note">${l.value ? `${l.value} ${esc(rvUnit(r, d))}` : ''}${l.value && l.note ? ' · ' : ''}${esc(l.note || '')}</div>` : ''}
           ${l?.corr ? `<div class="rec-note">${ic('shield')} Dikoreksi ${esc(mName(l.corr.by))}: ${esc(l.corr.reason)}</div>` : ''}
           ${chips ? `<div class="chips">${chips}</div>` : ''}</div>`;
       }).join('');
-      return `<div class="dstrip">${strip}</div>${cards || `<div class="empty"><div class="ibox" style="margin:0 auto 10px">${ic('checks')}</div>Belum ada aktivitas pada hari ini.<br>Tambahkan lewat tombol + di kanan atas.</div>`}`;
+      const note = d > today ? 'Tanggal ini belum tiba, jadi baru bisa dilihat jadwalnya.' : d < addDays(today, -6) ? 'Catatan susulan hanya bisa sampai 7 hari ke belakang. Tanggal ini hanya untuk dilihat.' : '';
+      const old = d < addDays(today, -118) ? ' Riwayat lebih dari ±4 bulan tidak dimuat, status bisa tidak akurat.' : '';
+      return head + `<div class="dstrip">${strip}</div>` + (d !== today ? `<button class="btn btn-outline" style="margin:0 0 12px;padding:9px" onclick="setDate('${today}')">Kembali ke hari ini</button>` : '') + ((note || old) ? `<div class="note-soft">${note}${old}</div>` : '') +
+        (cards || `<div class="empty"><div class="ibox" style="margin:0 auto 10px">${ic('checks')}</div>Tidak ada aktivitas pada tanggal ini.<br>Tambahkan lewat tombol + di kanan atas.</div>`) + haidCard();
     }
+    // ---------- KALENDER ----------
+    function openCal() { RT.cm = RT.date.slice(0, 7); drawCal(); }
+    function calNav(n) { const [y, m] = RT.cm.split('-').map(Number), x = new Date(y, m - 1 + n, 1); RT.cm = x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0'); drawCal(); }
+    function drawCal() {
+      const [y, m] = RT.cm.split('-').map(Number), nd = new Date(y, m, 0).getDate(), pad = new Date(y, m - 1, 1).getDay(), today = lt();
+      let cells = ''; for (let i = 0; i < pad; i++) cells += '<i></i>';
+      for (let k = 1; k <= nd; k++) {
+        const ds = `${RT.cm}-${String(k).padStart(2, '0')}`, due = allR().filter(r => isDue(r, me.uid, ds));
+        let cl = ''; if (due.length) { const ss = due.map(r => stOf(r, me.uid, ds)); cl = ss.every(s => s === 'done' || s === 'skipped') ? 'd' : ss.includes('missed') ? 'm' : 'p'; }
+        cells += `<button class="cd ${cl}${ds === RT.date ? ' on' : ''}${ds === today ? ' td' : ''}" onclick="setDate('${ds}')">${k}</button>`;
+      }
+      const title = new Date(y, m - 1, 1).toLocaleDateString('id-ID', { month: 'long', year: 'numeric' });
+      openModal(`<div class="dhead"><button class="ib" onclick="calNav(-1)">${ic('chevL')}</button><div class="dlabel"><b>${title}</b></div><button class="ib" onclick="calNav(1)">${ic('chevR')}</button></div>
+      <div class="cal wk">${DAYN.map(x => `<b>${x}</b>`).join('')}</div><div class="cal">${cells}</div>
+      <div class="chips" style="justify-content:center"><span class="mchip d">Semua selesai</span><span class="mchip s">Ada terlewat</span><span class="mchip">Belum selesai</span></div>
+      <label>Lompat ke tanggal</label><input type="date" id="cal-j" value="${RT.date}"><button class="btn btn-p" onclick="setDate(v('cal-j'))">Buka tanggal</button><button class="btn btn-outline" onclick="setDate('${today}')">Hari ini</button>`);
+    }
+    // ---------- HAID (privat) ----------
+    function myGender() { return members[me.uid]?.gender; }
+    function inHaid(d) { return Object.values(RT.haid || {}).some(p => p.start <= d && d <= (p.end || lt())); }
+    function getLog(r, uid, d) {
+      const l = r.priv ? RT.plogs[d]?.[r.id] : RT.logs[d]?.[r.id]?.[uid];
+      if (l) return l;
+      if (uid === me.uid && myGender() === 'P' && (effRev(r, d) || {}).haid && inHaid(d)) return { status: 'skipped', virtual: true };
+      return undefined;
+    }
+    function dayDiff(a, b) { return Math.round((new Date(b + 'T00:00:00') - new Date(a + 'T00:00:00')) / 864e5); }
+    function haidCard() {
+      if (myGender() !== 'P') return '';
+      const ps = Object.entries(RT.haid || {}).sort((a, b) => b[1].start.localeCompare(a[1].start)), on = ps.find(([, p]) => !p.end);
+      return `<div class="card"><div class="rt-top"><div class="ibox">${ic('heart')}</div><div class="grow"><div class="rt-name">Masa udzur (haid)</div><div class="rt-sub">${ic('lock')} Hanya Anda yang bisa melihat catatan ini</div></div></div>
+      <div style="font-size:12px;color:var(--sub);margin:10px 0">Aktivitas yang ditandai "libur saat haid" otomatis tercatat <b>Dilewati</b> tanpa keterangan alasan, dan tidak dihitung terlewat.</div>
+      ${on ? `<div class="note-soft">Berlangsung sejak ${fmtDate(on[1].start)} (hari ke-${dayDiff(on[1].start, lt()) + 1})</div><button class="btn btn-p" onclick="openHaidEnd('${on[0]}')">Tandai selesai</button>` : `<button class="btn btn-p" onclick="openHaid()">Mulai catat</button>`}
+      ${ps.filter(([, p]) => p.end).slice(0, 3).map(([k, p]) => `<div class="member-item"><div><b>${fmtDate(p.start)} – ${fmtDate(p.end)}</b><div style="font-size:11px;color:var(--sub)">${dayDiff(p.start, p.end) + 1} hari</div></div><div style="display:flex;gap:6px"><button class="act-btn" onclick="haidDebt('${k}')">Hutang puasa</button><button class="act-btn" style="color:var(--red)" onclick="haidDel('${k}')">${ic('trash')}</button></div></div>`).join('')}</div>`;
+    }
+    function openHaid() { const t = lt(); openModal(`<div class="modal-title">Mulai masa haid</div><label>Tanggal mulai</label><input type="date" id="hd-s" value="${t}" min="${addDays(t, -14)}" max="${t}"><button class="btn btn-p" onclick="saveHaid()">Simpan</button><button class="btn btn-outline" onclick="closeModal()">Batal</button>`); }
+    async function saveHaid() {
+      if (myGender() !== 'P') { toast('Fitur ini hanya untuk anggota perempuan'); return; }
+      const s = v('hd-s'); if (!s || s > lt()) { toast('Tanggal tidak valid'); return; }
+      if (Object.values(RT.haid || {}).some(p => !p.end)) { toast('Masih ada catatan yang berlangsung'); return; }
+      closeModal(); await db.ref(`${RP()}/private/${me.uid}/haid`).push({ start: s, end: null, at: Date.now() }).catch(e => toast('Gagal: ' + (e.code || e.message)));
+    }
+    function openHaidEnd(k) { const p = RT.haid[k], t = lt(); openModal(`<div class="modal-title">Tandai selesai</div><label>Tanggal selesai</label><input type="date" id="hd-e" value="${t}" min="${p.start}" max="${t}"><button class="btn btn-p" onclick="saveHaidEnd('${k}')">Simpan</button><button class="btn btn-outline" onclick="closeModal()">Batal</button>`); }
+    async function saveHaidEnd(k) {
+      const p = RT.haid[k], e = v('hd-e'); if (!e || e < p.start || e > lt()) { toast('Tanggal tidak valid'); return; }
+      if (dayDiff(p.start, e) > 14) { toast('Maksimal 15 hari per catatan'); return; }
+      closeModal(); await db.ref(`${RP()}/private/${me.uid}/haid/${k}/end`).set(e).catch(x => toast('Gagal: ' + (x.code || x.message))); toast('Tersimpan');
+    }
+    function haidDel(k) { openModal(`<div class="modal-title">Hapus catatan?</div><p style="text-align:center;font-size:13px;color:var(--sub)">Status "Dilewati" yang sudah tertulis tidak ikut terhapus. Ubah manual lewat tombol centang pada aktivitasnya jika perlu.</p><button class="btn btn-red" onclick="closeModal();db.ref('${RP()}/private/${me.uid}/haid/${k}').remove()">Hapus</button><button class="btn btn-outline" onclick="closeModal()">Batal</button>`); }
+    function haidDebt(k) { const p = RT.haid[k], n = dayDiff(p.start, p.end) + 1; openModal(`<div class="modal-title">Catat hutang puasa?</div><p style="text-align:center;font-size:13px;color:var(--sub)">${n} hari (${fmtDate(p.start)} – ${fmtDate(p.end)}) akan ditambahkan ke Riwayat dengan catatan "Udzur". Catatan ini terlihat anggota keluarga lain, tanpa alasan rinci.</p><button class="btn btn-p" onclick="doHaidDebt('${k}')">Tambahkan ${n} hari</button><button class="btn btn-outline" onclick="closeModal()">Batal</button>`); }
+    async function doHaidDebt(k) {
+      const p = RT.haid[k], up = {}, base = `families/${familyId}/records/${me.uid}`;
+      for (let d = p.start, i = 0; d <= p.end; d = addDays(d, 1), i++) up[`${base}/${db.ref(base).push().key}`] = { date: d, year: d.slice(0, 4), note: 'Udzur', status: 'hutang', finishDate: null, createdAt: Date.now() + i };
+      closeModal(); await db.ref().update(up).then(() => toast('Ditambahkan ke Riwayat')).catch(e => toast('Gagal: ' + (e.code || e.message)));
+    }
+    async function syncHaid() {
+      if (myGender() !== 'P' || !RT.ok || !['pub', 'priv', 'logs', 'plogs', 'haid'].every(k => RT.ok[k])) return;
+      const today = lt(), floor = addDays(today, -100), rs = allR().filter(r => r.status === 'active'), jobs = [];
+      Object.values(RT.haid || {}).forEach(p => {
+        const e = p.end && p.end < today ? p.end : today;
+        for (let d = p.start < floor ? floor : p.start; d <= e; d = addDays(d, 1)) rs.forEach(r => {
+          const rv = effRev(r, d) || {}; if (!rv.haid || !isDue(r, me.uid, d)) return;
+          if (r.priv ? RT.plogs[d]?.[r.id] : RT.logs[d]?.[r.id]?.[me.uid]) return;
+          const path = r.priv ? `${RP()}/private/${me.uid}/logs/${d}/${r.id}` : `${RP()}/routineLogs/${d}/${r.id}/${me.uid}`;
+          jobs.push(db.ref(path).transaction(cur => cur ? undefined : { status: 'skipped', note: '', value: 0, at: Date.now(), by: me.uid, auto: true, snap: { title: r.title, target: rv.target || 0, unit: rv.unit || '' } }).catch(() => { }));
+        });
+      });
+      await Promise.all(jobs);
+    }
+    function setGender(uid, val) {
+      if (!isSuperAdmin) { toast('Hanya Kepala Keluarga'); return; }
+      db.ref(`families/${familyId}/members/${uid}/gender`).set(val || null).then(() => toast('Jenis kelamin diperbarui')).catch(e => toast('Gagal: ' + (e.code || e.message)));
+    }
+
     function rvUnit(r, d) { return effRev(r, d)?.unit || ''; }
     function openMark(rid, d) {
       const r = allR().find(x => x.id === rid), l = getLog(r, me.uid, d), rv = effRev(r, d) || {};
@@ -1782,6 +2023,7 @@ input[type=checkbox]{width:auto;margin:0 6px 0 0}
       <label>Hari</label><div class="dayp">${DAYN.map((n, i) => `<label><input type="checkbox" class="rf-d" value="${i}" ${(rv.days || []).includes(i) ? 'checked' : ''}><span>${n}</span></label>`).join('')}</div>
       <label>Jam pengingat</label><input type="time" id="rf-h" value="${rv.time || ''}">
       <div style="display:flex;gap:8px"><div style="flex:1"><label>Target</label><input type="number" id="rf-g" value="${rv.target || ''}" min="0" placeholder="30"></div><div style="flex:1"><label>Satuan</label><input id="rf-u" value="${esc(rv.unit || 'menit')}"></div></div>
+      <label style="text-transform:none;display:flex;align-items:center;margin-top:12px"><input type="checkbox" id="rf-hd" ${rv.haid ? 'checked' : ''}>Libur otomatis saat haid (dilewati, tanpa alasan)</label>
       ${ex || propose ? '' : `<label>Tipe</label><select id="rf-v" onchange="document.getElementById('rf-w').style.display=this.value==='priv'?'none':'block'">${isSuperAdmin ? '<option value="shared">Publik — aktivitas bersama keluarga</option>' : ''}<option value="pub">Publik — hanya saya, terlihat semua</option><option value="priv">Pribadi — hanya saya yang melihat</option></select>`}
       ${isSuperAdmin && !ex ? `<div id="rf-w"><label>Untuk siapa</label>${Object.entries(members).map(([u, m]) => `<label style="text-transform:none;display:flex;align-items:center;margin-top:6px"><input type="checkbox" class="rf-m" value="${u}" checked>${esc(m.name)}</label>`).join('')}</div>` : ''}
       <button class="btn btn-p" onclick="saveRoutine('${rid || ''}',${!!propose})">Simpan</button><button class="btn btn-outline" onclick="closeModal()">Batal</button>`);
@@ -1794,7 +2036,7 @@ input[type=checkbox]{width:auto;margin:0 6px 0 0}
       let who = [me.uid]; const sel = [...document.querySelectorAll('.rf-m:checked')].map(x => x.value);
       if (vis === 'shared' || vis === 'prop') who = (vis === 'prop' || sel.length === Object.keys(members).length) ? 'all' : (sel.length ? sel : [me.uid]);
       if (ex && !ex.priv && effRev(ex, today)?.who) who = effRev(ex, today).who;
-      const rev = { days, time: v('rf-h') || '', target: +v('rf-g') || 0, unit: v('rf-u') || '', who };
+      const rev = { days, time: v('rf-h') || '', target: +v('rf-g') || 0, unit: v('rf-u') || '', who, haid: !!(document.getElementById('rf-hd') || {}).checked };
       closeModal();
       try {
         if (ex) {
@@ -2243,14 +2485,14 @@ input[type=checkbox]{width:auto;margin:0 6px 0 0}
     // ---- LOG (superadmin only) ----
     // ---- SETTINGS ----
     function renderSettings() {
-      const themes = { playful: { l: 'Modern Playful', d: 'Ungu, magenta & koral lembut', c: 'linear-gradient(135deg,#7541C8,#A33DB0 55%,#F47C58)', i: 'palette' }, corporate: { l: 'Classic Corporate Blue', d: 'Navy & biru profesional', c: 'linear-gradient(135deg,#0F1E3D,#2563EB)', i: 'chart' } };
+      const themes = { playful: { l: 'Modern Playful', d: 'Ungu, magenta & koral lembut', c: 'linear-gradient(135deg,#7541C8,#A33DB0 55%,#F47C58)', i: 'palette' }, blue: { l: 'Classic Blue', d: 'Biru lembut yang tenang', c: 'linear-gradient(135deg,#2B4A7E,#4C7DD6)', i: 'chart' }, green: { l: 'Green Classic', d: 'Hijau klasik bernuansa Islami', c: 'linear-gradient(135deg,#085041,#1D9E75)', i: 'moon' } };
       const themeGrid = Object.entries(themes).map(([k, t]) => `<div class="theme-dot ${currentTheme === k ? 'sel' : ''}" style="background:${t.c};color:#fff" onclick="pickTheme('${k}')">${ic(t.i, 26)}<span class="theme-dot-label">${t.l}<br><small style="font-weight:500">${t.d}</small></span></div>`).join('');
 
       const memberList = Object.entries(members).map(([uid, m]) => `
     <div class="member-item">
       <div>
         <div style="font-weight:700;font-size:13px">${m.name}</div>
-        <div style="font-size:11px;color:var(--sub)">${uid === me.uid ? 'Anda' : ''}</div>
+        <div style="font-size:11px;color:var(--sub)">${uid === me.uid ? 'Anda' : ''}${m.gender ? (uid === me.uid ? ' · ' : '') + (m.gender === 'P' ? 'Perempuan' : 'Laki-laki') : ''}</div>${isSuperAdmin ? `<select onchange="setGender('${uid}',this.value)" style="margin-top:4px;padding:5px 8px;font-size:11px"><option value="">Jenis kelamin: belum diatur</option><option value="L" ${m.gender === 'L' ? 'selected' : ''}>Laki-laki</option><option value="P" ${m.gender === 'P' ? 'selected' : ''}>Perempuan</option></select>` : ''}
       </div>
       <div style="display:flex;align-items:center;gap:8px">
         <span class="member-role ${m.role === 'superadmin' ? 'role-super' : 'role-member'}">${m.role === 'superadmin' ? 'Kepala' : 'Anggota'}</span>
@@ -2263,6 +2505,7 @@ input[type=checkbox]{width:auto;margin:0 6px 0 0}
     </div>
     <div class="card">
       <h4>Anggota Keluarga</h4>
+      ${isSuperAdmin ? '<div class="note-soft">Jenis kelamin hanya bisa diatur Kepala Keluarga. Fitur catatan haid hanya aktif untuk anggota yang ditandai Perempuan, dan isinya privat.</div>' : ''}
       ${memberList}
       <button class="btn btn-p" style="margin-top:12px" onclick="openInvite()">Buat Kode Undangan</button>
     </div>
@@ -2742,10 +2985,11 @@ input[type=checkbox]{width:auto;margin:0 6px 0 0}
     }
 
     function applyTheme(t) {
-      if (t !== 'playful' && t !== 'corporate') t = 'playful';
+      if (t === 'corporate') t = 'blue';
+      if (!['playful', 'blue', 'green'].includes(t)) t = 'playful';
       currentTheme = t;
       document.body.setAttribute('data-theme', t);
-      const mt = document.querySelector('meta[name="theme-color"]'); if (mt) mt.content = t === 'playful' ? '#7541C8' : '#0F1E3D';
+      const mt = document.querySelector('meta[name="theme-color"]'); if (mt) mt.content = { playful: '#7541C8', blue: '#2B4A7E', green: '#085041' }[t];
     }
 
     function setSort(mode) { sortMode = mode; renderContent(); }
